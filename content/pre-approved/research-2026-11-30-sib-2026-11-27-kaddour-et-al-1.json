@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-11-30-sib-2026-11-27-kaddour-et-al-1",
+  "date": "2026-11-30",
+  "project": "research",
+  "angle": "angle:sib-2026-11-30-2026-11-27-kaddour-et-al-1",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "A coding AI that succeeded only 22% of the time predicted 77% success after doing the work. That was the model Gemini 3 Pro, and the numbers appear in an arXiv paper's abstract. If you ship agent-written code, treat its self-assessment as unverified until tests pass."
+    }
+  ]
+}
