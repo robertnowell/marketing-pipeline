@@ -9465,3 +9465,9 @@
   angle: 2026-11-30-the-44-2-labeled-deepswe-is-a-test-writi
   source_id: research-2026-11-30-5
   posted_at: '2026-11-30'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3kb34orlg22
+  angle: echo:2026-11-30:mcp
+  source_id: echo-2026-11-30
+  posted_at: '2026-11-30'
