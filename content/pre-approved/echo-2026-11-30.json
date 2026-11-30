@@ -1,0 +1,44 @@
+{
+  "id": "echo-2026-11-30",
+  "date": "2026-11-30",
+  "project": "echo",
+  "angle": "echo:2026-11-30:mcp",
+  "requires": [
+    "quote",
+    "thread",
+    "link"
+  ],
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "MCP is just REST with extra steps… that are slower, more expensive, and more incorrect.",
+      "quote": {
+        "uri": "at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n3i2zu6czk2c",
+        "cid": "bafyreihctmjptppng2csudxqrmu2co7rbluxmkyjuncc4h3fmdlvwy3rh4"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "These are mike.puterbaugh.net's words, from their reply to the quoted post: ",
+      "link": {
+        "text": "bsky.app/profile/mike.puterbaugh.net/post/3n3i5sordgk2v",
+        "url": "https://bsky.app/profile/mike.puterbaugh.net/post/3n3i5sordgk2v"
+      }
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "MCP",
+    "topic_growth": 1.02,
+    "trend_score": 18.83,
+    "source_uri": "at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n3i2zu6czk2c",
+    "source_url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n3i2zu6czk2c",
+    "source_author": "carnage4life.bsky.social",
+    "source_engagement": 2026,
+    "reply_url": "https://bsky.app/profile/mike.puterbaugh.net/post/3n3i5sordgk2v",
+    "reply_author": "mike.puterbaugh.net",
+    "reply_likes": 1,
+    "judge_reason": "The source covers MCP versus REST pricing for agents, and the reply is a self-contained criticism of the protocol."
+  }
+}
