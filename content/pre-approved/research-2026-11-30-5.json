@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-11-30-5",
+  "date": "2026-11-30",
+  "project": "research",
+  "angle": "2026-11-30-the-44-2-labeled-deepswe-is-a-test-writi",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "That 44.2% AI coding score labeled DeepSWE isn't the DeepSWE agent's. In a paper from HKUST and Alibaba's Qwen Team, it rates a judge that uses AI-written tests to pick among 32 tries by another model. Check who wrote the code before comparing."
+    }
+  ]
+}

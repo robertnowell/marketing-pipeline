@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-11-30-4",
+  "date": "2026-11-30",
+  "project": "research",
+  "angle": "2026-11-30-swe-rm-s-code-judge-cut-calibration-erro",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "An AI code grader that runs no tests got more honest about its odds, but barely better at ranking fixes. HKUST and Alibaba's Qwen Team vs coding agent DeepSWE's grader: calibration error 0.080 vs 0.118, ranking score 0.748 vs 0.732. I'd check both before auto-accepting code."
+    }
+  ]
+}

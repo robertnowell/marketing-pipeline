@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-11-30-1",
+  "date": "2026-11-30",
+  "project": "research",
+  "angle": "2026-11-30-deepswe-had-a-correct-patch-for-71-of-pr",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "An AI coding agent had a correct patch for 71.0% of problems within 16 tries. With its automated checkers choosing the answer, it scored 59%. Single tries averaged 42.2%.\n\nAsk how many attempts sit behind any coding score. Source: Together AI / Agentica's DeepSWE blog."
+    }
+  ]
+}
