@@ -6,7 +6,18 @@ text lands in content/pre-approved/<id>.json. This posts those texts as-is —
 no drafting, no antislop rewrite, no re-identification risk introduced after
 approval. Runs first in the daily cycle so approved items go out promptly.
 
-Each file: {id, date, project, angle, posts: [{channel, text}]}.
+Each file: {id, date, project, angle, requires?, posts: [post, ...]}.
+A post is {channel, text} plus, on Bluesky, any of:
+  quote: {uri, cid}       publish as a quote post of that record
+  link: {text, url}       append a clickable link after the text
+  reply_to: "previous"    thread under the previous post of this file
+
+A threaded post is a continuation, not a post of its own: it is never added
+to the manifest, and it is never sent when the post above it did not go out.
+
+`requires` names the CAPABILITIES a record depends on. A record that needs
+one this version lacks is left in the queue untouched, so a producer can
+never have half of what it asked for published.
 On success the file is moved to content/pre-approved/posted/ so it never
 re-posts.
 """
@@ -31,6 +42,9 @@ def _denylist_hit(text: str) -> str | None:
             return ent
     return None
 
+# What a record may ask of this lane. Producers read this before they queue.
+CAPABILITIES = frozenset({"quote", "thread", "link"})
+
 PREAPPROVED = Path("content/pre-approved")
 DONE = PREAPPROVED / "posted"
 
@@ -52,11 +66,28 @@ def run(config: Config) -> int:
     posted = 0
     for f in files:
         rec = json.loads(f.read_text())
+        missing = set(rec.get("requires") or []) - CAPABILITIES
+        if missing:
+            print(f"  {rec['id']}: needs {sorted(missing)}, which this version lacks; "
+                  f"left in the queue", file=sys.stderr)
+            continue
         all_ok = True
+        thread: dict[str, dict] = {}   # channel -> {"root": ref, "parent": ref}
         for post in rec.get("posts", []):
             channel, text = post.get("channel"), post.get("text", "")
             if not text.strip():
                 continue
+            threaded = post.get("reply_to") == "previous"
+            if threaded and channel not in thread:
+                # The post above did not go out (failed, blocked, dry run, or a
+                # platform with no refs). A continuation never posts alone.
+                print(f"  {rec['id']} | {channel}: nothing to thread under, "
+                      f"continuation not posted", file=sys.stderr)
+                all_ok = False
+                continue
+            extras = {k: post[k] for k in ("quote", "link") if post.get(k)}
+            if threaded:
+                extras["reply_to"] = thread[channel]
             # Final backstop: even operator-approved text can't publish a
             # denylisted private party (guards against human slip on edit).
             hit = _denylist_hit(text)
@@ -75,7 +106,7 @@ def run(config: Config) -> int:
                 if channel in ("devto", "hashnode") and _title_from(text):
                     result = pub.publish(text, config, title=_title_from(text))
                 else:
-                    result = pub.publish(text, config)
+                    result = pub.publish(text, config, **extras)
             except ConfigError as e:
                 print(f"  {rec['id']} | {channel}: missing creds, skipping ({e})", file=sys.stderr)
                 all_ok = False
@@ -86,10 +117,15 @@ def run(config: Config) -> int:
                 continue
             if result.success:
                 print(f"  Posted (approved): {result.url or result.error}")
-                add_to_manifest(project=rec.get("project", "research"), channel=channel,
-                                url=result.url or "", angle=rec.get("angle", ""),
-                                source_id=rec["id"])
-                posted += 1
+                ref = getattr(result, "ref", None)
+                if ref and ref.get("uri") and ref.get("cid"):
+                    root = thread[channel]["root"] if threaded else ref
+                    thread[channel] = {"root": root, "parent": ref}
+                if not threaded:
+                    add_to_manifest(project=rec.get("project", "research"), channel=channel,
+                                    url=result.url or "", angle=rec.get("angle", ""),
+                                    source_id=rec["id"])
+                    posted += 1
             else:
                 print(f"  {rec['id']} | {channel}: failed — {result.error}", file=sys.stderr)
                 all_ok = False

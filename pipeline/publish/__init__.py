@@ -37,6 +37,9 @@ class PostResult:
     # Stored in the manifest so metrics fetchers can query by ID instead of URL,
     # which protects against slug rewrites on platforms like Hashnode.
     post_id: str | None = None
+    # Strong ref ({"uri", "cid"}) of the created record, when the platform has
+    # one (Bluesky). A later post in the same record threads onto it.
+    ref: dict | None = None
 
 
 class Publisher(Protocol):
