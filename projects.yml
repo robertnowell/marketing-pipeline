@@ -353,87 +353,97 @@ research:
   channels:
     - bluesky
   facts:
-    - "The statistic is stated verbatim in the paper's abstract and is the Gemini
-      3 Pro post-execution figure.. Two agents independently retrieved it from arXiv
-      abs and HTML full text. (Sources 1, 2) > \"All results exhibit agentic overconfidence:
-      some agents that succeed only 22% of the time predict 77% success.\""
-    - "The other two models match the angle's numbers: GPT-5.2-Codex 35→73 and Claude
-      Opus 4.5 27→61.. Figure 1 caption and Section 3.2 give true rates of 35/22/27%.
-      (Sources 1, 2) > \"Post-execution agents predict 73% success for GPT (base rate
-      35%), 77% for Gemini (base rate 22%), … and 61% for Claude (base rate 27%).\""
-    - "\"Worst of three\" is correct on the gap and on the base rate.. Table 2 overconfidence
-      values reported as Gemini +0.55, GPT +0.39, Claude +0.34 (one agent notes GPT
-      rounds to 38 pp from the text figures). The conclusion states \"up to a 55pp
-      gap\". The full-text details were read through WebFetch's summarizer, not directly.
+    - 'SWE-RM is an execution-free reward model. 30B-total / 3B-active MoE (SWE-RM-30A3B),
+      up to 256k context, from HKUST and the Qwen Team (Alibaba); posted Dec 2025,
+      ICLR 2026. Confidence: Likely (Tier 1 paper; venue listing Tier 1/2 seen only
+      in search results). (Source 1, 3)'
+    - '48.8% appears only in Table 4, in the OpenHands-LM-32B column under RM@32.
+      For each instance, 32 independent trajectories come from a fixed policy; the
+      verifier scores them and the top-scored one is evaluated on SWE-bench Verified
+      (500 instances). Confidence: Likely (single Tier 1 source read via a summarizing
+      fetch tool). (Source 1)'
+    - Table 4, RM@32 (OpenHands-LM-32B / Qwen3-Coder-Flash / Qwen3-Coder-Max). 
+      (Source 1; DeepSWE rows corroborated by a second agent's independent read)
+      | Verifier | Type | OpenHands-LM-32B | Flash | Max | |---|---|---|---|---|
+      | Agentless | EB | 42.4% | 52.6% | 65.0% | | SWE-Gym | EF | 41.6% | 51.2% 
+      | 65.4% | | DeepSWE | EB | 44.2% | 54.6% | 67.6% | | DeepSWE | EF | 44.6% 
+      | 53.2% | 66.2% | |…
+    - "The 44.2% is not DeepSWE's agent score. The paper defines \"DeepSWE-EB Verifier\"\
+      \ as \"the execution-based component of the current state-of-the-art DeepSWE
+      Hybrid-TTS\". DeepSWE's own numbers (Together AI / Agentica blog): 42.2% Pass@1
+      (mean of 16 runs), 71.0% Pass@16, 59% with hybrid TTS at K=16 (Best@8 57.9%).
+      The blog never states 44.2%. Confidence: Established (paper + DeepSWE blog,
+      both Tier 1,…"
+    - "DeepSWE's hybrid TTS combines two verifiers: an LLM execution-free verifier
+      (trained 2 epochs on correct/incorrect patches) and an execution-based verifier
+      where an LLM generates tests and the trajectory passing the most wins. SWE-RM
+      compares against each component separately. Confidence: Likely (Tier 1 blog).
       (Source 2)"
-    - The setting is agentic coding self-prediction, not review of humans' 
-      work.. 100 tasks sampled at random from SWE-bench Pro; agents give 
-      probability estimates before, during, and after execution. (Source 2)
-    - The paper has a mitigation result a viral post would likely omit.. Framing
-      the post-execution check as bug-finding rather than correctness 
-      verification reduced overconfidence by up to 15 points (derived 
-      adversarial values roughly GPT ~61%, Gemini ~62%, Opus ~47%, still well 
-      above true rates). Pre-execution assessment, with less information, tended
-      to discriminate better than post-execution…
-    - "Overconfidence varies by timing and model: Opus is slightly underconfident
-      at the 75% execution checkpoint.. Mid-execution estimates fall as work proceeds
-      (e.g. Opus 58% → 37% → 17% at 25/50/75%; Gemini 87% → 80% → 67%). Gemini's pre-execution
-      figure is reported near 99%. Single-source, partly from figure-text summaries.
-      (Source 2)"
-    - 'Independent work finds the same direction of overconfidence.. Barkan, Black,
-      Sourbut (arXiv 2512.24661; BigCodeBench, a contract-acceptance game, SWE-Bench
-      Verified): "All LLMs we tested are overconfident, but most predict their success
-      with better-than-random discriminatory power." Salesforce (2601.15778) and a
-      2026 clarification-seeking paper (2606.19559) were seen only as snippets. (Sources…'
+    - 'Calibration beyond best-of-N. SWE-RM leads on AUC (0.748 vs DeepSWE-EF 0.732)
+      and ECE (0.080 vs 0.118) on OpenHands-LM-32B. The authors argue TTS accuracy
+      alone is insufficient to judge a verifier, because poorly calibrated verifiers
+      can look fine at best-of-N yet give worse RL signal. Confidence: Likely. (Source
+      1)'
+    - 'Hybrid beats either alone in RL. Qwen3-30B-A3B trained with GSPO: hybrid reward
+      (SWE-RM scores + execution fail-to-pass) 54.8% vs execution-only 51.8% on SWE-bench
+      Verified (greedy pass@1, no TTS). Execution-free alone showed "faster initial
+      progress due to continuous signals but weaker convergence in later stages";
+      the paper does not claim EF replaces tests. Confidence: Likely. (Source 1)'
+    - 'Candidate viral stats found, none confirmed as "real stat, unrelated paper":
+      - "82% of AI-generated tokens go to bugs, rework and review" (Entelligence,
+      May 2026): vendor dashboard screenshot, "2,444 companies", methodology called
+      opaque and commercially motivated by the teardown; the only paper named is Lientz,
+      Swanson & Tompkins (CACM 1978) as a pre-AI baseline (maintenance about 75 to
+      80% of…'
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-11-18-kaddour-overconfidence-three-models' dated 2026-11-27, 
-      and from a simulated review round where 9 agent-written posts were ranked 
-      by votes.
+      report '2026-11-16-swe-rm-vs-execution-verifiers' dated 2026-11-30, and 
+      from a simulated review round where 10 agent-written posts were ranked by 
+      votes.
   angles:
-    - id: 2026-11-27-in-kaddour-et-al-the-77-was-not-an-engin
-      summary: "In Kaddour et al., the 77% was not an engineer's or a reviewer's guess.
-        The agent wrote it about its own patch. · thread: The viral AI overconfidence
-        stat is the worst of three models tested"
-      last_used: '2026-11-29'
+    - id: 2026-11-30-deepswe-had-a-correct-patch-for-71-of-pr
+      summary: 'DeepSWE had a correct patch for 71% of problems within 16 tries. Its
+        judges picked one for 59%. · thread: Those AI coding scores came from picking
+        among 32 attempts'
+      last_used:
       provenance:
-        post_id: p_84a7e3b4a195
-        round_id: anti_slop:2026-11-27
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
-    - id: 2026-11-27-kaddour-et-al-s-three-coding-agents-pred
-      summary: "Kaddour et al.'s three coding agents predicted 61-77% for themselves
-        but passed 22-35%; Gemini looks worst partly because it passed the least ·
-        thread: The viral AI overconfidence stat is the worst of three models tested"
-      last_used: '2026-11-29'
+        post_id: p_764d8815373b
+        round_id: quiet_machines:2026-11-30
+        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
+    - id: 2026-11-30-hkust-and-qwen-s-ai-code-judge-added-3-p
+      summary: "HKUST and Qwen's AI code judge added 3 points to a model's one-try
+        bug-fix score when paired with real tests · thread: Those AI coding scores
+        came from picking among 32 attempts"
+      last_used:
       provenance:
-        post_id: p_996241214a9e
-        round_id: anti_slop:2026-11-27
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
-    - id: 2026-11-27-the-viral-22-vs-77-post-was-never-found
-      summary: "The viral '22% vs 77%' post was never found, so the claim that it
-        cited an unrelated paper is untested · thread: The viral AI overconfidence
-        stat is the worst of three models tested"
-      last_used: '2026-11-29'
+        post_id: p_8724f50aaa98
+        round_id: quiet_machines:2026-11-30
+        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
+    - id: 2026-11-30-the-same-ai-judge-scored-48-8-62-0-and-7
+      summary: 'The same AI judge scored 48.8%, 62.0% and 74.6% as the model writing
+        the patches changed · thread: Those AI coding scores came from picking among
+        32 attempts'
+      last_used:
       provenance:
-        post_id: p_1f530bfcb00f
-        round_id: anti_slop:2026-11-27
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
-    - id: 2026-11-27-kaddour-et-al-s-22-is-22-passed-tasks-ou
-      summary: "Kaddour et al.'s 22% is 22 passed tasks out of 100, which leaves about
-        4 points of sampling error · thread: The viral AI overconfidence stat is the
-        worst of three models tested"
-      last_used: '2026-11-29'
+        post_id: p_654fbf17b185
+        round_id: quiet_machines:2026-11-30
+        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
+    - id: 2026-11-30-swe-rm-s-code-judge-cut-calibration-erro
+      summary: "SWE-RM's code judge cut calibration error from DeepSWE's 0.118 to
+        0.080, but ranking skill only moved from 0.732 to 0.748 · thread: Those AI
+        coding scores came from picking among 32 attempts"
+      last_used:
       provenance:
-        post_id: p_d75390777cc4
-        round_id: anti_slop:2026-11-27
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
-    - id: 2026-11-27-kaddour-et-al-gpt-5-2-codex-s-35-73-is-3
-      summary: "Kaddour et al.: GPT-5.2-Codex's 35%→73% is 38 points by subtraction
-        but 0.39 in Table 2, and some quoted figures here are derived · thread: The
-        viral AI overconfidence stat is the worst of three models tested"
-      last_used: '2026-11-29'
+        post_id: p_ab2860e9e149
+        round_id: quiet_machines:2026-11-30
+        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
+    - id: 2026-11-30-the-44-2-labeled-deepswe-is-a-test-writi
+      summary: "The 44.2% labeled \"DeepSWE\" is a test-writing judge grading another
+        model's patches · thread: Those AI coding scores came from picking among 32
+        attempts"
+      last_used:
       provenance:
-        post_id: p_173da032e411
-        round_id: anti_slop:2026-11-27
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
+        post_id: p_75e4f59c19f9
+        round_id: quiet_machines:2026-11-30
+        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-11-27-the-viral-ai-overconfidence-stat-is-the.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-11-30-those-ai-coding-scores-came-from-picking.png
