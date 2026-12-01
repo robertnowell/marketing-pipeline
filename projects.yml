@@ -431,7 +431,7 @@ research:
       summary: "SWE-RM's code judge cut calibration error from DeepSWE's 0.118 to
         0.080, but ranking skill only moved from 0.732 to 0.748 · thread: Those AI
         coding scores came from picking among 32 attempts"
-      last_used: '2026-11-30'
+      last_used: '2026-12-01'
       provenance:
         post_id: p_ab2860e9e149
         round_id: quiet_machines:2026-11-30
