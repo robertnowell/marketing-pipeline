@@ -9471,3 +9471,9 @@
   angle: echo:2026-11-30:mcp
   source_id: echo-2026-11-30
   posted_at: '2026-11-30'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3m2oo5djl2j
+  angle: 2026-11-30-deepswe-had-a-correct-patch-for-71-of-pr
+  source_id: ''
+  posted_at: '2026-12-01'

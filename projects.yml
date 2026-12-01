@@ -404,7 +404,7 @@ research:
       summary: 'DeepSWE had a correct patch for 71% of problems within 16 tries. Its
         judges picked one for 59%. · thread: Those AI coding scores came from picking
         among 32 attempts'
-      last_used: '2026-11-30'
+      last_used: '2026-12-01'
       provenance:
         post_id: p_764d8815373b
         round_id: quiet_machines:2026-11-30
