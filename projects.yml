@@ -413,7 +413,7 @@ research:
       summary: "HKUST and Qwen's AI code judge added 3 points to a model's one-try
         bug-fix score when paired with real tests · thread: Those AI coding scores
         came from picking among 32 attempts"
-      last_used: '2026-11-30'
+      last_used: '2026-12-01'
       provenance:
         post_id: p_8724f50aaa98
         round_id: quiet_machines:2026-11-30
