@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-01-sib-2026-11-24-anthropic-s-e-2",
+  "date": "2026-12-01",
+  "project": "research",
+  "angle": "angle:sib-2026-12-01-2026-11-24-anthropic-s-e-2",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "The '77% predicted, 22% passed' AI agent stat is real but narrower than people say. In Kaddour et al. (2026), Gemini-3-Pro graded its own work on 100 SWE-bench Pro tasks: predicted 77% success after execution, passed 22%. Self-grading, 22 successes. Not proof every LLM grader fails."
+    }
+  ]
+}

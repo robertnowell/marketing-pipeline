@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-01-sib-2026-11-24-anthropic-s-e-1",
+  "date": "2026-12-01",
+  "project": "research",
+  "angle": "angle:sib-2026-12-01-2026-11-24-anthropic-s-e-1",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Anthropic's docs rank the ways to grade AI output: code-based 1, human 2, LLM-based 3. The stated logic is operational: \"choose the fastest, most reliable, most scalable method.\" If you let a model grade a model, the docs put you last."
+    }
+  ]
+}
