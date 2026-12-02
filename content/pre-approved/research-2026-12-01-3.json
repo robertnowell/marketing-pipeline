@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-01-3",
+  "date": "2026-12-01",
+  "project": "research",
+  "angle": "2026-12-01-in-advani-s-tau2-bench-table-doubling-th",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Two AI-agent failure detectors can post similar scores on inputs with nothing in common. On tau2-bench the detector reads the full transcript. On AppWorld it reads only API endpoint tokens, which the paper says \"has no overlap with natural language\". Don't compare them head to head."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-01-4",
+  "date": "2026-12-01",
+  "project": "research",
+  "angle": "2026-12-01-advani-s-best-llm-judge-scores-0-537-aur",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "A failure detector that never reads English beat the best LLM judge at catching agent failures on AppWorld. It runs TF-IDF over a string of API method-endpoint tokens. If you grade your agent's runs with another LLM, test a cheap classifier on its API calls first."
+    }
+  ]
+}

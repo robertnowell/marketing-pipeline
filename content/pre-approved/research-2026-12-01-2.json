@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-01-2",
+  "date": "2026-12-01",
+  "project": "research",
+  "angle": "2026-12-01-advani-s-tau2-bench-detector-drops-from",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "An AI-agent failure detector scored 0.940 AUROC on tau2-bench. Hold out the test tasks and it falls to 0.825. A second detector, on AppWorld, only slid from 0.972 to 0.953. If you monitor agents in production, ask for the held-out-task number, not the headline score."
+    }
+  ]
+}

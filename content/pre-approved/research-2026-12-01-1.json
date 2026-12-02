@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-01-1",
+  "date": "2026-12-01",
+  "project": "research",
+  "angle": "2026-12-01-a-detector-with-90-recall-and-a-10-false",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "An AI failure detector can catch nearly every failure and still be wrong on half its alarms. When real failures are rare, false alarms pile up. Before trusting an agent monitor, ask how often runs actually fail. I'd want that number before any accuracy score."
+    }
+  ]
+}

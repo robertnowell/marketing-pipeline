@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-01-5",
+  "date": "2026-12-01",
+  "project": "research",
+  "angle": "2026-12-01-in-advani-s-tau2-bench-false-successes-a",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "One paper's two AI-agent failure detectors read different things. On tau2-bench, they read the full trajectory text. On AppWorld, only a string of API endpoint names, which the paper says \"has no overlap with natural language\". Their scores don't compare."
+    }
+  ]
+}

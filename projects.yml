@@ -368,7 +368,7 @@ research:
       summary: "A detector with 90% recall and a 10% false-alarm rate is right half
         the time at 10% prevalence · thread: At one setting, an AI failure detector's
         alarms were half wrong"
-      last_used:
+      last_used: '2026-12-01'
       provenance:
         post_id: p_6c7226ea4476
         round_id: anti_slop:2026-12-01
@@ -377,7 +377,7 @@ research:
       summary: "Advani's tau2-bench detector drops from 0.940 to 0.825 AUROC when
         test tasks are held out; AppWorld drops 0.972 to 0.953 · thread: At one setting,
         an AI failure detector's alarms were half wrong"
-      last_used:
+      last_used: '2026-12-01'
       provenance:
         post_id: p_4768d0d7b48d
         round_id: anti_slop:2026-12-01
@@ -386,7 +386,7 @@ research:
       summary: "In Advani's tau2-bench table, doubling the flag budget from 10% to
         20% adds flags that are right about 1 time in 8 (derived) · thread: At one
         setting, an AI failure detector's alarms were half wrong"
-      last_used:
+      last_used: '2026-12-01'
       provenance:
         post_id: p_3f85dc0b161e
         round_id: anti_slop:2026-12-01
@@ -395,7 +395,7 @@ research:
       summary: "Advani's best LLM judge scores 0.537 AUROC on AppWorld, while a classifier
         that never reads English scores 0.953 · thread: At one setting, an AI failure
         detector's alarms were half wrong"
-      last_used:
+      last_used: '2026-12-01'
       provenance:
         post_id: p_98e15393ee18
         round_id: anti_slop:2026-12-01
@@ -404,7 +404,7 @@ research:
       summary: "In Advani's tau2-bench, false successes are about 45% of failures
         in some domains and about 3% in telecom, so one detector has no single precision
         · thread: At one setting, an AI failure detector's alarms were half wrong"
-      last_used:
+      last_used: '2026-12-01'
       provenance:
         post_id: p_20e0f7b3b3f2
         round_id: anti_slop:2026-12-01
