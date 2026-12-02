@@ -353,97 +353,61 @@ research:
   channels:
     - bluesky
   facts:
-    - 'SWE-RM is an execution-free reward model. 30B-total / 3B-active MoE (SWE-RM-30A3B),
-      up to 256k context, from HKUST and the Qwen Team (Alibaba); posted Dec 2025,
-      ICLR 2026. Confidence: Likely (Tier 1 paper; venue listing Tier 1/2 seen only
-      in search results). (Source 1, 3)'
-    - '48.8% appears only in Table 4, in the OpenHands-LM-32B column under RM@32.
-      For each instance, 32 independent trajectories come from a fixed policy; the
-      verifier scores them and the top-scored one is evaluated on SWE-bench Verified
-      (500 instances). Confidence: Likely (single Tier 1 source read via a summarizing
-      fetch tool). (Source 1)'
-    - Table 4, RM@32 (OpenHands-LM-32B / Qwen3-Coder-Flash / Qwen3-Coder-Max). 
-      (Source 1; DeepSWE rows corroborated by a second agent's independent read)
-      | Verifier | Type | OpenHands-LM-32B | Flash | Max | |---|---|---|---|---|
-      | Agentless | EB | 42.4% | 52.6% | 65.0% | | SWE-Gym | EF | 41.6% | 51.2% 
-      | 65.4% | | DeepSWE | EB | 44.2% | 54.6% | 67.6% | | DeepSWE | EF | 44.6% 
-      | 53.2% | 66.2% | |…
-    - "The 44.2% is not DeepSWE's agent score. The paper defines \"DeepSWE-EB Verifier\"\
-      \ as \"the execution-based component of the current state-of-the-art DeepSWE
-      Hybrid-TTS\". DeepSWE's own numbers (Together AI / Agentica blog): 42.2% Pass@1
-      (mean of 16 runs), 71.0% Pass@16, 59% with hybrid TTS at K=16 (Best@8 57.9%).
-      The blog never states 44.2%. Confidence: Established (paper + DeepSWE blog,
-      both Tier 1,…"
-    - "DeepSWE's hybrid TTS combines two verifiers: an LLM execution-free verifier
-      (trained 2 epochs on correct/incorrect patches) and an execution-based verifier
-      where an LLM generates tests and the trajectory passing the most wins. SWE-RM
-      compares against each component separately. Confidence: Likely (Tier 1 blog).
-      (Source 2)"
-    - 'Calibration beyond best-of-N. SWE-RM leads on AUC (0.748 vs DeepSWE-EF 0.732)
-      and ECE (0.080 vs 0.118) on OpenHands-LM-32B. The authors argue TTS accuracy
-      alone is insufficient to judge a verifier, because poorly calibrated verifiers
-      can look fine at best-of-N yet give worse RL signal. Confidence: Likely. (Source
-      1)'
-    - 'Hybrid beats either alone in RL. Qwen3-30B-A3B trained with GSPO: hybrid reward
-      (SWE-RM scores + execution fail-to-pass) 54.8% vs execution-only 51.8% on SWE-bench
-      Verified (greedy pass@1, no TTS). Execution-free alone showed "faster initial
-      progress due to continuous signals but weaker convergence in later stages";
-      the paper does not claim EF replaces tests. Confidence: Likely. (Source 1)'
-    - 'Candidate viral stats found, none confirmed as "real stat, unrelated paper":
-      - "82% of AI-generated tokens go to bugs, rework and review" (Entelligence,
-      May 2026): vendor dashboard screenshot, "2,444 companies", methodology called
-      opaque and commercially motivated by the teardown; the only paper named is Lientz,
-      Swanson & Tompkins (CACM 1978) as a pre-AI baseline (maintenance about 75 to
-      80% of…'
+    - '### 1. The two detectors have different inputs (Likely) - tau2-bench detectors:
+      TF-IDF + Logistic Regression, TF-IDF + XGBoost, DeBERTa-v3-base. The input is
+      full trajectory text, optionally cut to the closing message or tool responses
+      for ablations. - AppWorld detector: TF-IDF on a string of API method-endpoint
+      tokens. The paper says this feature space "has no overlap with natural language
+      and…'
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-11-16-swe-rm-vs-execution-verifiers' dated 2026-11-30, and 
-      from a simulated review round where 10 agent-written posts were ranked by 
-      votes.
+      report '2026-11-12-auroc-cross-benchmark-comparability' dated 2026-12-01, 
+      and from a simulated review round where 10 agent-written posts were ranked
+      by votes.
   angles:
-    - id: 2026-11-30-deepswe-had-a-correct-patch-for-71-of-pr
-      summary: 'DeepSWE had a correct patch for 71% of problems within 16 tries. Its
-        judges picked one for 59%. · thread: Those AI coding scores came from picking
-        among 32 attempts'
-      last_used: '2026-12-01'
+    - id: 2026-12-01-a-detector-with-90-recall-and-a-10-false
+      summary: "A detector with 90% recall and a 10% false-alarm rate is right half
+        the time at 10% prevalence · thread: At one setting, an AI failure detector's
+        alarms were half wrong"
+      last_used:
       provenance:
-        post_id: p_764d8815373b
-        round_id: quiet_machines:2026-11-30
-        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
-    - id: 2026-11-30-hkust-and-qwen-s-ai-code-judge-added-3-p
-      summary: "HKUST and Qwen's AI code judge added 3 points to a model's one-try
-        bug-fix score when paired with real tests · thread: Those AI coding scores
-        came from picking among 32 attempts"
-      last_used: '2026-12-01'
+        post_id: p_6c7226ea4476
+        round_id: anti_slop:2026-12-01
+        report_label: 2026-11-12-auroc-cross-benchmark-comparability
+    - id: 2026-12-01-advani-s-tau2-bench-detector-drops-from
+      summary: "Advani's tau2-bench detector drops from 0.940 to 0.825 AUROC when
+        test tasks are held out; AppWorld drops 0.972 to 0.953 · thread: At one setting,
+        an AI failure detector's alarms were half wrong"
+      last_used:
       provenance:
-        post_id: p_8724f50aaa98
-        round_id: quiet_machines:2026-11-30
-        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
-    - id: 2026-11-30-the-same-ai-judge-scored-48-8-62-0-and-7
-      summary: 'The same AI judge scored 48.8%, 62.0% and 74.6% as the model writing
-        the patches changed · thread: Those AI coding scores came from picking among
-        32 attempts'
-      last_used: '2026-12-01'
+        post_id: p_4768d0d7b48d
+        round_id: anti_slop:2026-12-01
+        report_label: 2026-11-12-auroc-cross-benchmark-comparability
+    - id: 2026-12-01-in-advani-s-tau2-bench-table-doubling-th
+      summary: "In Advani's tau2-bench table, doubling the flag budget from 10% to
+        20% adds flags that are right about 1 time in 8 (derived) · thread: At one
+        setting, an AI failure detector's alarms were half wrong"
+      last_used:
       provenance:
-        post_id: p_654fbf17b185
-        round_id: quiet_machines:2026-11-30
-        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
-    - id: 2026-11-30-swe-rm-s-code-judge-cut-calibration-erro
-      summary: "SWE-RM's code judge cut calibration error from DeepSWE's 0.118 to
-        0.080, but ranking skill only moved from 0.732 to 0.748 · thread: Those AI
-        coding scores came from picking among 32 attempts"
-      last_used: '2026-12-01'
+        post_id: p_3f85dc0b161e
+        round_id: anti_slop:2026-12-01
+        report_label: 2026-11-12-auroc-cross-benchmark-comparability
+    - id: 2026-12-01-advani-s-best-llm-judge-scores-0-537-aur
+      summary: "Advani's best LLM judge scores 0.537 AUROC on AppWorld, while a classifier
+        that never reads English scores 0.953 · thread: At one setting, an AI failure
+        detector's alarms were half wrong"
+      last_used:
       provenance:
-        post_id: p_ab2860e9e149
-        round_id: quiet_machines:2026-11-30
-        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
-    - id: 2026-11-30-the-44-2-labeled-deepswe-is-a-test-writi
-      summary: "The 44.2% labeled \"DeepSWE\" is a test-writing judge grading another
-        model's patches · thread: Those AI coding scores came from picking among 32
-        attempts"
-      last_used: '2026-11-30'
+        post_id: p_98e15393ee18
+        round_id: anti_slop:2026-12-01
+        report_label: 2026-11-12-auroc-cross-benchmark-comparability
+    - id: 2026-12-01-in-advani-s-tau2-bench-false-successes-a
+      summary: "In Advani's tau2-bench, false successes are about 45% of failures
+        in some domains and about 3% in telecom, so one detector has no single precision
+        · thread: At one setting, an AI failure detector's alarms were half wrong"
+      last_used:
       provenance:
-        post_id: p_75e4f59c19f9
-        round_id: quiet_machines:2026-11-30
-        report_label: 2026-11-16-swe-rm-vs-execution-verifiers
+        post_id: p_20e0f7b3b3f2
+        round_id: anti_slop:2026-12-01
+        report_label: 2026-11-12-auroc-cross-benchmark-comparability
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-11-30-those-ai-coding-scores-came-from-picking.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-01-at-one-setting-an-ai-failure-detector-s.png
