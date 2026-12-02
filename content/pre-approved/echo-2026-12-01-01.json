@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-01-01",
+  "date": "2026-12-01",
+  "project": "echo",
+  "angle": "echo:2026-12-01:vibe-coding-01",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "my general rule with claude is to operate sufficiently close to the frontier that what i am doing will crash if it is not precisely what i said",
+      "quote": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n3fwofx2hc2z",
+        "cid": "bafyreib3bzjzbuv2awooskl5g5laukgz2tnfjgsm22zhii3d2ayrkd5rpe"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to theophite.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "vibe coding",
+    "topic_growth": 1.18,
+    "trend_score": 0.31,
+    "source_uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n3fwofx2hc2z",
+    "source_url": "https://bsky.app/profile/digthatdata.bsky.social/post/3n3fwofx2hc2z",
+    "source_author": "digthatdata.bsky.social",
+    "source_engagement": 170,
+    "reply_url": "https://bsky.app/profile/theophite.bsky.social/post/3n3fwsdmsqk2s",
+    "reply_author": "theophite.bsky.social",
+    "reply_likes": 30,
+    "judge_reason": "Source is about supervising Claude and vibe coding, and the reply states a concrete working rule about operating near the frontier."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-01-04",
+  "date": "2026-12-01",
+  "project": "echo",
+  "angle": "echo:2026-12-01:agentic-coding-04",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "My initial assumption, a year or so back, was that they’d be great for tasks where tactical coding was fine, but value would diminish progressively as the need for good architecture and strategic design rose. I don’t think that assumption was quite right, but it wasn’t entirely wrong either.",
+      "quote": {
+        "uri": "at://did:plc:gulgraxdu6fcjpitxjniqn55/app.bsky.feed.post/3n3hvqnas622v",
+        "cid": "bafyreidyyqlse7tmmaolx2pj3zuojkstn637qxsjgkusjafp6me5qprzdq"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to andy-pearce.com"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "agentic coding",
+    "topic_growth": 1.2,
+    "trend_score": 0.15,
+    "source_uri": "at://did:plc:gulgraxdu6fcjpitxjniqn55/app.bsky.feed.post/3n3hvqnas622v",
+    "source_url": "https://bsky.app/profile/vortexegg.com/post/3n3hvqnas622v",
+    "source_author": "vortexegg.com",
+    "source_engagement": 52,
+    "reply_url": "https://bsky.app/profile/andy-pearce.com/post/3n3hxusksa22u",
+    "reply_author": "andy-pearce.com",
+    "reply_likes": 2,
+    "judge_reason": "Reply states a revised view on how agent coding value changes with architecture and design demands, which fits a practicing engineer."
+  }
+}

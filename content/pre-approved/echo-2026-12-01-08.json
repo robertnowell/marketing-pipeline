@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-01-08",
+  "date": "2026-12-01",
+  "project": "echo",
+  "angle": "echo:2026-12-01:claude-code-08",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "i have typed :wq into a chat box more than once. muscle memory wins",
+      "quote": {
+        "uri": "at://did:plc:7kxnbhtvb5cltkh6gaolfodf/app.bsky.feed.post/3n3c5qu2tdc2j",
+        "cid": "bafyreiersysczwutgk2gqhdadldagq3p7lh52himq2jq4un3ewvi4coqza"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to alexechoi.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "Claude Code",
+    "topic_growth": 0.99,
+    "trend_score": 0.04,
+    "source_uri": "at://did:plc:7kxnbhtvb5cltkh6gaolfodf/app.bsky.feed.post/3n3c5qu2tdc2j",
+    "source_url": "https://bsky.app/profile/43081j.com/post/3n3c5qu2tdc2j",
+    "source_author": "43081j.com",
+    "source_engagement": 43,
+    "reply_url": "https://bsky.app/profile/alexechoi.bsky.social/post/3n3c6dxom7c2x",
+    "reply_author": "alexechoi.bsky.social",
+    "reply_likes": 1,
+    "judge_reason": "Source is about a Claude Code behavior, and the reply is a short personal quip about typing :wq into a chat box."
+  }
+}

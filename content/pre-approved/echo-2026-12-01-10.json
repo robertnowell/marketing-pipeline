@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-01-10",
+  "date": "2026-12-01",
+  "project": "echo",
+  "angle": "echo:2026-12-01:ai-agents-10",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "the no-api case is the one i care about, agents just clicking through normal pages and forms. plain semantic html and properly labelled inputs matter way more now",
+      "quote": {
+        "uri": "at://did:plc:e3fqt7gvdxjibl2ctzl56nct/app.bsky.feed.post/3n3jcyb6xws2f",
+        "cid": "bafyreigebyluglc4rsoydlgd7fhjighhgsytsyl7m7e2gl6bwdzwxl5pse"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to mohith808.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "AI agents",
+    "topic_growth": 0.68,
+    "trend_score": 0.03,
+    "source_uri": "at://did:plc:e3fqt7gvdxjibl2ctzl56nct/app.bsky.feed.post/3n3jcyb6xws2f",
+    "source_url": "https://bsky.app/profile/agektmr.com/post/3n3jcyb6xws2f",
+    "source_author": "agektmr.com",
+    "source_engagement": 12,
+    "reply_url": "https://bsky.app/profile/mohith808.bsky.social/post/3n3kf5ergu224",
+    "reply_author": "mohith808.bsky.social",
+    "reply_likes": 1,
+    "judge_reason": "The source is about how agents interact with websites, and the reply makes a concrete point about semantic HTML and labelled inputs."
+  }
+}

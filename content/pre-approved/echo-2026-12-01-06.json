@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-01-06",
+  "date": "2026-12-01",
+  "project": "echo",
+  "angle": "echo:2026-12-01:claude-code-06",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "I’m just paying API prices until they get their shit together and let us use subscriptions in better harnesses (iirc a dev hinted that it would come sometime in December)",
+      "quote": {
+        "uri": "at://did:plc:vt464ohreg6sglmnb4cuctmr/app.bsky.feed.post/3n37kivo4rs2j",
+        "cid": "bafyreih4znylwgeptiubigrgfu4c74fg46sipyi64fmqpkvxv5di7juqay"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to erisianrite.com"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "Claude Code",
+    "topic_growth": 0.99,
+    "trend_score": 0.04,
+    "source_uri": "at://did:plc:vt464ohreg6sglmnb4cuctmr/app.bsky.feed.post/3n37kivo4rs2j",
+    "source_url": "https://bsky.app/profile/eikopf.com/post/3n37kivo4rs2j",
+    "source_author": "eikopf.com",
+    "source_engagement": 65,
+    "reply_url": "https://bsky.app/profile/erisianrite.com/post/3n3a25njqdc2y",
+    "reply_author": "erisianrite.com",
+    "reply_likes": 3,
+    "judge_reason": "Source is about agent harness lock-down, and the reply is a personal observation about paying API prices until subscriptions work in other harnesses."
+  }
+}

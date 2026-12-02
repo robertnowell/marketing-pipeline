@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-01-02",
+  "date": "2026-12-01",
+  "project": "echo",
+  "angle": "echo:2026-12-01:claude-code-02",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Idk if it sabotage its own work but I do know when your company integrates it into everything and lets it update stories, branches, docs, etc... it spreads that awful samey \"Ai-nglish\" everywhere and makes it even harder to divorce from it once the cost/benefit analysis comes back",
+      "quote": {
+        "uri": "at://did:plc:g4zvqebem5mso7y2osno5o43/app.bsky.feed.post/3n3kspw5tavz2",
+        "cid": "bafyreibimvr2qtuucmtlhnt2ritiqm2anfvswr6dvhxftsmdabv25bdcxq"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to typinghazard.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "Claude Code",
+    "topic_growth": 0.99,
+    "trend_score": 0.26,
+    "source_uri": "at://did:plc:g4zvqebem5mso7y2osno5o43/app.bsky.feed.post/3n3kspw5tavz2",
+    "source_url": "https://bsky.app/profile/davidgerard.circumstances.run.ap.brid.gy/post/3n3kspw5tavz2",
+    "source_author": "davidgerard.circumstances.run.ap.brid.gy",
+    "source_engagement": 40,
+    "reply_url": "https://bsky.app/profile/typinghazard.bsky.social/post/3n3lfwdc32s2x",
+    "reply_author": "typinghazard.bsky.social",
+    "reply_likes": 2,
+    "judge_reason": "Reply makes a followable claim that company-wide Claude Code integration spreads samey AI prose into stories, docs and branches, from a person with a game-dev bio."
+  }
+}

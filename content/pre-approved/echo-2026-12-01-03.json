@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-01-03",
+  "date": "2026-12-01",
+  "project": "echo",
+  "angle": "echo:2026-12-01:mcp-03",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Scopes per tool is the part I've been waiting for. Running public and private MCP servers from the same Nuxt app suddenly feels a lot less scary 👀",
+      "quote": {
+        "uri": "at://did:plc:idj67y7bftsltle57n5d3lbg/app.bsky.feed.post/3n3mteutoq32q",
+        "cid": "bafyreiedndrucipc4lahe6vg22ssnuhje6fxe2dnrewd3pmmgisaeqgprm"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to jonathanschndr.de"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "MCP",
+    "topic_growth": 1.01,
+    "trend_score": 0.25,
+    "source_uri": "at://did:plc:idj67y7bftsltle57n5d3lbg/app.bsky.feed.post/3n3mteutoq32q",
+    "source_url": "https://bsky.app/profile/hugorcd.com/post/3n3mteutoq32q",
+    "source_author": "hugorcd.com",
+    "source_engagement": 7,
+    "reply_url": "https://bsky.app/profile/jonathanschndr.de/post/3n3naqma7ek2j",
+    "reply_author": "jonathanschndr.de",
+    "reply_likes": 1,
+    "judge_reason": "Reply observes that per-tool scopes make running public and private MCP servers from one app less risky, which is a clear point from a developer."
+  }
+}

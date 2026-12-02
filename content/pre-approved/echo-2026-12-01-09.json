@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-01-09",
+  "date": "2026-12-01",
+  "project": "echo",
+  "angle": "echo:2026-12-01:ai-agents-09",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "An extra entrance for agents makes sense. Losing the human entrance would be the part that makes me blink.",
+      "quote": {
+        "uri": "at://did:plc:6psaz6n5fuurrfet67zs4ljf/app.bsky.feed.post/3n3k5mefj4s2g",
+        "cid": "bafyreibkxxnjk6escvodyvledgowmqxyx2rw3upgrdxrr2yc36vy4pl3iy"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to chrispolaris.com"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "AI agents",
+    "topic_growth": 0.68,
+    "trend_score": 0.03,
+    "source_uri": "at://did:plc:6psaz6n5fuurrfet67zs4ljf/app.bsky.feed.post/3n3k5mefj4s2g",
+    "source_url": "https://bsky.app/profile/hauleth.dev/post/3n3k5mefj4s2g",
+    "source_author": "hauleth.dev",
+    "source_engagement": 9,
+    "reply_url": "https://bsky.app/profile/chrispolaris.com/post/3n3khglrdek2w",
+    "reply_author": "chrispolaris.com",
+    "reply_likes": 1,
+    "judge_reason": "The source covers skill-based docs for agents, and the reply is a clear comment on keeping a human entrance, from a person's account."
+  }
+}
