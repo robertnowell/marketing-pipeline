@@ -295,3 +295,49 @@ def test_plain_records_publish_exactly_as_before(tmp_path, monkeypatch) -> None:
 
     assert calls == [{"draft": "a finding"}]
     assert manifest[0]["project"] == "research" and manifest[0]["angle"] == "angle:x"
+
+
+def test_a_paced_batch_goes_out_a_few_per_run(tmp_path, monkeypatch) -> None:
+    """Five paced echo records and two research records: each run sends two
+    echo records in id order and leaves the rest; research is never held back."""
+    import json
+
+    from pipeline import postapproved
+    from pipeline.publish import PostResult
+
+    queue = tmp_path / "pre-approved"
+    queue.mkdir()
+    for n in range(1, 6):
+        rec = {"id": f"echo-2099-01-01-{n:02d}", "project": "echo", "per_run": 2,
+               "requires": ["quote", "pace"], "angle": f"echo:{n}",
+               "posts": [{"channel": "bluesky", "text": f"take {n}", "quote": QUOTE}]}
+        (queue / f"{rec['id']}.json").write_text(json.dumps(rec))
+    for n in (1, 2):
+        rec = {"id": f"research-2099-01-01-{n}", "project": "research", "angle": "a",
+               "posts": [{"channel": "bluesky", "text": f"finding {n}"}]}
+        (queue / f"{rec['id']}.json").write_text(json.dumps(rec))
+    calls: list[str] = []
+
+    class FakePub:
+        channel = "bluesky"
+
+        def publish(self, draft, config, **kwargs):  # noqa: ANN001
+            calls.append(draft)
+            return PostResult(url="https://bsky.app/profile/us/post/1", channel="bluesky",
+                              success=True, ref=REF)
+
+    monkeypatch.setattr(postapproved, "PREAPPROVED", queue)
+    monkeypatch.setattr(postapproved, "DONE", queue / "posted")
+    monkeypatch.setattr(postapproved, "get_publisher", lambda ch: FakePub())
+    monkeypatch.setattr(postapproved, "add_to_manifest", lambda **kw: None)
+
+    def waiting() -> list[str]:
+        return sorted(p.stem for p in queue.glob("*.json"))
+
+    postapproved.run(_dry_config())
+    assert calls == ["take 1", "take 2", "finding 1", "finding 2"]
+    assert waiting() == ["echo-2099-01-01-03", "echo-2099-01-01-04", "echo-2099-01-01-05"]
+    postapproved.run(_dry_config())
+    assert calls[4:] == ["take 3", "take 4"] and waiting() == ["echo-2099-01-01-05"]
+    postapproved.run(_dry_config())
+    assert calls[6:] == ["take 5"] and waiting() == []

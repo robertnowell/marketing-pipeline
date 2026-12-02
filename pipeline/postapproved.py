@@ -15,6 +15,10 @@ A post is {channel, text} plus, on Bluesky, any of:
 A threaded post is a continuation, not a post of its own: it is never added
 to the manifest, and it is never sent when the post above it did not go out.
 
+A record may carry `per_run: N`: at most N records of its project go out in
+one run, and the rest wait in the queue for the next cycle. A producer that
+queues a batch uses it so the account does not post the whole batch at once.
+
 `requires` names the CAPABILITIES a record depends on. A record that needs
 one this version lacks is left in the queue untouched, so a producer can
 never have half of what it asked for published.
@@ -43,7 +47,7 @@ def _denylist_hit(text: str) -> str | None:
     return None
 
 # What a record may ask of this lane. Producers read this before they queue.
-CAPABILITIES = frozenset({"quote", "thread", "link"})
+CAPABILITIES = frozenset({"quote", "thread", "link", "pace"})
 
 PREAPPROVED = Path("content/pre-approved")
 DONE = PREAPPROVED / "posted"
@@ -64,6 +68,7 @@ def run(config: Config) -> int:
         return 0
     DONE.mkdir(parents=True, exist_ok=True)
     posted = 0
+    sent: dict[str, int] = {}          # project -> records processed this run
     for f in files:
         rec = json.loads(f.read_text())
         missing = set(rec.get("requires") or []) - CAPABILITIES
@@ -71,6 +76,13 @@ def run(config: Config) -> int:
             print(f"  {rec['id']}: needs {sorted(missing)}, which this version lacks; "
                   f"left in the queue", file=sys.stderr)
             continue
+        project = rec.get("project", "research")
+        cap = rec.get("per_run")
+        if isinstance(cap, int) and cap > 0 and sent.get(project, 0) >= cap:
+            print(f"  {rec['id']}: {project} already sent {cap} this run; "
+                  f"left in the queue for the next cycle")
+            continue
+        sent[project] = sent.get(project, 0) + 1
         all_ok = True
         thread: dict[str, dict] = {}   # channel -> {"root": ref, "parent": ref}
         for post in rec.get("posts", []):
