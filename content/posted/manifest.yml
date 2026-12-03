@@ -9609,3 +9609,21 @@
   angle: 2026-12-02-claude-opus-4-5-sorted-good-patches-from
   source_id: research-2026-12-02-5
   posted_at: '2026-12-03'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3raanintd2c
+  angle: echo:2026-12-01:claude-code-07
+  source_id: echo-2026-12-01-07
+  posted_at: '2026-12-03'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3raaqhg7i2m
+  angle: echo:2026-12-01:claude-code-08
+  source_id: echo-2026-12-01-08
+  posted_at: '2026-12-03'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3raathgei2t
+  angle: echo:2026-12-01:ai-agents-09
+  source_id: echo-2026-12-01-09
+  posted_at: '2026-12-03'
