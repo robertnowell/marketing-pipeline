@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-02",
+  "date": "2026-12-02",
+  "project": "echo",
+  "angle": "echo:2026-12-02:coding-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "hard: integrating it into a 30 year old system við lots of exciting and creative technical debt in the form of badly/wrongly named objects and poor/wrong documentation making the AI make bad mistakes",
+      "quote": {
+        "uri": "at://did:plc:dflgxbqvn3f7udrfgfx222eu/app.bsky.feed.post/3n3oehmcxfk26",
+        "cid": "bafyreieet5scx6hv22ga2yyd54u3wnaaoajuefejds6763kafiov2mbac4"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to shatterling.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "coding agents",
+    "topic_growth": 1.1,
+    "trend_score": 0.47,
+    "source_uri": "at://did:plc:dflgxbqvn3f7udrfgfx222eu/app.bsky.feed.post/3n3oehmcxfk26",
+    "source_url": "https://bsky.app/profile/gordon.bsky.social/post/3n3oehmcxfk26",
+    "source_author": "gordon.bsky.social",
+    "source_engagement": 44,
+    "reply_url": "https://bsky.app/profile/shatterling.bsky.social/post/3n3p5qkcmdc2x",
+    "reply_author": "shatterling.bsky.social",
+    "reply_likes": 1,
+    "judge_reason": "It names a concrete hard case, legacy code with misleading names and docs causing agent mistakes, that reads cleanly above the source."
+  }
+}
