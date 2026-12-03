@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-02-sib-2026-11-26-asking-agents-1",
+  "date": "2026-12-02",
+  "project": "research",
+  "angle": "angle:sib-2026-12-02-2026-11-26-asking-agents-1",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "An AI coding agent put its fix at 45% to succeed before writing it, then 82% after seeing the patch. The fix failed.\n\nFrom UCL / SevnAI researchers, arXiv:2602.06948. I wouldn't count self-review as testing.\n\nCode: github.com/sevn-ai/agentic-uncertainty"
+    }
+  ]
+}
