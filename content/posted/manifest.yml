@@ -9627,3 +9627,15 @@
   angle: echo:2026-12-01:ai-agents-09
   source_id: echo-2026-12-01-09
   posted_at: '2026-12-03'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3rdlzgq5i2b
+  angle: echo:2026-12-01:ai-agents-10
+  source_id: echo-2026-12-01-10
+  posted_at: '2026-12-03'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3rdm4htnq25
+  angle: echo:2026-12-02:coding-agents
+  source_id: echo-2026-12-02
+  posted_at: '2026-12-03'
