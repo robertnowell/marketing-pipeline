@@ -353,61 +353,87 @@ research:
   channels:
     - bluesky
   facts:
-    - '### 1. The two detectors have different inputs (Likely) - tau2-bench detectors:
-      TF-IDF + Logistic Regression, TF-IDF + XGBoost, DeBERTa-v3-base. The input is
-      full trajectory text, optionally cut to the closing message or tool responses
-      for ablations. - AppWorld detector: TF-IDF on a string of API method-endpoint
-      tokens. The paper says this feature space "has no overlap with natural language
-      and…'
+    - "The statistic is stated verbatim in the paper's abstract and is the Gemini
+      3 Pro post-execution figure.. Two agents independently retrieved it from arXiv
+      abs and HTML full text. (Sources 1, 2) > \"All results exhibit agentic overconfidence:
+      some agents that succeed only 22% of the time predict 77% success.\""
+    - "The other two models match the angle's numbers: GPT-5.2-Codex 35→73 and Claude
+      Opus 4.5 27→61.. Figure 1 caption and Section 3.2 give true rates of 35/22/27%.
+      (Sources 1, 2) > \"Post-execution agents predict 73% success for GPT (base rate
+      35%), 77% for Gemini (base rate 22%), … and 61% for Claude (base rate 27%).\""
+    - "\"Worst of three\" is correct on the gap and on the base rate.. Table 2 overconfidence
+      values reported as Gemini +0.55, GPT +0.39, Claude +0.34 (one agent notes GPT
+      rounds to 38 pp from the text figures). The conclusion states \"up to a 55pp
+      gap\". The full-text details were read through WebFetch's summarizer, not directly.
+      (Source 2)"
+    - The setting is agentic coding self-prediction, not review of humans' 
+      work.. 100 tasks sampled at random from SWE-bench Pro; agents give 
+      probability estimates before, during, and after execution. (Source 2)
+    - The paper has a mitigation result a viral post would likely omit.. Framing
+      the post-execution check as bug-finding rather than correctness 
+      verification reduced overconfidence by up to 15 points (derived 
+      adversarial values roughly GPT ~61%, Gemini ~62%, Opus ~47%, still well 
+      above true rates). Pre-execution assessment, with less information, tended
+      to discriminate better than post-execution…
+    - "Overconfidence varies by timing and model: Opus is slightly underconfident
+      at the 75% execution checkpoint.. Mid-execution estimates fall as work proceeds
+      (e.g. Opus 58% → 37% → 17% at 25/50/75%; Gemini 87% → 80% → 67%). Gemini's pre-execution
+      figure is reported near 99%. Single-source, partly from figure-text summaries.
+      (Source 2)"
+    - 'Independent work finds the same direction of overconfidence.. Barkan, Black,
+      Sourbut (arXiv 2512.24661; BigCodeBench, a contract-acceptance game, SWE-Bench
+      Verified): "All LLMs we tested are overconfident, but most predict their success
+      with better-than-random discriminatory power." Salesforce (2601.15778) and a
+      2026 clarification-seeking paper (2606.19559) were seen only as snippets. (Sources…'
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-11-12-auroc-cross-benchmark-comparability' dated 2026-12-01, 
-      and from a simulated review round where 10 agent-written posts were ranked
+      report '2026-11-18-kaddour-overconfidence-three-models' dated 2026-12-02, 
+      and from a simulated review round where 7 agent-written posts were ranked 
       by votes.
   angles:
-    - id: 2026-12-01-a-detector-with-90-recall-and-a-10-false
-      summary: "A detector with 90% recall and a 10% false-alarm rate is right half
-        the time at 10% prevalence · thread: At one setting, an AI failure detector's
-        alarms were half wrong"
-      last_used: '2026-12-01'
+    - id: 2026-12-02-in-kaddour-s-2026-test-all-9-self-foreca
+      summary: "In Kaddour's 2026 test, all 9 self-forecast setups scored worse than
+        quoting one flat pass rate (my arithmetic) · thread: That viral AI overconfidence
+        stat was the worst of three models"
+      last_used:
       provenance:
-        post_id: p_6c7226ea4476
-        round_id: anti_slop:2026-12-01
-        report_label: 2026-11-12-auroc-cross-benchmark-comparability
-    - id: 2026-12-01-advani-s-tau2-bench-detector-drops-from
-      summary: "Advani's tau2-bench detector drops from 0.940 to 0.825 AUROC when
-        test tasks are held out; AppWorld drops 0.972 to 0.953 · thread: At one setting,
-        an AI failure detector's alarms were half wrong"
-      last_used: '2026-12-01'
+        post_id: p_0fb04efcde5d
+        round_id: anti_slop:2026-12-02
+        report_label: 2026-11-18-kaddour-overconfidence-three-models
+    - id: 2026-12-02-claude-s-confidence-fell-from-58-to-17-a
+      summary: "Claude's confidence fell from 58% to 17% as it worked through coding
+        tasks it solved 27% of the time · thread: That viral AI overconfidence stat
+        was the worst of three models"
+      last_used:
       provenance:
-        post_id: p_4768d0d7b48d
-        round_id: anti_slop:2026-12-01
-        report_label: 2026-11-12-auroc-cross-benchmark-comparability
-    - id: 2026-12-01-in-advani-s-tau2-bench-table-doubling-th
-      summary: "In Advani's tau2-bench table, doubling the flag budget from 10% to
-        20% adds flags that are right about 1 time in 8 (derived) · thread: At one
-        setting, an AI failure detector's alarms were half wrong"
-      last_used: '2026-12-01'
+        post_id: p_3ad22abbf4af
+        round_id: anti_slop:2026-12-02
+        report_label: 2026-11-18-kaddour-overconfidence-three-models
+    - id: 2026-12-02-a-quote-matching-fact-check-could-pass-a
+      summary: "A quote-matching fact check could pass \"AI code review is 22% accurate\"\
+        , though Kaddour's 2026 paper never measured review · thread: That viral AI
+        overconfidence stat was the worst of three models"
+      last_used:
       provenance:
-        post_id: p_3f85dc0b161e
-        round_id: anti_slop:2026-12-01
-        report_label: 2026-11-12-auroc-cross-benchmark-comparability
-    - id: 2026-12-01-advani-s-best-llm-judge-scores-0-537-aur
-      summary: "Advani's best LLM judge scores 0.537 AUROC on AppWorld, while a classifier
-        that never reads English scores 0.953 · thread: At one setting, an AI failure
-        detector's alarms were half wrong"
-      last_used: '2026-12-01'
+        post_id: p_32d62cb5bdcb
+        round_id: anti_slop:2026-12-02
+        report_label: 2026-11-18-kaddour-overconfidence-three-models
+    - id: 2026-12-02-in-kaddour-s-2026-test-asking-agents-to
+      summary: "In Kaddour's 2026 test, asking agents to hunt for bugs cut overconfidence
+        by 13 to 15 points at 2.3 times the price · thread: That viral AI overconfidence
+        stat was the worst of three models"
+      last_used:
       provenance:
-        post_id: p_98e15393ee18
-        round_id: anti_slop:2026-12-01
-        report_label: 2026-11-12-auroc-cross-benchmark-comparability
-    - id: 2026-12-01-in-advani-s-tau2-bench-false-successes-a
-      summary: "In Advani's tau2-bench, false successes are about 45% of failures
-        in some domains and about 3% in telecom, so one detector has no single precision
-        · thread: At one setting, an AI failure detector's alarms were half wrong"
-      last_used: '2026-12-01'
+        post_id: p_058c4272d658
+        round_id: anti_slop:2026-12-02
+        report_label: 2026-11-18-kaddour-overconfidence-three-models
+    - id: 2026-12-02-claude-opus-4-5-sorted-good-patches-from
+      summary: 'Claude Opus 4.5 sorted good patches from bad better before writing
+        them (0.64) than after (0.55) in a 100-task test · thread: That viral AI overconfidence
+        stat was the worst of three models'
+      last_used:
       provenance:
-        post_id: p_20e0f7b3b3f2
-        round_id: anti_slop:2026-12-01
-        report_label: 2026-11-12-auroc-cross-benchmark-comparability
+        post_id: p_7f6523c2e5df
+        round_id: anti_slop:2026-12-02
+        report_label: 2026-11-18-kaddour-overconfidence-three-models
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-01-at-one-setting-an-ai-failure-detector-s.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-02-that-viral-ai-overconfidence-stat-was-th.png
