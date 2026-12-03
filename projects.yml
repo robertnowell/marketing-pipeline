@@ -394,7 +394,7 @@ research:
       summary: "In Kaddour's 2026 test, all 9 self-forecast setups scored worse than
         quoting one flat pass rate (my arithmetic) · thread: That viral AI overconfidence
         stat was the worst of three models"
-      last_used:
+      last_used: '2026-12-02'
       provenance:
         post_id: p_0fb04efcde5d
         round_id: anti_slop:2026-12-02
@@ -403,7 +403,7 @@ research:
       summary: "Claude's confidence fell from 58% to 17% as it worked through coding
         tasks it solved 27% of the time · thread: That viral AI overconfidence stat
         was the worst of three models"
-      last_used:
+      last_used: '2026-12-02'
       provenance:
         post_id: p_3ad22abbf4af
         round_id: anti_slop:2026-12-02
@@ -412,7 +412,7 @@ research:
       summary: "A quote-matching fact check could pass \"AI code review is 22% accurate\"\
         , though Kaddour's 2026 paper never measured review · thread: That viral AI
         overconfidence stat was the worst of three models"
-      last_used:
+      last_used: '2026-12-02'
       provenance:
         post_id: p_32d62cb5bdcb
         round_id: anti_slop:2026-12-02
@@ -421,7 +421,7 @@ research:
       summary: "In Kaddour's 2026 test, asking agents to hunt for bugs cut overconfidence
         by 13 to 15 points at 2.3 times the price · thread: That viral AI overconfidence
         stat was the worst of three models"
-      last_used:
+      last_used: '2026-12-02'
       provenance:
         post_id: p_058c4272d658
         round_id: anti_slop:2026-12-02
@@ -430,7 +430,7 @@ research:
       summary: 'Claude Opus 4.5 sorted good patches from bad better before writing
         them (0.64) than after (0.55) in a 100-task test · thread: That viral AI overconfidence
         stat was the worst of three models'
-      last_used:
+      last_used: '2026-12-02'
       provenance:
         post_id: p_7f6523c2e5df
         round_id: anti_slop:2026-12-02

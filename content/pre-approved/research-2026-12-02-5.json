@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-02-5",
+  "date": "2026-12-02",
+  "project": "research",
+  "angle": "2026-12-02-claude-opus-4-5-sorted-good-patches-from",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "The viral stat on overconfident AI coding agents, 22% success vs. 77% predicted, is the worst of three models tested. GPT-5.2-Codex hit 35% and predicted 73%, Claude Opus 4.5 hit 27% and predicted 61%. Don't let an agent's self-grade approve its code.\n\nSource: arXiv paper, 100 coding tasks"
+    }
+  ]
+}

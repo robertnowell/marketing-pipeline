@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-02-1",
+  "date": "2026-12-02",
+  "project": "research",
+  "angle": "2026-12-02-in-kaddour-s-2026-test-all-9-self-foreca",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "AI coding agents overrate their own finished work. The quoted case, 22% success vs 77% predicted, is the worst of three in Kaddour's 100-task paper on agent self-forecasts. GPT-5.2-Codex: 35% actual, 73% predicted. Claude Opus 4.5: 27% vs 61%. Don't read agent confidence as a pass rate."
+    }
+  ]
+}

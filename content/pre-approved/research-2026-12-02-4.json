@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-02-4",
+  "date": "2026-12-02",
+  "project": "research",
+  "angle": "2026-12-02-in-kaddour-s-2026-test-asking-agents-to",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "AI coding agents still overrate their work when told to hunt for bugs. That framing cut overconfidence by up to 15 points versus checking correctness. Before it, one predicted 77% success and managed 22%. Don't treat self-grades as QA. Source: Kaddour's paper testing agents on 100 coding tasks."
+    }
+  ]
+}

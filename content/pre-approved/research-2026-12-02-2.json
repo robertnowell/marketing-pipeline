@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-02-2",
+  "date": "2026-12-02",
+  "project": "research",
+  "angle": "2026-12-02-claude-s-confidence-fell-from-58-to-17-a",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "That viral AI overconfidence stat, 77% predicted success vs. 22% actual, was the worst of three models. Claude Opus 4.5 predicted 61% and solved 27%, still far too high. Don't ship on an agent's self-grade. Source: Kaddour's arXiv study of 100 coding tasks."
+    }
+  ]
+}
