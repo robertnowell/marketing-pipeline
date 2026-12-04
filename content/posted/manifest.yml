@@ -9639,3 +9639,15 @@
   angle: echo:2026-12-02:coding-agents
   source_id: echo-2026-12-02
   posted_at: '2026-12-03'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3tajksocp2s
+  angle: angle:sib-2026-12-02-2026-11-26-asking-agents-1
+  source_id: research-2026-12-02-sib-2026-11-26-asking-agents-1
+  posted_at: '2026-12-04'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3tajyro2y25
+  angle: 2026-12-02-in-kaddour-s-2026-test-all-9-self-foreca
+  source_id: ''
+  posted_at: '2026-12-04'
