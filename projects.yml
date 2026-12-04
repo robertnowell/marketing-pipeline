@@ -412,7 +412,7 @@ research:
       summary: "A quote-matching fact check could pass \"AI code review is 22% accurate\"\
         , though Kaddour's 2026 paper never measured review · thread: That viral AI
         overconfidence stat was the worst of three models"
-      last_used: '2026-12-02'
+      last_used: '2026-12-04'
       provenance:
         post_id: p_32d62cb5bdcb
         round_id: anti_slop:2026-12-02
