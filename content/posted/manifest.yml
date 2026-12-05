@@ -9669,3 +9669,39 @@
   angle: 2026-12-02-in-kaddour-s-2026-test-asking-agents-to
   source_id: ''
   posted_at: '2026-12-04'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3w5uo7ogb2a
+  angle: echo:2026-12-04:mcp
+  source_id: echo-2026-12-04
+  posted_at: '2026-12-05'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3w5urf4f225
+  angle: 2026-12-04-claude-s-bug-hunt-review-scored-0-26-on
+  source_id: research-2026-12-04-1
+  posted_at: '2026-12-05'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3w5utqzaa2t
+  angle: 2026-12-04-asked-for-more-critique-gpt-4o-accepted
+  source_id: research-2026-12-04-2
+  posted_at: '2026-12-05'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3w5uw2mok2j
+  angle: 2026-12-04-an-agent-that-audited-its-own-work-solve
+  source_id: research-2026-12-04-3
+  posted_at: '2026-12-05'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3w5uyhll527
+  angle: 2026-12-04-kaddour-s-2026-drop-from-72-to-45-overco
+  source_id: research-2026-12-04-4
+  posted_at: '2026-12-05'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3w5v2qxaj2a
+  angle: 2026-12-04-kaddour-s-2026-paper-says-a-simple-resca
+  source_id: research-2026-12-04-5
+  posted_at: '2026-12-05'
