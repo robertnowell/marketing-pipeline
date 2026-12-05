@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-04",
+  "date": "2026-12-04",
+  "project": "echo",
+  "angle": "echo:2026-12-04:mcp",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "the auth part is the real win. a cli can keep the token out of the agent's context too, but every tool does it its own way. mcp turned that into one pattern you set up once",
+      "quote": {
+        "uri": "at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n3umsda47s2k",
+        "cid": "bafyreid7mmx7aiu3t6mjq7eyqlh4xii3cy6cenu6ezvdd7idorptm5fxsu"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to keremavsr.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "MCP",
+    "topic_growth": 1.1,
+    "trend_score": 1.51,
+    "source_uri": "at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n3umsda47s2k",
+    "source_url": "https://bsky.app/profile/timkellogg.me/post/3n3umsda47s2k",
+    "source_author": "timkellogg.me",
+    "source_engagement": 44,
+    "reply_url": "https://bsky.app/profile/keremavsr.bsky.social/post/3n3usb2d6h22n",
+    "reply_author": "keremavsr.bsky.social",
+    "reply_likes": 1,
+    "judge_reason": "The reply makes a clear technical point about MCP auth versus per-tool CLI token handling, and its author posts as a person building with agents."
+  }
+}
