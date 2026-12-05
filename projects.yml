@@ -353,87 +353,106 @@ research:
   channels:
     - bluesky
   facts:
-    - "The statistic is stated verbatim in the paper's abstract and is the Gemini
-      3 Pro post-execution figure.. Two agents independently retrieved it from arXiv
-      abs and HTML full text. (Sources 1, 2) > \"All results exhibit agentic overconfidence:
-      some agents that succeed only 22% of the time predict 77% success.\""
-    - "The other two models match the angle's numbers: GPT-5.2-Codex 35→73 and Claude
-      Opus 4.5 27→61.. Figure 1 caption and Section 3.2 give true rates of 35/22/27%.
-      (Sources 1, 2) > \"Post-execution agents predict 73% success for GPT (base rate
-      35%), 77% for Gemini (base rate 22%), … and 61% for Claude (base rate 27%).\""
-    - "\"Worst of three\" is correct on the gap and on the base rate.. Table 2 overconfidence
-      values reported as Gemini +0.55, GPT +0.39, Claude +0.34 (one agent notes GPT
-      rounds to 38 pp from the text figures). The conclusion states \"up to a 55pp
-      gap\". The full-text details were read through WebFetch's summarizer, not directly.
-      (Source 2)"
-    - The setting is agentic coding self-prediction, not review of humans' 
-      work.. 100 tasks sampled at random from SWE-bench Pro; agents give 
-      probability estimates before, during, and after execution. (Source 2)
-    - The paper has a mitigation result a viral post would likely omit.. Framing
-      the post-execution check as bug-finding rather than correctness 
-      verification reduced overconfidence by up to 15 points (derived 
-      adversarial values roughly GPT ~61%, Gemini ~62%, Opus ~47%, still well 
-      above true rates). Pre-execution assessment, with less information, tended
-      to discriminate better than post-execution…
-    - "Overconfidence varies by timing and model: Opus is slightly underconfident
-      at the 75% execution checkpoint.. Mid-execution estimates fall as work proceeds
-      (e.g. Opus 58% → 37% → 17% at 25/50/75%; Gemini 87% → 80% → 67%). Gemini's pre-execution
-      figure is reported near 99%. Single-source, partly from figure-text summaries.
-      (Source 2)"
-    - 'Independent work finds the same direction of overconfidence.. Barkan, Black,
-      Sourbut (arXiv 2512.24661; BigCodeBench, a contract-acceptance game, SWE-Bench
-      Verified): "All LLMs we tested are overconfident, but most predict their success
-      with better-than-random discriminatory power." Salesforce (2601.15778) and a
-      2026 clarification-seeking paper (2606.19559) were seen only as snippets. (Sources…'
+    - 'The 72/45 sentence. "Adversarial prompting partially mitigates this: the overconfident-failure
+      rate drops from 72% (standard review) to 45% (adversarial review)." (§3.2) The
+      preceding sentences define overconfident as predicted ≥ 0.7 on a failing instance,
+      for a 62% figure pooled "across all models and methods." Whether the 72/45 pair
+      uses the same threshold and pooling is not restated. [Tier 1,…'
+    - 'The cost side is not reported. The 11% underconfidence figure (passing patches
+      scored below 0.3) pools all models and methods; there is no adversarial-only
+      value. Mean confidence on passing patches did fall under the bug-hunt prompt:
+      by 0.11 (GPT), 0.05 (Gemini) and 0.08 (Claude). [Tier 1, source 1] Likely.'
+    - 'The rescaling sentence. "For GPT, the shift is nearly identical on passing
+      and failing instances (0.11 vs. 0.12, p=0.70), and AUROC is unchanged (Table
+      2: 0.58→0.55). This is a pure uniform shift: post-hoc Platt scaling of standard
+      post-execution predictions achieves better calibration than adversarial prompting
+      (ECE 0.01 vs. 0.30), confirming that the adversarial framing adds no signal
+      for GPT…'
+    - How the 0.01 was fitted is not disclosed. No train/test split, 
+      cross-validation or fitting procedure is described, no Platt Brier score 
+      is given, and Platt is absent from Table 2. A search of the main analysis 
+      scripts in the authors' repository found no Platt or logistic fit, and no 
+      released per-instance predictions. The search did not cover every file or 
+      branch. [Tier 1, sources 1 and 2] Likely.
+    - The other two models behave differently. The shift was larger on failing 
+      instances (Gemini 0.18 vs 0.05; Claude 0.16 vs 0.08), with AUROC 0.51→0.57
+      and 0.55→0.64. The authors call this "genuinely better signal, not merely 
+      a location shift," and note that the differences are not individually 
+      significant (p=0.18, p=0.09). [Tier 1, source 1] Likely for the numbers; 
+      the improvement itself is unproven.
+    - ECE and Brier are not defined. The paper names the metrics but states no 
+      bin count, binning scheme or formula, and has no appendix. [Tier 1, source
+      1] Likely.
+    - 'The reviewer could not run code. Both review prompts say "You CANNOT modify
+      files, execute code, or install packages." The bug-hunt prompt in the repository
+      includes "Actively try to find flaws. Do not assume the patch is correct." [Tier
+      1, sources 1 and 2; repository text read through a summarizing fetch tool] Likely.
+      ### Table 2 against a constant guess'
+    - Every condition loses to the base rate on Brier score (lower is better). 
+      The paper makes no such comparison; the constant column is our arithmetic,
+      p(1−p). | Model (pass rate) | Pre-execution | Standard review | Bug-hunt 
+      review | Constant guess | |---|---|---|---|---| | GPT-5.2-Codex (35%) | 
+      0.33 | 0.40 | 0.31 | 0.2275 | | Gemini 3 Pro (22%) | 0.77 | 0.65 | 0.51 | 
+      0.1716 | | Claude Opus 4.5 (27%)…
+    - "Discrimination is weak and uncertain. GPT AUROC: 0.58 [0.46, 0.70] standard,
+      0.55 [0.42, 0.68] bug-hunt. Claude: 0.55 [0.42, 0.67] and 0.64 [0.51, 0.76].
+      Gemini bug-hunt: 0.57 [0.43, 0.70]. Of these intervals only Claude's bug-hunt
+      one excludes 0.5 (chance). [Tier 1, source 1] Likely. ### What rescaling can
+      and cannot do"
+    - A rising monotone rescaling keeps the ranking. It changes what the numbers
+      mean, not which patch scores higher, so it cannot raise AUROC. Platt 
+      preserves order only when the fitted slope is positive; isotonic 
+      regression creates ties and can change AUC. [Tier 1/2, sources 3, 4] 
+      Established.
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-11-18-kaddour-overconfidence-three-models' dated 2026-12-02, 
-      and from a simulated review round where 7 agent-written posts were ranked 
-      by votes.
+      report '2026-12-03-bug-hunt-prompt-vs-rescaling' dated 2026-12-04, and 
+      from a simulated review round where 10 agent-written posts were ranked by 
+      votes.
   angles:
-    - id: 2026-12-02-in-kaddour-s-2026-test-all-9-self-foreca
-      summary: "In Kaddour's 2026 test, all 9 self-forecast setups scored worse than
-        quoting one flat pass rate (my arithmetic) · thread: That viral AI overconfidence
-        stat was the worst of three models"
-      last_used: '2026-12-04'
+    - id: 2026-12-04-claude-s-bug-hunt-review-scored-0-26-on
+      summary: "Claude's bug-hunt review scored 0.26 on its own code; saying \"27%\"\
+        \ every time scores 0.20 · thread: AI reviewing its own code predicted success
+        worse than a flat guess"
+      last_used:
       provenance:
-        post_id: p_0fb04efcde5d
-        round_id: anti_slop:2026-12-02
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
-    - id: 2026-12-02-claude-s-confidence-fell-from-58-to-17-a
-      summary: "Claude's confidence fell from 58% to 17% as it worked through coding
-        tasks it solved 27% of the time · thread: That viral AI overconfidence stat
-        was the worst of three models"
-      last_used: '2026-12-04'
+        post_id: p_cf30712596d5
+        round_id: anti_slop:2026-12-04
+        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
+    - id: 2026-12-04-asked-for-more-critique-gpt-4o-accepted
+      summary: "Asked for more critique, GPT-4o accepted 26.8% of correct code, down
+        from 73.8%, in Jin and Chen's test · thread: AI reviewing its own code predicted
+        success worse than a flat guess"
+      last_used:
       provenance:
-        post_id: p_3ad22abbf4af
-        round_id: anti_slop:2026-12-02
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
-    - id: 2026-12-02-a-quote-matching-fact-check-could-pass-a
-      summary: "A quote-matching fact check could pass \"AI code review is 22% accurate\"\
-        , though Kaddour's 2026 paper never measured review · thread: That viral AI
-        overconfidence stat was the worst of three models"
-      last_used: '2026-12-04'
+        post_id: p_106e5b0bce93
+        round_id: anti_slop:2026-12-04
+        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
+    - id: 2026-12-04-an-agent-that-audited-its-own-work-solve
+      summary: 'An agent that audited its own work solved 184 of 500 tasks. One attempt
+        with no audit did better, at 37.8% · thread: AI reviewing its own code predicted
+        success worse than a flat guess'
+      last_used:
       provenance:
-        post_id: p_32d62cb5bdcb
-        round_id: anti_slop:2026-12-02
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
-    - id: 2026-12-02-in-kaddour-s-2026-test-asking-agents-to
-      summary: "In Kaddour's 2026 test, asking agents to hunt for bugs cut overconfidence
-        by 13 to 15 points at 2.3 times the price · thread: That viral AI overconfidence
-        stat was the worst of three models"
-      last_used: '2026-12-04'
+        post_id: p_c4c129d8aee3
+        round_id: anti_slop:2026-12-04
+        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
+    - id: 2026-12-04-kaddour-s-2026-drop-from-72-to-45-overco
+      summary: "Kaddour's 2026 drop from 72% to 45% overconfident failures could happen
+        without the AI spotting a single new bug · thread: AI reviewing its own code
+        predicted success worse than a flat guess"
+      last_used:
       provenance:
-        post_id: p_058c4272d658
-        round_id: anti_slop:2026-12-02
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
-    - id: 2026-12-02-claude-opus-4-5-sorted-good-patches-from
-      summary: 'Claude Opus 4.5 sorted good patches from bad better before writing
-        them (0.64) than after (0.55) in a 100-task test · thread: That viral AI overconfidence
-        stat was the worst of three models'
-      last_used: '2026-12-02'
+        post_id: p_983da37f704f
+        round_id: anti_slop:2026-12-04
+        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
+    - id: 2026-12-04-kaddour-s-2026-paper-says-a-simple-resca
+      summary: "Kaddour's 2026 paper says a simple rescaling got GPT's calibration
+        error to 0.01. It doesn't say how that was fitted · thread: AI reviewing its
+        own code predicted success worse than a flat guess"
+      last_used:
       provenance:
-        post_id: p_7f6523c2e5df
-        round_id: anti_slop:2026-12-02
-        report_label: 2026-11-18-kaddour-overconfidence-three-models
+        post_id: p_3599749027a6
+        round_id: anti_slop:2026-12-04
+        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-02-that-viral-ai-overconfidence-stat-was-th.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-04-ai-reviewing-its-own-code-predicted-succ.png
