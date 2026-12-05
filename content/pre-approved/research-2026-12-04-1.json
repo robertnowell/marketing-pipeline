@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-04-1",
+  "date": "2026-12-04",
+  "project": "research",
+  "angle": "2026-12-04-claude-s-bug-hunt-review-scored-0-26-on",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "On code it judged, Claude Opus 4.5's bug-hunt review scored 0.26 Brier. Guessing its 27% pass rate every time scores about 0.20. Lower is better. Don't ship on an AI reviewer's confidence number. Source: Kaddour et al., arXiv 2602.06948; flat-guess math is ours."
+    }
+  ]
+}

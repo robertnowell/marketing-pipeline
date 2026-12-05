@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-04-2",
+  "date": "2026-12-04",
+  "project": "research",
+  "angle": "2026-12-04-asked-for-more-critique-gpt-4o-accepted",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "AI code reviewers, asked how likely a patch was to work, did worse than guessing one fixed number. GPT-5.2-Codex hunting bugs scored 0.31, the flat guess 0.2275 (Brier, lower wins). Don't ship on that confidence. No code was run. My math on a paper's Table 2."
+    }
+  ]
+}

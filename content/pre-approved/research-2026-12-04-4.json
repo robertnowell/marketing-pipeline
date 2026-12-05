@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-04-4",
+  "date": "2026-12-04",
+  "project": "research",
+  "angle": "2026-12-04-kaddour-s-2026-drop-from-72-to-45-overco",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Telling an AI code reviewer to hunt bugs may just lower its confidence. In Kaddour et al.'s paper, overconfident failures fell from 72% to 45%. But GPT's scores dropped almost equally on passing and failing patches (0.11 vs. 0.12). Don't read that drop as proof it can tell them apart better."
+    }
+  ]
+}

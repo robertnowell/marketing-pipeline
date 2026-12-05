@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-04-5",
+  "date": "2026-12-04",
+  "project": "research",
+  "angle": "2026-12-04-kaddour-s-2026-paper-says-a-simple-resca",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Asked whether a code patch would pass, AI reviewers that couldn't run it did worse than a flat guess. In Kaddour et al.'s paper, GPT's bug-hunt review scored 0.31 in Brier error (lower is better). Always guessing the 35% pass rate scores 0.2275, by our math. Run the tests."
+    }
+  ]
+}

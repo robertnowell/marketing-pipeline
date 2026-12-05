@@ -413,7 +413,7 @@ research:
       summary: "Claude's bug-hunt review scored 0.26 on its own code; saying \"27%\"\
         \ every time scores 0.20 · thread: AI reviewing its own code predicted success
         worse than a flat guess"
-      last_used:
+      last_used: '2026-12-04'
       provenance:
         post_id: p_cf30712596d5
         round_id: anti_slop:2026-12-04
@@ -422,7 +422,7 @@ research:
       summary: "Asked for more critique, GPT-4o accepted 26.8% of correct code, down
         from 73.8%, in Jin and Chen's test · thread: AI reviewing its own code predicted
         success worse than a flat guess"
-      last_used:
+      last_used: '2026-12-04'
       provenance:
         post_id: p_106e5b0bce93
         round_id: anti_slop:2026-12-04
@@ -431,7 +431,7 @@ research:
       summary: 'An agent that audited its own work solved 184 of 500 tasks. One attempt
         with no audit did better, at 37.8% · thread: AI reviewing its own code predicted
         success worse than a flat guess'
-      last_used:
+      last_used: '2026-12-04'
       provenance:
         post_id: p_c4c129d8aee3
         round_id: anti_slop:2026-12-04
@@ -440,7 +440,7 @@ research:
       summary: "Kaddour's 2026 drop from 72% to 45% overconfident failures could happen
         without the AI spotting a single new bug · thread: AI reviewing its own code
         predicted success worse than a flat guess"
-      last_used:
+      last_used: '2026-12-04'
       provenance:
         post_id: p_983da37f704f
         round_id: anti_slop:2026-12-04
@@ -449,7 +449,7 @@ research:
       summary: "Kaddour's 2026 paper says a simple rescaling got GPT's calibration
         error to 0.01. It doesn't say how that was fitted · thread: AI reviewing its
         own code predicted success worse than a flat guess"
-      last_used:
+      last_used: '2026-12-04'
       provenance:
         post_id: p_3599749027a6
         round_id: anti_slop:2026-12-04

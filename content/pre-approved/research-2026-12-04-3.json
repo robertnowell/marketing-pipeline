@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-04-3",
+  "date": "2026-12-04",
+  "project": "research",
+  "angle": "2026-12-04-an-agent-that-audited-its-own-work-solve",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "AI reviewers forecasting whether code patches pass did worse than always guessing the average pass rate. Gemini 3 Pro, told to hunt bugs: 0.51 Brier error vs 0.1716 (lower wins). That comparison is our math on a paper's table. Reviewers couldn't run code. Run the tests."
+    }
+  ]
+}
