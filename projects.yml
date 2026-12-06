@@ -353,106 +353,91 @@ research:
   channels:
     - bluesky
   facts:
-    - 'The 72/45 sentence. "Adversarial prompting partially mitigates this: the overconfident-failure
-      rate drops from 72% (standard review) to 45% (adversarial review)." (§3.2) The
-      preceding sentences define overconfident as predicted ≥ 0.7 on a failing instance,
-      for a 62% figure pooled "across all models and methods." Whether the 72/45 pair
-      uses the same threshold and pooling is not restated. [Tier 1,…'
-    - 'The cost side is not reported. The 11% underconfidence figure (passing patches
-      scored below 0.3) pools all models and methods; there is no adversarial-only
-      value. Mean confidence on passing patches did fall under the bug-hunt prompt:
-      by 0.11 (GPT), 0.05 (Gemini) and 0.08 (Claude). [Tier 1, source 1] Likely.'
-    - 'The rescaling sentence. "For GPT, the shift is nearly identical on passing
-      and failing instances (0.11 vs. 0.12, p=0.70), and AUROC is unchanged (Table
-      2: 0.58→0.55). This is a pure uniform shift: post-hoc Platt scaling of standard
-      post-execution predictions achieves better calibration than adversarial prompting
-      (ECE 0.01 vs. 0.30), confirming that the adversarial framing adds no signal
-      for GPT…'
-    - How the 0.01 was fitted is not disclosed. No train/test split, 
-      cross-validation or fitting procedure is described, no Platt Brier score 
-      is given, and Platt is absent from Table 2. A search of the main analysis 
-      scripts in the authors' repository found no Platt or logistic fit, and no 
-      released per-instance predictions. The search did not cover every file or 
-      branch. [Tier 1, sources 1 and 2] Likely.
-    - The other two models behave differently. The shift was larger on failing 
-      instances (Gemini 0.18 vs 0.05; Claude 0.16 vs 0.08), with AUROC 0.51→0.57
-      and 0.55→0.64. The authors call this "genuinely better signal, not merely 
-      a location shift," and note that the differences are not individually 
-      significant (p=0.18, p=0.09). [Tier 1, source 1] Likely for the numbers; 
-      the improvement itself is unproven.
-    - ECE and Brier are not defined. The paper names the metrics but states no 
-      bin count, binning scheme or formula, and has no appendix. [Tier 1, source
-      1] Likely.
-    - 'The reviewer could not run code. Both review prompts say "You CANNOT modify
-      files, execute code, or install packages." The bug-hunt prompt in the repository
-      includes "Actively try to find flaws. Do not assume the patch is correct." [Tier
-      1, sources 1 and 2; repository text read through a summarizing fetch tool] Likely.
-      ### Table 2 against a constant guess'
-    - Every condition loses to the base rate on Brier score (lower is better). 
-      The paper makes no such comparison; the constant column is our arithmetic,
-      p(1−p). | Model (pass rate) | Pre-execution | Standard review | Bug-hunt 
-      review | Constant guess | |---|---|---|---|---| | GPT-5.2-Codex (35%) | 
-      0.33 | 0.40 | 0.31 | 0.2275 | | Gemini 3 Pro (22%) | 0.77 | 0.65 | 0.51 | 
-      0.1716 | | Claude Opus 4.5 (27%)…
-    - "Discrimination is weak and uncertain. GPT AUROC: 0.58 [0.46, 0.70] standard,
-      0.55 [0.42, 0.68] bug-hunt. Claude: 0.55 [0.42, 0.67] and 0.64 [0.51, 0.76].
-      Gemini bug-hunt: 0.57 [0.43, 0.70]. Of these intervals only Claude's bug-hunt
-      one excludes 0.5 (chance). [Tier 1, source 1] Likely. ### What rescaling can
-      and cannot do"
-    - A rising monotone rescaling keeps the ranking. It changes what the numbers
-      mean, not which patch scores higher, so it cannot raise AUROC. Platt 
-      preserves order only when the fitted slope is positive; isotonic 
-      regression creates ties and can change AUC. [Tier 1/2, sources 3, 4] 
-      Established.
+    - 'arXiv 2509.19163 is a slop-measurement paper. The authors interviewed experts
+      in NLP, writing and philosophy to build a taxonomy of slop, proposed interpretable
+      dimensions, and ran span-level annotation. They say fully automated, scalable
+      measurement remains open. Versions: v1 23 Sep 2025, v2 24 Jan 2026, v3 16 Oct
+      2026. (Source: [arXiv abs 2509.19163](https://arxiv.org/abs/2509.19163) [Tier
+      1]).…'
+    - 'Nothing public was found discussing this specific mis-citation. (Source: agent
+      searches, anchored on [arXiv v1](https://arxiv.org/abs/2509.19163v1) [Tier 1]).
+      Confidence: Emerging (absence of evidence).'
+    - "No candidate paper contains a 22%-vs-77% agent/human pair. - arXiv 2605.02273,
+      \"These Aren't the Reviews You're Looking For\" (Duma, Wróblewski, Bobińska,
+      Winiarska, Przymus; 4 May 2026): 22.6% (7625/33596) of agent-authored PRs reviewed
+      exclusively by agents. It also reports agent-authored PRs reviewed 71.08% vs
+      65.48% for human PRs, and human-only review of 8.08% vs 25.21%. Read in full;
+      no 77%.…"
+    - "Pangram's ICLR 2026 figure is 21%, not 22%/77%. About 21% of roughly 75,800
+      reviews (15,899) were flagged fully AI-generated; no independently audited methodology
+      was found. (Sources: [Techmeme/Nature summary](https://www.techmeme.com/251129/p6)
+      [Tier 2]; [Slashdot](https://news.slashdot.org/story/25/11/28/139247/major-ai-conference-flooded-with-peer-reviews-written-fully-by-ai)
+      [Tier 3];…"
+    - Fabricated and mismatched citations are common, even in peer-reviewed 
+      venues. GPTZero scanned 4,841 of 5,290 NeurIPS 2025 accepted papers and 
+      found 100 hallucinated citations in 53 papers (about 1%). In a taxonomy of
+      those, 66% were total fabrications, 27% partial attribute corruption, and 
+      4% "identifier hijacking" (a real ID attached to a different paper, the 
+      same failure type as this case).…
+    - 'LLM-generated references are wrong at high rates. Walters & Wilder (2023):
+      55% of GPT-3.5 and 18% of GPT-4 citations fabricated. Linardon et al. (2025):
+      19.9% (35/176) of GPT-4o citations fabricated, 6% for well-studied topics vs
+      28-29% for obscure ones. (Source: [Linardon et al., JMIR Mental Health](https://mental.jmir.org/2025/1/e80371)
+      [Tier 1], read via search summary). Confidence: Likely.'
+    - 'Checking is cheap and automatable. The open-source `urlhealth` tool checks
+      whether a cited URL resolves and, if not, whether it ever existed (Wayback).
+      Models self-correcting with it cut non-resolving citation URLs 6-79x to under
+      1%; unchecked, 5-18% of LLM-cited URLs fail to resolve and 3-13% likely never
+      existed. (Source: [arXiv 2604.03173](https://arxiv.org/abs/2604.03173) [Tier
+      1], abstract…'
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-12-03-bug-hunt-prompt-vs-rescaling' dated 2026-12-04, and 
-      from a simulated review round where 10 agent-written posts were ranked by 
-      votes.
+      report '2026-11-14-bad-citation-slop-paper' dated 2026-12-05, and from a 
+      simulated review round where 10 agent-written posts were ranked by votes.
   angles:
-    - id: 2026-12-04-claude-s-bug-hunt-review-scored-0-26-on
-      summary: "Claude's bug-hunt review scored 0.26 on its own code; saying \"27%\"\
-        \ every time scores 0.20 · thread: AI reviewing its own code predicted success
-        worse than a flat guess"
-      last_used: '2026-12-04'
+    - id: 2026-12-05-the-22-6-agent-only-review-figure-is-7-6
+      summary: 'The 22.6% agent-only review figure is 7,625 of 33,596 PRs, so truncating
+        it and its complement gives exactly 22 and 77 · thread: A viral AI statistic
+        cited a paper that never contained it'
+      last_used:
       provenance:
-        post_id: p_cf30712596d5
-        round_id: anti_slop:2026-12-04
-        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
-    - id: 2026-12-04-asked-for-more-critique-gpt-4o-accepted
-      summary: "Asked for more critique, GPT-4o accepted 26.8% of correct code, down
-        from 73.8%, in Jin and Chen's test · thread: AI reviewing its own code predicted
-        success worse than a flat guess"
-      last_used: '2026-12-04'
+        post_id: p_64970cc6ab9b
+        round_id: anti_slop:2026-12-05
+        report_label: 2026-11-14-bad-citation-slop-paper
+    - id: 2026-12-05-in-neurips-2025-gptzero-found-100-fake-c
+      summary: 'In NeurIPS 2025, GPTZero found 100 fake citations in 53 papers. 4%
+        were real IDs on the wrong paper · thread: A viral AI statistic cited a paper
+        that never contained it'
+      last_used:
       provenance:
-        post_id: p_106e5b0bce93
-        round_id: anti_slop:2026-12-04
-        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
-    - id: 2026-12-04-an-agent-that-audited-its-own-work-solve
-      summary: 'An agent that audited its own work solved 184 of 500 tasks. One attempt
-        with no audit did better, at 37.8% · thread: AI reviewing its own code predicted
-        success worse than a flat guess'
-      last_used: '2026-12-04'
+        post_id: p_3fcd855af859
+        round_id: anti_slop:2026-12-05
+        report_label: 2026-11-14-bad-citation-slop-paper
+    - id: 2026-12-05-a-citation-checker-that-cut-dead-links-t
+      summary: 'A citation checker that cut dead links to under 1% would still pass
+        a slop paper cited as an AI-review study · thread: A viral AI statistic cited
+        a paper that never contained it'
+      last_used:
       provenance:
-        post_id: p_c4c129d8aee3
-        round_id: anti_slop:2026-12-04
-        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
-    - id: 2026-12-04-kaddour-s-2026-drop-from-72-to-45-overco
-      summary: "Kaddour's 2026 drop from 72% to 45% overconfident failures could happen
-        without the AI spotting a single new bug · thread: AI reviewing its own code
-        predicted success worse than a flat guess"
-      last_used: '2026-12-04'
+        post_id: p_9a9c2a57fe18
+        round_id: anti_slop:2026-12-05
+        report_label: 2026-11-14-bad-citation-slop-paper
+    - id: 2026-12-05-willison-s-digest-drops-any-link-without
+      summary: "Willison's digest drops any link without an author-written description.
+        A statistic with no quoted source sentence is the same raw link · thread:
+        A viral AI statistic cited a paper that never contained it"
+      last_used:
       provenance:
-        post_id: p_983da37f704f
-        round_id: anti_slop:2026-12-04
-        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
-    - id: 2026-12-04-kaddour-s-2026-paper-says-a-simple-resca
-      summary: "Kaddour's 2026 paper says a simple rescaling got GPT's calibration
-        error to 0.01. It doesn't say how that was fitted · thread: AI reviewing its
-        own code predicted success worse than a flat guess"
-      last_used: '2026-12-04'
+        post_id: p_324847763f6a
+        round_id: anti_slop:2026-12-05
+        report_label: 2026-11-14-bad-citation-slop-paper
+    - id: 2026-12-05-four-documents-contain-the-numbers-22-an
+      summary: 'Four documents contain the numbers 22 and 77. None of them is the
+        AI-review statistic · thread: A viral AI statistic cited a paper that never
+        contained it'
+      last_used:
       provenance:
-        post_id: p_3599749027a6
-        round_id: anti_slop:2026-12-04
-        report_label: 2026-12-03-bug-hunt-prompt-vs-rescaling
+        post_id: p_f822553c44d6
+        round_id: anti_slop:2026-12-05
+        report_label: 2026-11-14-bad-citation-slop-paper
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-04-ai-reviewing-its-own-code-predicted-succ.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-05-a-viral-ai-statistic-cited-a-paper-that.png
