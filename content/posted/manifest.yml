@@ -9705,3 +9705,39 @@
   angle: 2026-12-04-kaddour-s-2026-paper-says-a-simple-resca
   source_id: research-2026-12-04-5
   posted_at: '2026-12-05'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3yoet352u26
+  angle: echo:2026-12-05:vibe-coding
+  source_id: echo-2026-12-05
+  posted_at: '2026-12-06'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3yoewecg22b
+  angle: 2026-12-05-the-22-6-agent-only-review-figure-is-7-6
+  source_id: research-2026-12-05-1
+  posted_at: '2026-12-06'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3yoeys3p52r
+  angle: 2026-12-05-in-neurips-2025-gptzero-found-100-fake-c
+  source_id: research-2026-12-05-2
+  posted_at: '2026-12-06'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3yof33xwk2b
+  angle: 2026-12-05-a-citation-checker-that-cut-dead-links-t
+  source_id: research-2026-12-05-3
+  posted_at: '2026-12-06'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3yof5kxck2j
+  angle: 2026-12-05-willison-s-digest-drops-any-link-without
+  source_id: research-2026-12-05-4
+  posted_at: '2026-12-06'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n3yof7y36v2t
+  angle: 2026-12-05-four-documents-contain-the-numbers-22-an
+  source_id: research-2026-12-05-5
+  posted_at: '2026-12-06'
