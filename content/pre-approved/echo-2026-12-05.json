@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-05",
+  "date": "2026-12-05",
+  "project": "echo",
+  "angle": "echo:2026-12-05:vibe-coding",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "slop != vibe coding != one shot != AI assisted development \n\nvibe coding: you prompt roughly what you want, but let the model take the lead, you’re exploring, and just gently steering.",
+      "quote": {
+        "uri": "at://did:plc:gq4fo3u6tqzzdkjlwzpb23tj/app.bsky.feed.post/3n3wwboafzc2u",
+        "cid": "bafyreibqbaydf23mmbqg7cdrzpmg4dwsgk37faj74cupqbwdjjiijcet7m"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to faz.ms"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "vibe coding",
+    "topic_growth": 1.25,
+    "trend_score": 2.21,
+    "source_uri": "at://did:plc:gq4fo3u6tqzzdkjlwzpb23tj/app.bsky.feed.post/3n3wwboafzc2u",
+    "source_url": "https://bsky.app/profile/dame.is/post/3n3wwboafzc2u",
+    "source_author": "dame.is",
+    "source_engagement": 75,
+    "reply_url": "https://bsky.app/profile/faz.ms/post/3n3x5sop5lk2w",
+    "reply_author": "faz.ms",
+    "reply_likes": 17,
+    "judge_reason": "A concrete definition of vibe coding that stands alone under a question about how agents are used."
+  }
+}
