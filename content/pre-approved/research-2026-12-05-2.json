@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-05-2",
+  "date": "2026-12-05",
+  "project": "research",
+  "angle": "2026-12-05-in-neurips-2025-gptzero-found-100-fake-c",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "GPTZero found 100 hallucinated citations in 53 accepted NeurIPS 2025 papers. 4% were \"identifier hijacking\": a real paper ID attached to a different paper. A link that resolves proves nothing. Before you repeat a stat in a pitch or post, open the source and find the number yourself."
+    }
+  ]
+}

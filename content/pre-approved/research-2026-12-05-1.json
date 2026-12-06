@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-05-1",
+  "date": "2026-12-05",
+  "project": "research",
+  "angle": "2026-12-05-the-22-6-agent-only-review-figure-is-7-6",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "No paper we checked contains the 22%-vs-77% agent/human split going around. Closest real figure: 22.6% (7625/33596) of agent-authored pull requests got agent-only review (arXiv 2605.02273). Truncate it and its complement and you get 22 and 77. Open the source before you quote a stat."
+    }
+  ]
+}

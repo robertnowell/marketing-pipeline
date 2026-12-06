@@ -398,7 +398,7 @@ research:
       summary: 'The 22.6% agent-only review figure is 7,625 of 33,596 PRs, so truncating
         it and its complement gives exactly 22 and 77 · thread: A viral AI statistic
         cited a paper that never contained it'
-      last_used:
+      last_used: '2026-12-05'
       provenance:
         post_id: p_64970cc6ab9b
         round_id: anti_slop:2026-12-05
@@ -407,7 +407,7 @@ research:
       summary: 'In NeurIPS 2025, GPTZero found 100 fake citations in 53 papers. 4%
         were real IDs on the wrong paper · thread: A viral AI statistic cited a paper
         that never contained it'
-      last_used:
+      last_used: '2026-12-05'
       provenance:
         post_id: p_3fcd855af859
         round_id: anti_slop:2026-12-05
@@ -416,7 +416,7 @@ research:
       summary: 'A citation checker that cut dead links to under 1% would still pass
         a slop paper cited as an AI-review study · thread: A viral AI statistic cited
         a paper that never contained it'
-      last_used:
+      last_used: '2026-12-05'
       provenance:
         post_id: p_9a9c2a57fe18
         round_id: anti_slop:2026-12-05
@@ -425,7 +425,7 @@ research:
       summary: "Willison's digest drops any link without an author-written description.
         A statistic with no quoted source sentence is the same raw link · thread:
         A viral AI statistic cited a paper that never contained it"
-      last_used:
+      last_used: '2026-12-05'
       provenance:
         post_id: p_324847763f6a
         round_id: anti_slop:2026-12-05
@@ -434,7 +434,7 @@ research:
       summary: 'Four documents contain the numbers 22 and 77. None of them is the
         AI-review statistic · thread: A viral AI statistic cited a paper that never
         contained it'
-      last_used:
+      last_used: '2026-12-05'
       provenance:
         post_id: p_f822553c44d6
         round_id: anti_slop:2026-12-05

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-05-3",
+  "date": "2026-12-05",
+  "project": "research",
+  "angle": "2026-12-05-a-citation-checker-that-cut-dead-links-t",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "A viral AI statistic cited arXiv 2509.19163 as its source. That paper is a taxonomy of slop built from expert interviews, not a study of AI-written reviews. The link resolves, so a link checker passes it. Open the paper and search for the number before you repeat a stat."
+    }
+  ]
+}
