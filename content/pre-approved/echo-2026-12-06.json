@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-06",
+  "date": "2026-12-06",
+  "project": "echo",
+  "angle": "echo:2026-12-06:coding-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Computer chips have been used to design computer chips for like ages.",
+      "quote": {
+        "uri": "at://did:plc:oogxmzmgauh5ug2tfe5vc7wm/app.bsky.feed.post/3n3z7o6ahgk2s",
+        "cid": "bafyreiffa6vbuj6zuh4tt7wv6has6ll43w4kmadyglqsradl46uft5lbte"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to dneto.dev"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "coding agents",
+    "topic_growth": 0.74,
+    "trend_score": 1.11,
+    "source_uri": "at://did:plc:oogxmzmgauh5ug2tfe5vc7wm/app.bsky.feed.post/3n3z7o6ahgk2s",
+    "source_url": "https://bsky.app/profile/beenwrekt.bsky.social/post/3n3z7o6ahgk2s",
+    "source_author": "beenwrekt.bsky.social",
+    "source_engagement": 81,
+    "reply_url": "https://bsky.app/profile/dneto.dev/post/3n3zflz4hck2v",
+    "reply_author": "dneto.dev",
+    "reply_likes": 3,
+    "judge_reason": "The reply makes a followable historical comparison to the source's point that recursive self-improvement is ordinary tooling optimization."
+  }
+}
