@@ -421,7 +421,7 @@ research:
       summary: "Gemini's 77% confidence in Kaddour's 2026 study is an average of answers
         near 100 and near 0 · thread: A viral AI overconfidence statistic rests on
         just 100 coding tasks"
-      last_used:
+      last_used: '2026-12-06'
       provenance:
         post_id: p_df232d9b2db3
         round_id: anti_slop:2026-12-06
@@ -430,7 +430,7 @@ research:
       summary: "Kaddour's 100 coding tasks come from just 11 code repositories, so
         the usual 4-point error bar may be too narrow · thread: A viral AI overconfidence
         statistic rests on just 100 coding tasks"
-      last_used:
+      last_used: '2026-12-06'
       provenance:
         post_id: p_deb98d5da0a2
         round_id: anti_slop:2026-12-06
@@ -439,7 +439,7 @@ research:
       summary: 'OpenAI estimated in July 2026 that ~30% of SWE-bench Pro tasks are
         broken. The viral overconfidence stat was graded on that benchmark · thread:
         A viral AI overconfidence statistic rests on just 100 coding tasks'
-      last_used:
+      last_used: '2026-12-06'
       provenance:
         post_id: p_6b83e9749131
         round_id: anti_slop:2026-12-06
@@ -448,7 +448,7 @@ research:
       summary: "Gemini 3 Pro passed 22% in Kaddour's study. Scale's leaderboard has
         the same model at 43.3% · thread: A viral AI overconfidence statistic rests
         on just 100 coding tasks"
-      last_used:
+      last_used: '2026-12-06'
       provenance:
         post_id: p_f6d480829262
         round_id: anti_slop:2026-12-06
@@ -457,7 +457,7 @@ research:
       summary: "Kaddour's paper ran 100 coding tasks, but its Gemini confidence chart
         on page 5 counts 95 · thread: A viral AI overconfidence statistic rests on
         just 100 coding tasks"
-      last_used:
+      last_used: '2026-12-06'
       provenance:
         post_id: p_c084156507bf
         round_id: anti_slop:2026-12-06

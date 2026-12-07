@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-06-2",
+  "date": "2026-12-06",
+  "project": "research",
+  "angle": "2026-12-06-kaddour-s-100-coding-tasks-come-from-jus",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "An AI coding test had Google's Gemini 3 Pro passing 22 of 100 tasks. Scale's public leaderboard for the same benchmark lists it at 43.30. The cause of the gap is unknown. Don't pick a coding model on one score. Test it on your own work. The 22 comes from a paper by Kaddour et al."
+    }
+  ]
+}

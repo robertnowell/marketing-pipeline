@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-06-5",
+  "date": "2026-12-06",
+  "project": "research",
+  "angle": "2026-12-06-kaddour-s-paper-ran-100-coding-tasks-but",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "A study of AI coding agents tested 100 tasks, but its chart of how confident Google's Gemini was after attempting them counts only 95. We found no explanation in its 11 pages. Check the counts before you quote its overconfidence numbers. Source: Kaddour et al."
+    }
+  ]
+}

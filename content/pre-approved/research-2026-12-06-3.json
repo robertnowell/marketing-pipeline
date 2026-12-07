@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-06-3",
+  "date": "2026-12-06",
+  "project": "research",
+  "angle": "2026-12-06-openai-estimated-in-july-2026-that-30-of",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Google's Gemini 3 Pro rated its code 77% likely to work on average, yet passed 22 of 100 tasks (Kaddour et al.). But OpenAI estimated in July 2026 that ~30% of tasks in that test, SWE-bench Pro, are broken. I wouldn't quote the exact gap as settled."
+    }
+  ]
+}

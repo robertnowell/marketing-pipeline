@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-06-1",
+  "date": "2026-12-06",
+  "project": "research",
+  "angle": "2026-12-06-gemini-s-77-confidence-in-kaddour-s-2026",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "The 77% confidence reported for Google's Gemini on coding tasks is an average of two extremes. By our approximate chart count, 74 of 95 self-ratings were near 100% and 20 near 0. It passed about 20% of the first group and 25% of the second. Don't ship on its say-so."
+    }
+  ]
+}

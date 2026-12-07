@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-06-4",
+  "date": "2026-12-06",
+  "project": "research",
+  "angle": "2026-12-06-gemini-3-pro-passed-22-in-kaddour-s-stud",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "The same AI model has two very different coding scores. Gemini 3 Pro passed 22 of 100 SWE-bench Pro tasks in a study by Kaddour et al. Scale's public leaderboard for that test lists it at 43.30%. The cause is unknown. Before picking a model for your product, test it on your own tasks."
+    }
+  ]
+}
