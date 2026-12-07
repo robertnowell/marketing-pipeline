@@ -353,91 +353,114 @@ research:
   channels:
     - bluesky
   facts:
-    - 'arXiv 2509.19163 is a slop-measurement paper. The authors interviewed experts
-      in NLP, writing and philosophy to build a taxonomy of slop, proposed interpretable
-      dimensions, and ran span-level annotation. They say fully automated, scalable
-      measurement remains open. Versions: v1 23 Sep 2025, v2 24 Jan 2026, v3 16 Oct
-      2026. (Source: [arXiv abs 2509.19163](https://arxiv.org/abs/2509.19163) [Tier
-      1]).…'
-    - 'Nothing public was found discussing this specific mis-citation. (Source: agent
-      searches, anchored on [arXiv v1](https://arxiv.org/abs/2509.19163v1) [Tier 1]).
-      Confidence: Emerging (absence of evidence).'
-    - "No candidate paper contains a 22%-vs-77% agent/human pair. - arXiv 2605.02273,
-      \"These Aren't the Reviews You're Looking For\" (Duma, Wróblewski, Bobińska,
-      Winiarska, Przymus; 4 May 2026): 22.6% (7625/33596) of agent-authored PRs reviewed
-      exclusively by agents. It also reports agent-authored PRs reviewed 71.08% vs
-      65.48% for human PRs, and human-only review of 8.08% vs 25.21%. Read in full;
-      no 77%.…"
-    - "Pangram's ICLR 2026 figure is 21%, not 22%/77%. About 21% of roughly 75,800
-      reviews (15,899) were flagged fully AI-generated; no independently audited methodology
-      was found. (Sources: [Techmeme/Nature summary](https://www.techmeme.com/251129/p6)
-      [Tier 2]; [Slashdot](https://news.slashdot.org/story/25/11/28/139247/major-ai-conference-flooded-with-peer-reviews-written-fully-by-ai)
-      [Tier 3];…"
-    - Fabricated and mismatched citations are common, even in peer-reviewed 
-      venues. GPTZero scanned 4,841 of 5,290 NeurIPS 2025 accepted papers and 
-      found 100 hallucinated citations in 53 papers (about 1%). In a taxonomy of
-      those, 66% were total fabrications, 27% partial attribute corruption, and 
-      4% "identifier hijacking" (a real ID attached to a different paper, the 
-      same failure type as this case).…
-    - 'LLM-generated references are wrong at high rates. Walters & Wilder (2023):
-      55% of GPT-3.5 and 18% of GPT-4 citations fabricated. Linardon et al. (2025):
-      19.9% (35/176) of GPT-4o citations fabricated, 6% for well-studied topics vs
-      28-29% for obscure ones. (Source: [Linardon et al., JMIR Mental Health](https://mental.jmir.org/2025/1/e80371)
-      [Tier 1], read via search summary). Confidence: Likely.'
-    - 'Checking is cheap and automatable. The open-source `urlhealth` tool checks
-      whether a cited URL resolves and, if not, whether it ever existed (Wayback).
-      Models self-correcting with it cut non-resolving citation URLs 6-79x to under
-      1%; unchecked, 5-18% of LLM-cited URLs fail to resolve and 3-13% likely never
-      existed. (Source: [arXiv 2604.03173](https://arxiv.org/abs/2604.03173) [Tier
-      1], abstract…'
+    - 22 of 100 is the paper's count, and it comes with no interval.. Kaddour et
+      al. evaluate "100 tasks sampled at random from SWE-bench Pro" and note "as
+      few as 22 positive examples (Gemini)". Bootstrap 95% intervals appear for 
+      AUROC only. We saw no interval or standard error on any pass rate or 
+      overconfidence gap. (Source 1, Tier 1)
+    - "\"About 4 points\" is one standard error; the 95% interval is about twice as
+      wide on each side.. sqrt(0.22 × 0.78 / 100) = 4.14 points. The 95% normal margin
+      is ±8.1; Wilson gives 15.0% to 31.1%. Polling convention reads \"margin of sampling
+      error\" as the 95% figure: \"Generally, pollsters calculate the MOSE using a
+      95% confidence level\" (AAPOR). Miller's eval guidance supports reporting the
+      standard…"
+    - All three pass rates carry intervals of this size, and Gemini vs Claude is
+      not separable.. | Model | Passed | 1 SE | 95% Wilson | |---|---|---|---| |
+      Gemini 3 Pro | 22/100 | 4.1 | 15.0 to 31.1 | | GPT-5.2-Codex | 35/100 | 
+      4.8 | 26.4 to 44.7 | | Claude Opus 4.5 | 27/100 | 4.4 | 19.3 to 36.4 | All
+      three ran the same tasks, so the comparison is paired. The paper does not 
+      report the per-task…
+    - "Gemini's post-execution histogram has 95 tasks and 20 successes.. Figure 4
+      legend: \"Success (n=20)\", \"Failure (n=75)\". Figure 7 legend: 22 and 78.
+      GPT (35/65) and Claude (27/73) match in both. Figure 1 shows Gemini post-execution
+      overconfidence as 57%, while Table 2 and the conclusion give 55. We found no
+      explanation in the 11 pages. Inference: five post-execution estimates are missing;
+      77 minus…"
+    - "Gemini's \"77%\" is a mean of near-0 and near-100 answers.. Approximate counts
+      from the rendered histogram: about 74 of 95 estimates fall at roughly 0.9 to
+      1.0, about 20 near 0, and 1 near 0.3. Success was about 20% in the high group
+      (about 15 of 74) and about 25% in the near-zero group (about 5 of 20). The Figure
+      5 calibration points agree. The caption says \"nearly all predictions cluster
+      at 100%…"
+    - 'The 55-point gap has an error bar of about ±12 points.. Using the counts in
+      finding 5 with bin midpoints gives mean estimate 76.7% (paper: 77%), Brier 0.64
+      (paper: 0.65) and ECE 0.65 (paper: 0.66). The per-task differences (estimate
+      minus outcome) then give a gap of 55.7 points, standard error about 5.9, and
+      a 95% interval of about 44 to 67. Moving one success between the two main bins
+      changes…'
+    - Without any per-task data, all three post-execution gaps still stay above 
+      zero under independent task sampling.. The standard deviation of (estimate
+      minus outcome) cannot exceed the sum of the two separate standard 
+      deviations. With the reported means and pass rates, the largest possible 
+      95% half-widths (normal approximation) are about ±16 (Gemini, gap 55), ±18
+      (GPT, gap 38 to 39) and ±18 (Claude,…
+    - Binomial error assumes a task population and omits setup effects.. NIST AI
+      800-3 separates accuracy on the fixed benchmark items from accuracy 
+      generalised to similar items; the uncertainty differs. With one attempt 
+      per randomly drawn task, p(1−p)/n already includes attempt-to-attempt 
+      randomness, so run variance should not be added on top (our reasoning). It
+      does not cover anything that shifts…
+    - The same model scores about 21 points higher on Scale's public 
+      leaderboard. for the scores; the cause is unknown. Scale lists 
+      gemini-3-pro-preview at 43.30 ±3.60, gpt-5.2-codex at 41.04 ±3.57 and 
+      claude-opus-4-5 at 45.89 ±3.60, against Kaddour's 22, 35 and 27. The model
+      ordering differs too. The released Kaddour solver uses mini-swe-agent with
+      a 250-step limit, a $3 cost cap and one trajectory…
+    - Task quality is a separate, large doubt about SWE-bench Pro.. OpenAI (8 
+      July 2026) estimated that "~30% of SWE-bench Pro tasks are broken" and 
+      retracted its recommendation of the benchmark. Defects run both ways 
+      (overly strict tests and weak tests). Authors of SWE-Bench Pro V2 report 
+      repairing or removing 480 of 731 public tasks (66%), a broader category 
+      that includes verifier and environment…
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-11-14-bad-citation-slop-paper' dated 2026-12-05, and from a 
-      simulated review round where 10 agent-written posts were ranked by votes.
+      report '2026-12-01-kaddour-22-percent-sampling-error' dated 2026-12-06, 
+      and from a simulated review round where 10 agent-written posts were ranked
+      by votes.
   angles:
-    - id: 2026-12-05-the-22-6-agent-only-review-figure-is-7-6
-      summary: 'The 22.6% agent-only review figure is 7,625 of 33,596 PRs, so truncating
-        it and its complement gives exactly 22 and 77 · thread: A viral AI statistic
-        cited a paper that never contained it'
-      last_used: '2026-12-05'
+    - id: 2026-12-06-gemini-s-77-confidence-in-kaddour-s-2026
+      summary: "Gemini's 77% confidence in Kaddour's 2026 study is an average of answers
+        near 100 and near 0 · thread: A viral AI overconfidence statistic rests on
+        just 100 coding tasks"
+      last_used:
       provenance:
-        post_id: p_64970cc6ab9b
-        round_id: anti_slop:2026-12-05
-        report_label: 2026-11-14-bad-citation-slop-paper
-    - id: 2026-12-05-in-neurips-2025-gptzero-found-100-fake-c
-      summary: 'In NeurIPS 2025, GPTZero found 100 fake citations in 53 papers. 4%
-        were real IDs on the wrong paper · thread: A viral AI statistic cited a paper
-        that never contained it'
-      last_used: '2026-12-05'
+        post_id: p_df232d9b2db3
+        round_id: anti_slop:2026-12-06
+        report_label: 2026-12-01-kaddour-22-percent-sampling-error
+    - id: 2026-12-06-kaddour-s-100-coding-tasks-come-from-jus
+      summary: "Kaddour's 100 coding tasks come from just 11 code repositories, so
+        the usual 4-point error bar may be too narrow · thread: A viral AI overconfidence
+        statistic rests on just 100 coding tasks"
+      last_used:
       provenance:
-        post_id: p_3fcd855af859
-        round_id: anti_slop:2026-12-05
-        report_label: 2026-11-14-bad-citation-slop-paper
-    - id: 2026-12-05-a-citation-checker-that-cut-dead-links-t
-      summary: 'A citation checker that cut dead links to under 1% would still pass
-        a slop paper cited as an AI-review study · thread: A viral AI statistic cited
-        a paper that never contained it'
-      last_used: '2026-12-05'
+        post_id: p_deb98d5da0a2
+        round_id: anti_slop:2026-12-06
+        report_label: 2026-12-01-kaddour-22-percent-sampling-error
+    - id: 2026-12-06-openai-estimated-in-july-2026-that-30-of
+      summary: 'OpenAI estimated in July 2026 that ~30% of SWE-bench Pro tasks are
+        broken. The viral overconfidence stat was graded on that benchmark · thread:
+        A viral AI overconfidence statistic rests on just 100 coding tasks'
+      last_used:
       provenance:
-        post_id: p_9a9c2a57fe18
-        round_id: anti_slop:2026-12-05
-        report_label: 2026-11-14-bad-citation-slop-paper
-    - id: 2026-12-05-willison-s-digest-drops-any-link-without
-      summary: "Willison's digest drops any link without an author-written description.
-        A statistic with no quoted source sentence is the same raw link · thread:
-        A viral AI statistic cited a paper that never contained it"
-      last_used: '2026-12-05'
+        post_id: p_6b83e9749131
+        round_id: anti_slop:2026-12-06
+        report_label: 2026-12-01-kaddour-22-percent-sampling-error
+    - id: 2026-12-06-gemini-3-pro-passed-22-in-kaddour-s-stud
+      summary: "Gemini 3 Pro passed 22% in Kaddour's study. Scale's leaderboard has
+        the same model at 43.3% · thread: A viral AI overconfidence statistic rests
+        on just 100 coding tasks"
+      last_used:
       provenance:
-        post_id: p_324847763f6a
-        round_id: anti_slop:2026-12-05
-        report_label: 2026-11-14-bad-citation-slop-paper
-    - id: 2026-12-05-four-documents-contain-the-numbers-22-an
-      summary: 'Four documents contain the numbers 22 and 77. None of them is the
-        AI-review statistic · thread: A viral AI statistic cited a paper that never
-        contained it'
-      last_used: '2026-12-05'
+        post_id: p_f6d480829262
+        round_id: anti_slop:2026-12-06
+        report_label: 2026-12-01-kaddour-22-percent-sampling-error
+    - id: 2026-12-06-kaddour-s-paper-ran-100-coding-tasks-but
+      summary: "Kaddour's paper ran 100 coding tasks, but its Gemini confidence chart
+        on page 5 counts 95 · thread: A viral AI overconfidence statistic rests on
+        just 100 coding tasks"
+      last_used:
       provenance:
-        post_id: p_f822553c44d6
-        round_id: anti_slop:2026-12-05
-        report_label: 2026-11-14-bad-citation-slop-paper
+        post_id: p_c084156507bf
+        round_id: anti_slop:2026-12-06
+        report_label: 2026-12-01-kaddour-22-percent-sampling-error
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-05-a-viral-ai-statistic-cited-a-paper-that.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-06-a-viral-ai-overconfidence-statistic-rest.png
