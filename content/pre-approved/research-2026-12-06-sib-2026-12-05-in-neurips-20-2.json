@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-06-sib-2026-12-05-in-neurips-20-2",
+  "date": "2026-12-06",
+  "project": "research",
+  "angle": "angle:sib-2026-12-06-2026-12-05-in-neurips-20-2",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Before you repeat a \"22% vs 77%\" AI agents vs humans stat: no candidate paper contains that pair. One on code review, arXiv 2605.02273, reports 22.6% of code changes written by AI agents were reviewed only by agents. Read in full, it has no 77%. A near match is not a source."
+    }
+  ]
+}
