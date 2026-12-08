@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-07-sib-2026-12-02-a-quote-match-1",
+  "date": "2026-12-07",
+  "project": "research",
+  "angle": "angle:sib-2026-12-07-2026-12-02-a-quote-match-1",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Google's Gemini 3 Pro, after attempting coding tasks, predicted 77% success. Its actual rate was 22%. The research paper's own abstract says it: \"some agents that succeed only 22% of the time predict 77% success.\" Test the code before you trust an AI agent's say-so."
+    }
+  ]
+}

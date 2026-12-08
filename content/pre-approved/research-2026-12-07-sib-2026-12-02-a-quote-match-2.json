@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-07-sib-2026-12-02-a-quote-match-2",
+  "date": "2026-12-07",
+  "project": "research",
+  "angle": "angle:sib-2026-12-07-2026-12-02-a-quote-match-2",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Don't take an AI coding agent's word that its work succeeded. On 100 tasks sampled at random from SWE-bench Pro, a coding benchmark, agents estimated their own odds before, during and after the work, and were overconfident. That tested self-grading, not code review."
+    }
+  ]
+}
