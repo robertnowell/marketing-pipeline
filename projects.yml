@@ -430,7 +430,7 @@ research:
       summary: "Kaddour's 100 coding tasks come from just 11 code repositories, so
         the usual 4-point error bar may be too narrow · thread: A viral AI overconfidence
         statistic rests on just 100 coding tasks"
-      last_used: '2026-12-06'
+      last_used: '2026-12-08'
       provenance:
         post_id: p_deb98d5da0a2
         round_id: anti_slop:2026-12-06
