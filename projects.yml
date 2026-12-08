@@ -457,7 +457,7 @@ research:
       summary: "Kaddour's paper ran 100 coding tasks, but its Gemini confidence chart
         on page 5 counts 95 · thread: A viral AI overconfidence statistic rests on
         just 100 coding tasks"
-      last_used: '2026-12-06'
+      last_used: '2026-12-08'
       provenance:
         post_id: p_c084156507bf
         round_id: anti_slop:2026-12-06

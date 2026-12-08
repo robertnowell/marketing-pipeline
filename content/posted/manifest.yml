@@ -9813,3 +9813,9 @@
   angle: 2026-12-06-gemini-3-pro-passed-22-in-kaddour-s-stud
   source_id: ''
   posted_at: '2026-12-08'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n45zf27dnh2t
+  angle: 2026-12-06-kaddour-s-paper-ran-100-coding-tasks-but
+  source_id: ''
+  posted_at: '2026-12-08'
