@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-08",
+  "date": "2026-12-08",
+  "project": "echo",
+  "angle": "echo:2026-12-08:claude-code",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "When you see one Claude-designed presentation, it seems totally fine. When you see several in a row, you start to twitch. After 10, seeing a third text box entitled \"Why it matters\" will cause irreversible brain damage.",
+      "quote": {
+        "uri": "at://did:plc:uyemf6niinxjzirk7pbzzt3j/app.bsky.feed.post/3n44ojh5p2s22",
+        "cid": "bafyreigne34trevu45l2tzl4zoclmnlozvl7v45zcj2ewvvlcqddkjn5vm"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to astrobailin.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "Claude Code",
+    "topic_growth": 1.13,
+    "trend_score": 1.09,
+    "source_uri": "at://did:plc:uyemf6niinxjzirk7pbzzt3j/app.bsky.feed.post/3n44ojh5p2s22",
+    "source_url": "https://bsky.app/profile/andrewdessler.com/post/3n44ojh5p2s22",
+    "source_author": "andrewdessler.com",
+    "source_engagement": 153,
+    "reply_url": "https://bsky.app/profile/astrobailin.bsky.social/post/3n44se6w5dk2h",
+    "reply_author": "astrobailin.bsky.social",
+    "reply_likes": 38,
+    "judge_reason": "It is a specific, followable criticism of the repetitive slide decks a coding agent produces."
+  }
+}
