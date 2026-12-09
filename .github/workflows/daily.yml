@@ -56,6 +56,12 @@ jobs:
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             marketing cycle --dry-run
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/Los_Angeles date +%H)" -ge 8 ]; then
+            # GitHub can start a cron many hours late (Dec 2026: 8 to 21 hours,
+            # in the US evening). The window above is the rule, so a late run
+            # posts nothing. A manual start is never blocked: the Idea Factory's
+            # watch (ci_watch.py) uses one to replace a cron inside the window.
+            echo "Scheduled run started after 8am Pacific. Nothing posted."
           else
             # Human-approved (sanitize-lane) posts publish verbatim first.
             marketing post-approved
