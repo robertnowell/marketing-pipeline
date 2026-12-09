@@ -9831,3 +9831,21 @@
   angle: 2026-12-06-kaddour-s-100-coding-tasks-come-from-jus
   source_id: ''
   posted_at: '2026-12-09'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4a7sabkny23
+  angle: echo:2026-12-08:claude-code
+  source_id: echo-2026-12-08
+  posted_at: '2026-12-09'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4a7scx5u52t
+  angle: angle:sib-2026-12-07-2026-12-02-a-quote-match-1
+  source_id: research-2026-12-07-sib-2026-12-02-a-quote-match-1
+  posted_at: '2026-12-09'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4a7sffawy23
+  angle: angle:sib-2026-12-07-2026-12-02-a-quote-match-2
+  source_id: research-2026-12-07-sib-2026-12-02-a-quote-match-2
+  posted_at: '2026-12-09'
