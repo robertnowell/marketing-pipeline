@@ -9849,3 +9849,9 @@
   angle: angle:sib-2026-12-07-2026-12-02-a-quote-match-2
   source_id: research-2026-12-07-sib-2026-12-02-a-quote-match-2
   posted_at: '2026-12-09'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4ad6467se27
+  angle: 2026-12-06-openai-estimated-in-july-2026-that-30-of
+  source_id: ''
+  posted_at: '2026-12-09'

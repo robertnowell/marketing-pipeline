@@ -439,7 +439,7 @@ research:
       summary: 'OpenAI estimated in July 2026 that ~30% of SWE-bench Pro tasks are
         broken. The viral overconfidence stat was graded on that benchmark · thread:
         A viral AI overconfidence statistic rests on just 100 coding tasks'
-      last_used: '2026-12-08'
+      last_used: '2026-12-09'
       provenance:
         post_id: p_6b83e9749131
         round_id: anti_slop:2026-12-06
