@@ -9855,3 +9855,39 @@
   angle: 2026-12-06-openai-estimated-in-july-2026-that-30-of
   source_id: ''
   posted_at: '2026-12-09'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4cosgrgbm27
+  angle: echo:2026-12-09:coding-agents
+  source_id: echo-2026-12-09
+  posted_at: '2026-12-10'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4cosjjdqu27
+  angle: 2026-12-09-the-only-quote-saying-p-256-is-likely-br
+  source_id: research-2026-12-09-1
+  posted_at: '2026-12-10'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4coslumqw2p
+  angle: 2026-12-09-megaspeed-says-shao-is-not-and-has-never
+  source_id: research-2026-12-09-2
+  posted_at: '2026-12-10'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4coso7uw62f
+  angle: 2026-12-09-nvidia-s-10-q-filed-9-dec-2026-names-fou
+  source_id: research-2026-12-09-3
+  posted_at: '2026-12-10'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4cosqhsoo2p
+  angle: 2026-12-09-the-hundreds-of-millions-to-billions-pri
+  source_id: research-2026-12-09-4
+  posted_at: '2026-12-10'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4cossphq323
+  angle: 2026-12-09-nvidia-booked-11-050m-of-q3-fy27-revenue
+  source_id: research-2026-12-09-5
+  posted_at: '2026-12-10'
