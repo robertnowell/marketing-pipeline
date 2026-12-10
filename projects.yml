@@ -353,30 +353,46 @@ research:
   channels:
     - bluesky
   facts:
-    - "Answer status: partially answered. For both stories the core primary documents
-      were read (Nvidia's 8-K, NT 10-Q and 10-Q; Anthropic's usage policy, changelog
-      and joint statement)."
     - Nvidia's 10-Q says disclosure controls were "not effective" as of 25 Oct 
       2026, and names four material weaknesses, the first being that senior 
-      management "failed to set an appropriate tone at the top".
-    - Earlier internal-control conclusions, including PwC's report in the FY2026
-      10-K, "should no longer be relied upon".
-    - The 8-K sets Huang's base salary at $1 with no cash incentive through 
-      FY2028 and no new equity in the FY2028 annual process.
-    - Four executives get $15M RSUs each; Colette Kress gets a further $250,000 
-      cash stipend and a $20M RSU grant for her November interim-CEO service.
-    - The 8-K says he resigned on 11 Nov 2026 citing Code of Conduct violations 
-      and forfeited about $189M of unvested equity.
-    - '(Established: 8-K read directly, plus CNBC and TechCrunch.) 5.'
-    - A November 2026 rule effective 19 Nov requires a BIS licence for exports 
-      to Brazil, Indonesia, Malaysia, Singapore and Thailand, and Nvidia says it
-      may "delay, suspend or cease sales to certain customers or partners" and 
-      relies on its customers' compliance programs.
-    - '(Likely: one primary document.) Strongest facts, Story B (Anthropic): 1.'
+      management "failed to set an appropriate tone at the top". Earlier 
+      internal-control conclusions, including PwC's report in the FY2026 10-K, 
+      "should no longer be relied upon". Nvidia says no past financials were 
+      misstated.
     - Anthropic's usage policy (effective 8 Dec 2026) now prohibits developing 
       "novel or improved methods to break widely used cryptography deployed in 
       real-world systems, including legacy or deprecated schemes", with a 
       carve-out for using, implementing and designing cryptography.
+    - Nvidia "cannot estimate a reasonably possible loss or range of loss" on a 
+      review of Taiwan deliveries of controlled products involving one customer,
+      and calls fines "reasonably possible and could be material".
+    - Enforcement is by safeguards on Claude Opus 5.5, Fable 5.2 and Mythos 5.2,
+      expected to affect "less than 0.006%" of Opus sessions, and they apply to 
+      everyone, including the Cyber Verification Program.
+    - The 10-Q says "the SEC, the U.S. Departments of Justice and Commerce, and 
+      multiple state authorities" are investigating, among other things, 
+      Megaspeed, export-control compliance, the CEO's relationships, internal 
+      controls and the board's decisions about him.
+    - The "hundreds of millions to billions of dollars" cost figure and the 
+      claim that China is likely close to ECC weaknesses were not found in any 
+      primary document or any outlet we could open. They are attributed to the 
+      NYT (sources), which could not be read.
+    - The 8-K sets Huang's base salary at $1 with no cash incentive through 
+      FY2028 and no new equity in the FY2028 annual process. Four executives get
+      $15M RSUs each; Colette Kress gets a further $250,000 cash stipend and a 
+      $20M RSU grant for her November interim-CEO service. The 8-K says he 
+      resigned on 11 Nov 2026 citing Code of Conduct violations and forfeited 
+      about $189M of unvested equity.
+    - The US government's 1 to 2 Dec advisory and joint statement say the AI 
+      advances "do not present an 'immediate and widespread threat'" to 
+      cryptography, while urging an immediate move to post-quantum cryptography 
+      and an inventory of elliptic-curve systems other than P-384 and P-521.
+    - A November 2026 rule effective 19 Nov requires a BIS licence for exports 
+      to Brazil, Indonesia, Malaysia, Singapore and Thailand, and Nvidia says it
+      may "delay, suspend or cease sales to certain customers or partners" and 
+      relies on its customers' compliance programs.
+    - A named critic, Neha Narula (MIT Media Lab), says she was already being 
+      downgraded to less capable models for cryptography and security questions.
     - This thread comes from the operator's own multi-source deep-research 
       report '2026-12-09-nvidia-10q-anthropic-crypto-safeguards' dated 
       2026-12-09, and from a simulated review round where 10 agent-written posts
@@ -386,7 +402,32 @@ research:
       summary: "The only quote saying P-256 is \"likely broken\" is Filippo Valsorda's
         reading of an NSA advisory, and the government statement says no \"immediate
         and widespread threat\" · thread: Nvidia's filing admits four control…"
-      last_used: '2026-12-09'
+      last_used:
+      facts:
+        - 'Valsorda, interpreting the advisory rather than quoting NSA, wrote: "256-bit
+          elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken
+          or significantly weaker than we thought", and reads the attack as classical.'
+        - The government advisory gives a concrete inventory task. The 
+          NSA/CISA/ONCD material (1 to 2 Dec) flags elliptic-curve systems other
+          than P-384 and P-521, plus EdDSA, for inventory (The Next Web 
+          https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin;
+          Schneier), interim guidance for roots of trust of RSA-3072 or P-384 
+          (search-result text only), and an immediate shift to…
+        - "The joint statement itself says frontier models \"can solve some previously
+          unsolved math problems\" while the advances \"do not present an 'immediate
+          and widespread threat to that cryptography.'\" The Next Web notes: \"The
+          document does not say that anyone has broken an algorithm.\" Source: CISA…"
+        - The US government's 1 to 2 Dec advisory and joint statement say the AI
+          advances "do not present an 'immediate and widespread threat'" to 
+          cryptography, while urging an immediate move to post-quantum 
+          cryptography and an inventory of elliptic-curve systems other than 
+          P-384 and P-521.
+        - Schneier calls the matter "real and important" but doubts the panic, 
+          and says he does not know the details 
+          (https://www.schneier.com/?p=73093).
+        - '(b) How worried to be: the government statement says "no immediate and
+          widespread threat"; the same package of documents urges an immediate move
+          to PQC; Valsorda reads "likely broken or significantly weaker".'
       provenance:
         post_id: p_e79739e56640
         round_id: ai_news:2026-12-09
@@ -395,7 +436,30 @@ research:
       summary: "Megaspeed says Shao \"is not, and has never been, an employee\". It
         does not deny that he worked with the company · thread: Nvidia's filing admits
         four control failures; viral Anthropic claims have no source"
-      last_used: '2026-12-09'
+      last_used:
+      facts:
+        - Prosecutors reportedly allege orders of roughly $500M to $1.5B from 
+          February to July 2025, including more than 1,000 Blackwell-class 
+          servers via a Japanese front company, and say Nvidia put Megaspeed on 
+          a compliance hold and "never onboarded it as a customer".
+        - "Megaspeed's denial is narrow. CEO Tan Yong Pong: Shao \"is not, and has
+          never been, an employee of the Company\"; any activity he did under the
+          Megaspeed name is \"entirely unrelated\" to the company; an internal investigation
+          is open and the company reserves the right to take legal action against
+          Shao."
+        - What it changes:* the statement denies employment, not any working 
+          relationship; prosecutors reportedly describe him as once introduced 
+          as its "CFO".
+        - The exposure is open-ended and the review concerns Taiwan. "We 
+          continue to review certain Taiwan deliveries of controlled products 
+          involving one customer"; Nvidia will self-report any violation, calls 
+          fines "reasonably possible", and says it "cannot estimate a reasonably
+          possible loss or range of loss given the early stage of this matter".
+        - Nvidia "cannot estimate a reasonably possible loss or range of loss" 
+          on a review of Taiwan deliveries of controlled products involving one 
+          customer, and calls fines "reasonably possible and could be material".
+        - Disputed. (a) Megaspeed's "never an employee" against prosecutors' 
+          account that he acted on its behalf; the two can both be true.
       provenance:
         post_id: p_8c371460a1a7
         round_id: ai_news:2026-12-09
@@ -404,7 +468,26 @@ research:
       summary: "Nvidia's 10-Q, filed 9 Dec 2026, names four control failures. None
         of them is an accounting error · thread: Nvidia's filing admits four control
         failures; viral Anthropic claims have no source"
-      last_used: '2026-12-09'
+      last_used:
+      facts:
+        - Nvidia's 10-Q says disclosure controls were "not effective" as of 25 
+          Oct 2026, and names four material weaknesses, the first being that 
+          senior management "failed to set an appropriate tone at the top".
+        - Three earlier audit-period conclusions are withdrawn. Management's 
+          internal-control conclusion as of 25 Jan 2026, PwC's related report, 
+          and the disclosure-controls conclusions in the FY2026 10-K and the 
+          10-Qs for the quarters ended 26 Apr and 26 Jul 2026 "should no longer 
+          be relied upon".
+        - What it changes:* anyone who relied on Nvidia's clean FY2026 control 
+          opinion in vendor due diligence should re-do that step.
+        - 'Nvidia 10-Q: the main page truncated at about 85k characters; Item 4 and
+          Risk Factors came through the full-submission text via a summarizing fetch
+          tool, so verbatim quotes should be re-checked before public use.'
+        - "(1) Nvidia's own framing: no restatement, no misstatement of past financials,
+          weaknesses about \"tone at the top\" and escalation rather than accounting
+          errors."
+        - Earlier internal-control conclusions, including PwC's report in the 
+          FY2026 10-K, "should no longer be relied upon".
       provenance:
         post_id: p_973df64cb89b
         round_id: ai_news:2026-12-09
@@ -413,7 +496,32 @@ research:
       summary: "The \"hundreds of millions to billions\" price for cracking ECC appears
         in none of the documents our researchers could open · thread: Nvidia's filing
         admits four control failures; viral Anthropic claims have no source"
-      last_used: '2026-12-09'
+      last_used:
+      facts:
+        - The depth pass checked the CISA statement, Valsorda, Gizmodo, CSO 
+          Online, The Next Web, Schneier, BleepingComputer, the joint statement 
+          and the changelog and found the figure in none; BleepingComputer says 
+          the compute "remain[s] undisclosed".
+        - The "hundreds of millions to billions of dollars" cost figure and the 
+          claim that China is likely close to ECC weaknesses were not found in 
+          any primary document or any outlet we could open.
+        - The "hundreds of millions to billions" and "China likely close" claims
+          are second-hand. The first pass found them only in AI Weekly 
+          (https://aiweekly.co/alerts/anthropic-china-likely-near-ecc-weakness-crack-costs-billions)
+          and MLQ 
+          (https://mlq.ai/news/anthropic-found-an-elliptic-curve-weakness-in-october-sources-say/),
+          summarizing the NYT, which says Anthropic told a small group of US 
+          officials…
+        - The headline claim of Story B (a "hundreds of millions to billions" 
+          cost for cracking ECC, and China "likely close") appears in no 
+          document we opened.
+        - The US government's 1 to 2 Dec advisory and joint statement say the AI
+          advances "do not present an 'immediate and widespread threat'" to 
+          cryptography, while urging an immediate move to post-quantum 
+          cryptography and an inventory of elliptic-curve systems other than 
+          P-384 and P-521.
+        - 'BleepingComputer, https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/
+          (opened, Tier 2): says the computing resources "remain undisclosed".'
       provenance:
         post_id: p_91ee0e238987
         round_id: ai_news:2026-12-09
@@ -422,7 +530,21 @@ research:
       summary: "Nvidia booked $11,050M of Q3 FY27 revenue in China, about 9.5% of
         $115,844M, while saying it ships no H200s there and guides Q4 at zero China
         data-center compute · thread: Nvidia's filing admits four control failures;…"
-      last_used: '2026-12-09'
+      last_used:
+      facts:
+        - 'By headquarters region: United States $72,899M, Taiwan $30,295M, China
+          (including Hong Kong) $11,050M, other $1,600M.'
+        - Nvidia said in November 2026 it is "no longer shipping H200s into the 
+          China market" and is "not pursuing licenses to ship a successor to the
+          H200 into the China market"; Q4 guidance of $130.0B assumes no Data 
+          Center compute revenue from China.
+        - The five largest direct customers in China were 77% of that region's 
+          revenue.
+        - "(Note: the 10-Q's China figure of $11,050M is larger than the $2.4B Hopper
+          figure; the rest is other product lines, not explained in what we read.)"
+        - Data Center Hopper revenue to China in the quarter was $2.4B.
+        - China is a shrinking, small share of what Nvidia still reports. Q3 
+          FY27 revenue was $115,844M against $57,006M a year earlier.
       provenance:
         post_id: p_963c63fcea18
         round_id: ai_news:2026-12-09
