@@ -6,7 +6,7 @@
   "posts": [
     {
       "channel": "bluesky",
-      "text": "The quote saying P-256 is \"likely broken\" is one commentator's reading of the NSA advisory. The government's own statement says no \"immediate and widespread threat.\" What it does ask: inventory your elliptic-curve systems other than P-384 and P-521."
+      "text": "The claim that P-256 encryption is \"likely broken\" is one engineer's reading, not the NSA's. Filippo Valsorda wrote it while interpreting the 1 to 2 Dec advisory. The government's own statement says no \"immediate and widespread threat.\" Do the inventory it asks for and skip the panic."
     }
   ]
 }

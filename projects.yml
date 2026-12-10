@@ -402,7 +402,7 @@ research:
       summary: "The only quote saying P-256 is \"likely broken\" is Filippo Valsorda's
         reading of an NSA advisory, and the government statement says no \"immediate
         and widespread threat\" · thread: Nvidia's filing admits four control…"
-      last_used:
+      last_used: '2026-12-09'
       facts:
         - 'Valsorda, interpreting the advisory rather than quoting NSA, wrote: "256-bit
           elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken
@@ -436,7 +436,7 @@ research:
       summary: "Megaspeed says Shao \"is not, and has never been, an employee\". It
         does not deny that he worked with the company · thread: Nvidia's filing admits
         four control failures; viral Anthropic claims have no source"
-      last_used:
+      last_used: '2026-12-09'
       facts:
         - Prosecutors reportedly allege orders of roughly $500M to $1.5B from 
           February to July 2025, including more than 1,000 Blackwell-class 
@@ -468,7 +468,7 @@ research:
       summary: "Nvidia's 10-Q, filed 9 Dec 2026, names four control failures. None
         of them is an accounting error · thread: Nvidia's filing admits four control
         failures; viral Anthropic claims have no source"
-      last_used:
+      last_used: '2026-12-09'
       facts:
         - Nvidia's 10-Q says disclosure controls were "not effective" as of 25 
           Oct 2026, and names four material weaknesses, the first being that 
@@ -496,7 +496,7 @@ research:
       summary: "The \"hundreds of millions to billions\" price for cracking ECC appears
         in none of the documents our researchers could open · thread: Nvidia's filing
         admits four control failures; viral Anthropic claims have no source"
-      last_used:
+      last_used: '2026-12-09'
       facts:
         - The depth pass checked the CISA statement, Valsorda, Gizmodo, CSO 
           Online, The Next Web, Schneier, BleepingComputer, the joint statement 
@@ -530,7 +530,7 @@ research:
       summary: "Nvidia booked $11,050M of Q3 FY27 revenue in China, about 9.5% of
         $115,844M, while saying it ships no H200s there and guides Q4 at zero China
         data-center compute · thread: Nvidia's filing admits four control failures;…"
-      last_used:
+      last_used: '2026-12-09'
       facts:
         - 'By headquarters region: United States $72,899M, Taiwan $30,295M, China
           (including Hong Kong) $11,050M, other $1,600M.'

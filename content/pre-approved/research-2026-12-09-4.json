@@ -6,7 +6,7 @@
   "posts": [
     {
       "channel": "bluesky",
-      "text": "The claim that AI can crack elliptic-curve cryptography for \"hundreds of millions to billions of dollars\" appears in no primary document we could open. Security outlet BleepingComputer says the computing resources \"remain undisclosed\". It's second-hand, attributed to NYT sources."
+      "text": "Anthropic's elliptic-curve crypto scare comes with a price tag: \"hundreds of millions to billions of dollars\" to crack it. It's in none of the documents we could open, including the US joint statement and BleepingComputer. Only second-hand summaries of the NYT carry it."
     }
   ]
 }
