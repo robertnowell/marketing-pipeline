@@ -386,7 +386,7 @@ research:
       summary: "The only quote saying P-256 is \"likely broken\" is Filippo Valsorda's
         reading of an NSA advisory, and the government statement says no \"immediate
         and widespread threat\" · thread: Nvidia's filing admits four control…"
-      last_used:
+      last_used: '2026-12-09'
       provenance:
         post_id: p_e79739e56640
         round_id: ai_news:2026-12-09
@@ -395,7 +395,7 @@ research:
       summary: "Megaspeed says Shao \"is not, and has never been, an employee\". It
         does not deny that he worked with the company · thread: Nvidia's filing admits
         four control failures; viral Anthropic claims have no source"
-      last_used:
+      last_used: '2026-12-09'
       provenance:
         post_id: p_8c371460a1a7
         round_id: ai_news:2026-12-09
@@ -404,7 +404,7 @@ research:
       summary: "Nvidia's 10-Q, filed 9 Dec 2026, names four control failures. None
         of them is an accounting error · thread: Nvidia's filing admits four control
         failures; viral Anthropic claims have no source"
-      last_used:
+      last_used: '2026-12-09'
       provenance:
         post_id: p_973df64cb89b
         round_id: ai_news:2026-12-09
@@ -413,7 +413,7 @@ research:
       summary: "The \"hundreds of millions to billions\" price for cracking ECC appears
         in none of the documents our researchers could open · thread: Nvidia's filing
         admits four control failures; viral Anthropic claims have no source"
-      last_used:
+      last_used: '2026-12-09'
       provenance:
         post_id: p_91ee0e238987
         round_id: ai_news:2026-12-09
@@ -422,7 +422,7 @@ research:
       summary: "Nvidia booked $11,050M of Q3 FY27 revenue in China, about 9.5% of
         $115,844M, while saying it ships no H200s there and guides Q4 at zero China
         data-center compute · thread: Nvidia's filing admits four control failures;…"
-      last_used:
+      last_used: '2026-12-09'
       provenance:
         post_id: p_963c63fcea18
         round_id: ai_news:2026-12-09
