@@ -6,7 +6,7 @@
   "posts": [
     {
       "channel": "bluesky",
-      "text": "Nvidia's 10-Q says its disclosure controls were \"not effective\" as of 25 Oct 2026, and senior management \"failed to set an appropriate tone at the top\". Earlier conclusions, including PwC's report in the FY2026 10-K, \"should no longer be relied upon\". A clean audit is a snapshot, not a guarantee."
+      "text": "The quote saying P-256 is \"likely broken\" is one commentator's reading of the NSA advisory. The government's own statement says no \"immediate and widespread threat.\" What it does ask: inventory your elliptic-curve systems other than P-384 and P-521."
     }
   ]
 }
