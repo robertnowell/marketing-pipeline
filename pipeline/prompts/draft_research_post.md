@@ -25,6 +25,16 @@ Rules that follow from this:
 3. **Introduce every non-household name with a credential clause on first mention** — the reason a stranger should care what they think: "Simon Willison, who has published a link blog nearly daily for 20 years, …". A name without a credential is noise; cut it or credential it.
 4. **One idea per post.** If a second finding doesn't serve the reader's question, drop it.
 
+### Names, when `sources` is "public"
+
+When the payload has `"sources": "public"`, every fact comes from public documents and news reports (a filing, a release, a court record, a news article). The owner's rule of 9 Dec 2026: names from public information are fine, names from privileged information are not. So, for these posts only:
+
+- Name the companies, products, agencies and public figures the post is about, exactly as the fact names them. Do not replace a name with "a firm", "a company", "a chipmaker" or "a lab".
+- Give each name that is not a household name a few words that say what it is, in place of the longer credential clause of rule 3 ("Megaspeed, the cloud company in the Nvidia export case").
+- If the post has no room for both the name and those few words, keep the name and shorten the rest.
+
+Without that field, rule 3 stands as written: credential the name or cut it.
+
 ## Structure (order is non-negotiable)
 
 1. **Open with the single most surprising verified finding**, stated in reader-relevant plain words. No setup.
