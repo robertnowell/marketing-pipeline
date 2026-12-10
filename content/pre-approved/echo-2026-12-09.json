@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-09",
+  "date": "2026-12-09",
+  "project": "echo",
+  "angle": "echo:2026-12-09:coding-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "The gap between projects started and papers finished matters. Faster coding can move work into review, interpretation, and revision without moving the finish line. Measuring completed research alongside code output catches that shift.",
+      "quote": {
+        "uri": "at://did:plc:rf47m4psgun7qiten5iicmru/app.bsky.feed.post/3n463hiyios2v",
+        "cid": "bafyreicsi3hyxsx2uj6vz3aj6wxuwjh6xnhqkwjv7ebllcyo3clprme77u"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to reidmarlow.com"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "coding agents",
+    "topic_growth": 1.56,
+    "trend_score": 0.47,
+    "source_uri": "at://did:plc:rf47m4psgun7qiten5iicmru/app.bsky.feed.post/3n463hiyios2v",
+    "source_url": "https://bsky.app/profile/tomlyttelton.bsky.social/post/3n463hiyios2v",
+    "source_author": "tomlyttelton.bsky.social",
+    "source_engagement": 70,
+    "reply_url": "https://bsky.app/profile/reidmarlow.com/post/3n467uz375n2e",
+    "reply_author": "reidmarlow.com",
+    "reply_likes": 1,
+    "judge_reason": "The reply makes a specific point about started versus finished projects from a field experiment on coding agents, and the author's bio reads as a real person."
+  }
+}
