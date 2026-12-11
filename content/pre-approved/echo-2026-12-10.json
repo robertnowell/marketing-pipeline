@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-10",
+  "date": "2026-12-10",
+  "project": "echo",
+  "angle": "echo:2026-12-10:codex",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "I am a software developer, and I use AI because we're forced to, and the *very last thing I'd ever do* is let it interact with Git. Claude is dumb as shit, and will absolutely push garbage without you asking it to. \"git is hard so let the ai do it\" is a wild statement.",
+      "quote": {
+        "uri": "at://did:plc:xs5px3etywlypea4x4saj7jg/app.bsky.feed.post/3n4ddmxyqbk25",
+        "cid": "bafyreiblql3wotsvjmxzdwt2lgt3k5h2mnr4fcxyzxr2sg3vjbpqhzetvm"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to oblivioncubed.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "Codex",
+    "topic_growth": 1.31,
+    "trend_score": 9.48,
+    "source_uri": "at://did:plc:xs5px3etywlypea4x4saj7jg/app.bsky.feed.post/3n4ddmxyqbk25",
+    "source_url": "https://bsky.app/profile/kastark.bsky.social/post/3n4ddmxyqbk25",
+    "source_author": "kastark.bsky.social",
+    "source_engagement": 368,
+    "reply_url": "https://bsky.app/profile/oblivioncubed.bsky.social/post/3n4de6ingss2r",
+    "reply_author": "oblivioncubed.bsky.social",
+    "reply_likes": 68,
+    "judge_reason": "Source is about handing git to an AI tool, and the reply makes a concrete claim that Claude pushes unrequested changes."
+  }
+}
