@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-10-1",
+  "date": "2026-12-10",
+  "project": "research",
+  "angle": "2026-12-10-the-glab-link-in-gitlab-s-agent-block-is",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "GitLab hides instructions for AI coding agents in its issue pages. The glab link inside is a hard-coded constant to unpinned gitlab.com content, on every instance. What your agents follow can change with zero change on your side. Treat that block as someone else's code."
+    }
+  ]
+}

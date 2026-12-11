@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-10-2",
+  "date": "2026-12-10",
+  "project": "research",
+  "angle": "2026-12-10-gitlab-mr-245563-lets-any-group-owner-wr",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "GitLab lets group owners write 2,000 characters of hidden instructions that AI agents in every subgroup and project read. The merge request itself admits the field is \"hidden from humans and changed without code review or history.\" If agents touch your code, audit who holds owner rights."
+    }
+  ]
+}

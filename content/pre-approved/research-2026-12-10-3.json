@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-10-3",
+  "date": "2026-12-10",
+  "project": "research",
+  "angle": "2026-12-10-nvidia-s-30-nov-release-says-fleet-intel",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Nvidia says Fleet Intelligence will be mandatory for non-US GPU cloud providers (neoclouds), covering \"over 100,000 datacenter GPUs in the field\". Its 30 Nov release gives no deadline, no penalties, no telemetry detail. If you rent GPUs abroad, ask your provider what it collects."
+    }
+  ]
+}

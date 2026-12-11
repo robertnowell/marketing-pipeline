@@ -393,7 +393,7 @@ research:
       summary: "The glab link in GitLab's agent block is a hard-coded constant to
         unpinned gitlab.com content, so what agents follow can change without any
         change on your instance · thread: Nvidia's big cloud plan exists only in a…"
-      last_used:
+      last_used: '2026-12-10'
       facts:
         - A moving external link. The glab link is a hard-coded constant 
           (`GLAB_CLI_URL`) pointing to unpinned content on gitlab.com on every 
@@ -425,7 +425,7 @@ research:
       summary: "GitLab MR !245563 lets any group owner write 2,000 characters of hidden
         instructions that every agent in the namespace reads · thread: Nvidia's big
         cloud plan exists only in a speech, not a filing"
-      last_used:
+      last_used: '2026-12-10'
       facts:
         - Group owners can add their own hidden instructions. MR !245563 adds a 
           custom-instructions field of up to 2,000 characters (Group, Settings, 
@@ -458,7 +458,7 @@ research:
       summary: "Nvidia's 30 Nov release says Fleet Intelligence is mandatory for non-US
         neoclouds, but gives no deadline, penalty or installer · thread: Nvidia's
         big cloud plan exists only in a speech, not a filing"
-      last_used:
+      last_used: '2026-12-10'
       facts:
         - Nvidia's own 30 Nov release makes Fleet Intelligence mandatory for 
           non-US neoclouds, covering "over 100,000 datacenter GPUs", with no 
@@ -490,7 +490,7 @@ research:
       summary: "Huang's statement: regional clouds must disclose their end users to
         Nvidia before getting Vera Rubin · thread: Nvidia's big cloud plan exists
         only in a speech, not a filing"
-      last_used:
+      last_used: '2026-12-10'
       facts:
         - 'Cloud providers must disclose end customers. "Cloud providers will be required
           to disclose end users to NVIDIA" before access is granted, and must obtain
@@ -524,7 +524,7 @@ research:
       summary: "Huang's three Congress appearances in ten days left one transcript
         and one public statement, and the newest is classified · thread: Nvidia's
         big cloud plan exists only in a speech, not a filing"
-      last_used:
+      last_used: '2026-12-10'
       facts:
         - 'This was the third appearance in ten days, and the earlier two were different.
           1 Dec: a transcribed closed-door interview of nearly 12 hours before House
