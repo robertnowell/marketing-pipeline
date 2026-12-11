@@ -9891,3 +9891,39 @@
   angle: 2026-12-09-nvidia-booked-11-050m-of-q3-fy27-revenue
   source_id: research-2026-12-09-5
   posted_at: '2026-12-10'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4f7a5ymt42p
+  angle: echo:2026-12-10:codex
+  source_id: echo-2026-12-10
+  posted_at: '2026-12-11'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4f7ab4qy52o
+  angle: 2026-12-10-the-glab-link-in-gitlab-s-agent-block-is
+  source_id: research-2026-12-10-1
+  posted_at: '2026-12-11'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4f7admzba2f
+  angle: 2026-12-10-gitlab-mr-245563-lets-any-group-owner-wr
+  source_id: research-2026-12-10-2
+  posted_at: '2026-12-11'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4f7ag5ucf24
+  angle: 2026-12-10-nvidia-s-30-nov-release-says-fleet-intel
+  source_id: research-2026-12-10-3
+  posted_at: '2026-12-11'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4f7aiol7n2p
+  angle: 2026-12-10-huang-s-statement-regional-clouds-must-d
+  source_id: research-2026-12-10-4
+  posted_at: '2026-12-11'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4f7al5xcg2q
+  angle: 2026-12-10-huang-s-three-congress-appearances-in-te
+  source_id: research-2026-12-10-5
+  posted_at: '2026-12-11'
