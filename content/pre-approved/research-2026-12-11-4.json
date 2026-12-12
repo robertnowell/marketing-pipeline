@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-11-4",
+  "date": "2026-12-11",
+  "project": "research",
+  "angle": "2026-12-11-gpt-6-3-astra-and-claude-fable-5-2-both",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "OpenAI's GPT-6.3 Astra and Anthropic's Claude Fable 5.2 both list at $8/$40 per million tokens. By my arithmetic, an uncached 500K-input, 10K-output call costs $8.60 on Astra and $4.40 on Fable, at equal token counts. Fable has no long-context surcharge. Price your longest call."
+    }
+  ]
+}

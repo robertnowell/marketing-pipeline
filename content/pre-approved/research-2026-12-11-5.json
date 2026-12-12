@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-11-5",
+  "date": "2026-12-11",
+  "project": "research",
+  "angle": "2026-12-11-without-a-per-user-safety-identifier-ope",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "On OpenAI's High or Critical rated API models, one user's cyber activity can get your whole organization's access limited if you don't send per-user safety_identifier values. I'd add them before launch.\nhttps://developers.openai.com/api/docs/guides/safety-checks/cybersecurity"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-11-3",
+  "date": "2026-12-11",
+  "project": "research",
+  "angle": "2026-12-11-gpt-6-3-astra-held-against-five-repeated",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "OpenAI's GPT-6.3 Astra resisted all five repeated prompt injections in only 59.03% of cases, down from 74.46% for 6.2. If your agent reads email or web pages, don't rely on the 99.66% single-attack score.\nhttps://deploymentsafety.openai.com/gpt-6-3-astra"
+    }
+  ]
+}

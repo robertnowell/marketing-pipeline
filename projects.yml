@@ -366,7 +366,7 @@ research:
       summary: "OpenAI's misalignment monitor can stop your agent with an HTTP 403,
         and the docs give no general way to resume · thread: OpenAI's own tests show
         its new model ignores warnings more often"
-      last_used:
+      last_used: '2026-12-11'
       facts:
         - The API can stop your agent mid-task with HTTP 403 
           `misalignment_policy_violation`, and there is no general way to 
@@ -395,7 +395,7 @@ research:
       summary: "OpenAI's 2025 rulebook says to halt development at Critical cyber
         until a safeguard standard exists. GPT-6.3 Astra is rated Critical · thread:
         OpenAI's own tests show its new model ignores warnings more often"
-      last_used:
+      last_used: '2026-12-11'
       facts:
         - 'The framework argument. The Critical rows of Table 1 say: "Until we have
           specified safeguards and security controls standards that would meet a Critical
@@ -429,7 +429,7 @@ research:
       summary: "GPT-6.3 Astra held against five repeated prompt injections 59% of
         the time, down from 74% for 6.2 · thread: OpenAI's own tests show its new
         model ignores warnings more often"
-      last_used:
+      last_used: '2026-12-11'
       facts:
         - No external safety evaluation of GPT-6.3 Astra has been published, 
           parts of the system card were read only through a summarising tool, 
@@ -454,7 +454,7 @@ research:
       summary: "GPT-6.3 Astra and Claude Fable 5.2 both list at $8/$40, but a 500K-token
         request costs about $8.60 on Astra and $4.40 on Fable · thread: OpenAI's own
         tests show its new model ignores warnings more often"
-      last_used:
+      last_used: '2026-12-11'
       facts:
         - What it changes:* Pay. By my arithmetic an uncached 500K-input, 
           10K-output call costs $8.60 on Astra and $4.40 on Fable, assuming 
@@ -482,7 +482,7 @@ research:
       summary: "Without a per-user safety_identifier, OpenAI says one app's cyber
         flags can get model access revoked for your entire organization · thread:
         OpenAI's own tests show its new model ignores warnings more often"
-      last_used:
+      last_used: '2026-12-11'
       facts:
         - Cyber blocks return `cyber_policy`; access can be limited, with a 
           7-day appeal period, and without per-user `safety_identifier` values 

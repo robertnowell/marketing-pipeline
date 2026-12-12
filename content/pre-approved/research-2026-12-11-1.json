@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-11-1",
+  "date": "2026-12-11",
+  "project": "research",
+  "angle": "2026-12-11-openai-s-misalignment-monitor-can-stop-y",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "OpenAI's safety monitor can stop your agent mid-task with an HTTP 403. Its docs: \"The API has no general way to resume a stopped conversation\". Build long jobs so a fresh run can pick them up.\n\nhttps://developers.openai.com/api/docs/guides/safety-checks/misalignment-monitoring"
+    }
+  ]
+}
