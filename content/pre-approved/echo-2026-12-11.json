@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-11",
+  "date": "2026-12-11",
+  "project": "echo",
+  "angle": "echo:2026-12-11:codex",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "And somehow we're all Elmer Fudd in this scenario, endlessly rebuilding our agent setups while the goalposts move again.",
+      "quote": {
+        "uri": "at://did:plc:4hodhjl2kposuchzvpiviwps/app.bsky.feed.post/3n4fm5ttmtc2k",
+        "cid": "bafyreigzm7gx2xlkk45ll6xxhpi3ret6f5w5mrgvtwhxof3g7h34th5q7e"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to littleironwaltz.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "Codex",
+    "topic_growth": 0.88,
+    "trend_score": 0.52,
+    "source_uri": "at://did:plc:4hodhjl2kposuchzvpiviwps/app.bsky.feed.post/3n4fm5ttmtc2k",
+    "source_url": "https://bsky.app/profile/brittanyellich.com/post/3n4fm5ttmtc2k",
+    "source_author": "brittanyellich.com",
+    "source_engagement": 39,
+    "reply_url": "https://bsky.app/profile/littleironwaltz.bsky.social/post/3n4fmnyiilk2y",
+    "reply_author": "littleironwaltz.bsky.social",
+    "reply_likes": 1,
+    "judge_reason": "The reply extends the Claude-versus-Codex bit with a clear point about constantly rebuilding agent setups."
+  }
+}
