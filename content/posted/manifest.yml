@@ -9927,3 +9927,39 @@
   angle: 2026-12-10-huang-s-three-congress-appearances-in-te
   source_id: research-2026-12-10-5
   posted_at: '2026-12-11'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4hplcybn22e
+  angle: echo:2026-12-11:codex
+  source_id: echo-2026-12-11
+  posted_at: '2026-12-12'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4hplfb5n22p
+  angle: 2026-12-11-openai-s-misalignment-monitor-can-stop-y
+  source_id: research-2026-12-11-1
+  posted_at: '2026-12-12'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4hplgtxnc2e
+  angle: 2026-12-11-openai-s-2025-rulebook-says-to-halt-deve
+  source_id: research-2026-12-11-2
+  posted_at: '2026-12-12'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4hplih2go2q
+  angle: 2026-12-11-gpt-6-3-astra-held-against-five-repeated
+  source_id: research-2026-12-11-3
+  posted_at: '2026-12-12'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4hpljzqh42z
+  angle: 2026-12-11-gpt-6-3-astra-and-claude-fable-5-2-both
+  source_id: research-2026-12-11-4
+  posted_at: '2026-12-12'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4hplljeva2m
+  angle: 2026-12-11-without-a-per-user-safety-identifier-ope
+  source_id: research-2026-12-11-5
+  posted_at: '2026-12-12'
