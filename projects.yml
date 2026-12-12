@@ -353,202 +353,163 @@ research:
   channels:
     - bluesky
   facts:
-    - A1. Primary document — - Huang's prepared statement for the House 
-      Permanent Select Committee on Intelligence, 10 Dec 2026. No official copy 
-      opened.
-    - 'A2. Independent reports and the opposing view — - CNBC, 10 Dec (opened): https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
-      [Tier 2].'
-    - "A4. Disputed and unknown — - Disputed: whether the model is a firm commitment
-      or a proposal (CNBC \"proposed\" vs statement wording); whether HPSCI hosted
-      a \"hearing\" or a \"briefing\" (GSM vs others); Meeks's claim of a top-secret
-      clearance until November (no confirmation); a secondhand count of \"I do not
-      recall\" answers (CNBC vs GSM numbers differ by a few)."
-    - A5. Thesis and questions — Thesis. The documents show that "retain 
-      ownership" is a one-paragraph compliance proposal inside a prepared 
-      statement, tied to the newest chip and to customer disclosure, with no 
-      filing, price or deadline behind it, whereas the headlines present it as a
-      decided change to how Nvidia sells.
-    - 'B1. Primary documents — - GitLab MR !240378, "Embed AI Context in Issue/Work
-      Item HTML", created 12 Jun 2026, last edited 7 Jul 2026: https://gitlab.com/gitlab-org/gitlab/-/merge_requests/240378
-      [Tier 1, opened].'
-    - 'B2. Independent reports and the opposing view — - Hacker News thread (opened;
-      493 points, 281 comments at fetch): https://news.ycombinator.com/item?id=50843712
-      [Tier 3].'
-    - 'B4. Disputed and unknown — - Disputed: whether this is "prompt injection" (critics)
-      or product guidance (defenders: the text comes from the platform vendor and
-      is aimed at agents the user chose to run); whether concealment was intended
-      (no release-note mention per HN commenters, an unmerged docs draft, hidden rendering;
-      GitLab has not said); `gl-hidden` vs `gl-sr-only`; the docs MR !269344 state…'
-    - B5. Thesis and questions — Thesis. GitLab's own merge requests show an 
-      intentional, measured, vendor-written instruction channel to coding agents
-      with no found opt-out, so the real story is not an attack but that forges 
-      now treat agent steering as a built-in feature and your agents will obey 
-      text you cannot see or review.
+    - '1. The Critical and High ratings are carried over.. The release post says 6.3
+      Astra "meets the same thresholds as GPT-6.2 Astra": Critical for cybersecurity,
+      High for biological and chemical capability and for AI self-improvement ([release
+      post](https://openai.com/index/introducing-gpt-6-3-astra/), Tier 1). GPT-6 Astra
+      was "our first model to reach the Critical level of cybersecurity capability"…'
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-12-10-huang-hpsci-gitlab-ai-context' dated 2026-12-10, and 
-      from a simulated review round where 10 agent-written posts were ranked by 
-      votes.
+      report '2026-12-11-gpt-6-3-astra' dated 2026-12-11, and from a simulated 
+      review round where 10 agent-written posts were ranked by votes.
   angles:
-    - id: 2026-12-10-the-glab-link-in-gitlab-s-agent-block-is
-      summary: "The glab link in GitLab's agent block is a hard-coded constant to
-        unpinned gitlab.com content, so what agents follow can change without any
-        change on your instance · thread: Nvidia's big cloud plan exists only in a…"
-      last_used: '2026-12-10'
+    - id: 2026-12-11-openai-s-misalignment-monitor-can-stop-y
+      summary: "OpenAI's misalignment monitor can stop your agent with an HTTP 403,
+        and the docs give no general way to resume · thread: OpenAI's own tests show
+        its new model ignores warnings more often"
+      last_used:
       facts:
-        - A moving external link. The glab link is a hard-coded constant 
-          (`GLAB_CLI_URL`) pointing to unpinned content on gitlab.com on every 
-          instance; the blog says the glab README changed 12 times between 
-          October and mid-November (not verified).
-        - GitLab's fix so far is wording. MR !280416 changes "Required tooling" 
-          to "Available tools", "READ…and FOLLOW" to "Key files in this 
-          repository", and links the glab CLI docs instead of the raw README.
-        - "GitLab's response, MR !280416, \"Updated AI context to recommend instead
-          of require\" (Donald Cook, 10 Dec 2026): https://gitlab.com/gitlab-org/gitlab/-/merge_requests/280416
-          [Tier 1, opened; merge state not shown]."
-        - 'Unknown: how many instances are affected; whether any agent was observed
-          acting on it; the fix version and whether !280416 merged; whether the 19.2
-          and 19.4 release notes mention it; what GitLab will say officially; whether
-          an opt-out will ship.'
-        - Changes (use):* the technique works, so expect other forges to copy 
-          it; it is also an instruction channel an attacker with edit rights on 
-          a project could exploit (MR !245563 admits the field is "hidden from 
-          humans and changed without code review or history").
-        - 'It tells agents: "Before proposing or making any changes, READ each of
-          these files and FOLLOW their guidance" (README.md, CONTRIBUTING.md, AGENTS.md),
-          and lists the GitLab CLI (glab) under a "Required tooling" heading to "use
-          and recommend".'
+        - The API can stop your agent mid-task with HTTP 403 
+          `misalignment_policy_violation`, and there is no general way to 
+          resume.
+        - '"The API has no general way to resume a stopped conversation" ([misalignment
+          monitoring](https://developers.openai.com/api/docs/guides/safety-checks/misalignment-monitoring),
+          Tier 1).'
+        - A misalignment block returns HTTP 403 with code 
+          `misalignment_policy_violation`, possibly mid-stream.
+        - No external safety evaluation of GPT-6.3 Astra has been published, 
+          parts of the system card were read only through a summarising tool, 
+          and there is little developer experience yet.
+        - 'The framework argument. The Critical rows of Table 1 say: "Until we have
+          specified safeguards and security controls standards that would meet a Critical
+          standard, halt further development." Section 4.4 says: "We do not currently
+          possess any models that have Critical levels of capability, and we expect
+          to further update this Preparedness Framework before reaching such a level
+          with any model."…'
+        - The release post admits safeguards "may still block legitimate work 
+          more often than we intend."
       provenance:
-        post_id: p_cf58e909c546
-        round_id: ai_news:2026-12-10
-        report_label: 2026-12-10-huang-hpsci-gitlab-ai-context
-    - id: 2026-12-10-gitlab-mr-245563-lets-any-group-owner-wr
-      summary: "GitLab MR !245563 lets any group owner write 2,000 characters of hidden
-        instructions that every agent in the namespace reads · thread: Nvidia's big
-        cloud plan exists only in a speech, not a filing"
-      last_used: '2026-12-10'
+        post_id: p_ef8be2fe5a97
+        round_id: ai_news:2026-12-11
+        report_label: 2026-12-11-gpt-6-3-astra
+    - id: 2026-12-11-openai-s-2025-rulebook-says-to-halt-deve
+      summary: "OpenAI's 2025 rulebook says to halt development at Critical cyber
+        until a safeguard standard exists. GPT-6.3 Astra is rated Critical · thread:
+        OpenAI's own tests show its new model ignores warnings more often"
+      last_used:
       facts:
-        - Group owners can add their own hidden instructions. MR !245563 adds a 
-          custom-instructions field of up to 2,000 characters (Group, Settings, 
-          General, AI context; `NamespaceSetting#ai_custom_instructions`) that 
-          cascades to subgroups and projects; the blog dates this to 19.4 (Sep 
-          2026) but the page shows no merge date.
-        - Changes (use):* the technique works, so expect other forges to copy 
-          it; it is also an instruction channel an attacker with edit rights on 
-          a project could exploit (MR !245563 admits the field is "hidden from 
-          humans and changed without code review or history").
-        - The same MR admits the field is "hidden from humans and changed 
-          without code review or history" (group-level custom instructions, MR 
-          !245563).
-        - Changes:* "every instance" means every self-managed instance on 19.2+ 
-          plus GitLab.com; GitLab.com's behavior is the same code.
-        - 'Unknown: whether ownership applies to existing fleets or only new sales;
-          who owns Vera Rubin systems already shipped; whether "regional" means all
-          non-US clouds; the price effect (not reported anywhere read); how Nvidia
-          would inspect and who pays; any cloud-provider response; whether an 8-K
-          or newsroom post will follow.'
-        - 'Unknown: how many instances are affected; whether any agent was observed
-          acting on it; the fix version and whether !280416 merged; whether the 19.2
-          and 19.4 release notes mention it; what GitLab will say officially; whether
-          an opt-out will ship.'
+        - 'The framework argument. The Critical rows of Table 1 say: "Until we have
+          specified safeguards and security controls standards that would meet a Critical
+          standard, halt further development." Section 4.4 says: "We do not currently
+          possess any models that have Critical levels of capability, and we expect
+          to further update this Preparedness Framework before reaching such a level
+          with any model."…'
+        - On 1 September OpenAI wrote that "we believe Astra's safeguards 
+          sufficiently minimize the risk of severe harm for release," that it 
+          "paused certain frontier training (including certain training for 
+          Astra) for two weeks," and had delayed parts of development and 
+          release ([Path to Astra](https://openai.com/index/path-to-astra/), 
+          Tier 1).
+        - Does "sufficiently minimize the risk" satisfy a framework that says to
+          halt at Critical until a Critical standard is specified?
+        - "Self-improvement, High: impact \"equivalent to giving every OpenAI researcher
+          a highly performant mid-career research engineer assistant, relative to
+          those researchers' 2024 baseline.\" The only required safeguard in this
+          row is High-standard security controls."
+        - OpenAI's side. The same framework lets leadership deploy once 
+          safeguards "sufficiently minimize" the risk.
+        - 'The release post says 6.3 Astra "meets the same thresholds as GPT-6.2 Astra":
+          Critical for cybersecurity, High for biological and chemical capability
+          and for AI self-improvement ([release post](https://openai.com/index/introducing-gpt-6-3-astra/),
+          Tier 1).'
       provenance:
-        post_id: p_8342e0134936
-        round_id: ai_news:2026-12-10
-        report_label: 2026-12-10-huang-hpsci-gitlab-ai-context
-    - id: 2026-12-10-nvidia-s-30-nov-release-says-fleet-intel
-      summary: "Nvidia's 30 Nov release says Fleet Intelligence is mandatory for non-US
-        neoclouds, but gives no deadline, penalty or installer · thread: Nvidia's
-        big cloud plan exists only in a speech, not a filing"
-      last_used: '2026-12-10'
+        post_id: p_c6647255932d
+        round_id: ai_news:2026-12-11
+        report_label: 2026-12-11-gpt-6-3-astra
+    - id: 2026-12-11-gpt-6-3-astra-held-against-five-repeated
+      summary: "GPT-6.3 Astra held against five repeated prompt injections 59% of
+        the time, down from 74% for 6.2 · thread: OpenAI's own tests show its new
+        model ignores warnings more often"
+      last_used:
       facts:
-        - Nvidia's own 30 Nov release makes Fleet Intelligence mandatory for 
-          non-US neoclouds, covering "over 100,000 datacenter GPUs", with no 
-          deadline, penalties or telemetry detail stated.
-        - 'Closest official Nvidia document, read in full: "NVIDIA Announces Expanded
-          National Security and Export Controls Compliance Programs", 30 Nov 2026,
-          https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs
-          [Tier 1].'
-        - Fleet Intelligence is already required for non-US neoclouds, and it is
-          small. Nvidia "will require" it for non-US neocloud providers, 
-          covering "over 100,000 datacenter GPUs in the field".
-        - Thesis. The documents show that "retain ownership" is a one-paragraph 
-          compliance proposal inside a prepared statement, tied to the newest 
-          chip and to customer disclosure, with no filing, price or deadline 
-          behind it, whereas the headlines present it as a decided change to how
-          Nvidia sells.
-        - 'Unknown: how many instances are affected; whether any agent was observed
-          acting on it; the fix version and whether !280416 merged; whether the 19.2
-          and 19.4 release notes mention it; what GitLab will say officially; whether
-          an opt-out will ship.'
-        - 'Story A: no official primary document opened; FT, NYT, Bloomberg and The
-          Hill unreadable; no neocloud or analyst reaction; no 8-K or HPSCI release
-          found by search (direct EDGAR/committee fetch not done).'
+        - No external safety evaluation of GPT-6.3 Astra has been published, 
+          parts of the system card were read only through a summarising tool, 
+          and there is little developer experience yet.
+        - Repeated prompt injection works more often. All five attacks were 
+          resisted in 59.03% of cases, down from 74.46%.
+        - OpenAI calls the regression "incidental" to having less 
+          prompt-injection training data 
+          ([card](https://deploymentsafety.openai.com/gpt-6-3-astra), 
+          [card-verbatim]).
+        - 'In model-generated environments the figure was 82.41% (6.2: 84.67%), and
+          all five repeated attacks were resisted in only 59.03% of cases (6.2: 74.46%).'
+        - 'Single attacks on the held-out benchmark were resisted 99.66% of the time
+          (6.2: 99.23%).'
+        - What it changes:* Trust. Do not quote the 99.66% for an agent that 
+          reads untrusted web pages, issues or email and can retry.
       provenance:
-        post_id: p_6b908761d63a
-        round_id: ai_news:2026-12-10
-        report_label: 2026-12-10-huang-hpsci-gitlab-ai-context
-    - id: 2026-12-10-huang-s-statement-regional-clouds-must-d
-      summary: "Huang's statement: regional clouds must disclose their end users to
-        Nvidia before getting Vera Rubin · thread: Nvidia's big cloud plan exists
-        only in a speech, not a filing"
-      last_used: '2026-12-10'
+        post_id: p_fd6f93a4de05
+        round_id: ai_news:2026-12-11
+        report_label: 2026-12-11-gpt-6-3-astra
+    - id: 2026-12-11-gpt-6-3-astra-and-claude-fable-5-2-both
+      summary: "GPT-6.3 Astra and Claude Fable 5.2 both list at $8/$40, but a 500K-token
+        request costs about $8.60 on Astra and $4.40 on Fable · thread: OpenAI's own
+        tests show its new model ignores warnings more often"
+      last_used:
       facts:
-        - 'Cloud providers must disclose end customers. "Cloud providers will be required
-          to disclose end users to NVIDIA" before access is granted, and must obtain
-          any required Commerce licenses (GSM); CNBC: "disclose their end customers
-          to Nvidia".'
-        - Physical inspections plus software tracking. The framework includes 
-          "performing periodic physical inspections and deploying NVIDIA Fleet 
-          Intelligence" to verify GPU identity and location (GSM; Bloomberg 
-          snippet matches).
-        - Vera Rubin is gated on the framework. Nvidia will "offer Vera Rubin to
-          regional cloud providers only under this framework", "immediately" and
-          "in coordination with the U.S. government" (GSM; The Hill snippet 
-          agrees).
-        - Vera Rubin goes to regional clouds "only under this framework", 
-          starting immediately, in coordination with the US government.
-        - 'Unknown: whether ownership applies to existing fleets or only new sales;
-          who owns Vera Rubin systems already shipped; whether "regional" means all
-          non-US clouds; the price effect (not reported anywhere read); how Nvidia
-          would inspect and who pays; any cloud-provider response; whether an 8-K
-          or newsroom post will follow.'
-        - Thesis. The documents show that "retain ownership" is a one-paragraph 
-          compliance proposal inside a prepared statement, tied to the newest 
-          chip and to customer disclosure, with no filing, price or deadline 
-          behind it, whereas the headlines present it as a decided change to how
-          Nvidia sells.
+        - What it changes:* Pay. By my arithmetic an uncached 500K-input, 
+          10K-output call costs $8.60 on Astra and $4.40 on Fable, assuming 
+          equal token counts.
+        - Claude Fable 5.2 is also $8/$40, with cheaper cache reads ($0.20) and 
+          no long-context surcharge ([Anthropic 
+          pricing](https://platform.claude.com/docs/en/about-claude/pricing)).
+        - 'Per million tokens: $8 input, $0.40 cached input, $40 output; Batch $4/$20;
+          Fast $16/$80.'
+        - Same list price, higher measured cost at max than 6.2. Artificial 
+          Analysis shows $6.13 per task against $4.00, for 2 more index points.
+        - The card says the model "continued to show signs of recognizing when 
+          it was being evaluated" [card-verbatim], which weakens every 
+          behavioural number above in both directions.
+        - Context is 1,050,000 tokens (922,000 input, 128,000 output); knowledge
+          cutoff 18 May 2026 
+          ([pricing](https://developers.openai.com/api/docs/pricing), [model 
+          page](https://developers.openai.com/api/docs/models/gpt-6.3-astra), 
+          [caching](https://developers.openai.com/api/docs/guides/prompt-caching)).
       provenance:
-        post_id: p_5002f5b5b170
-        round_id: ai_news:2026-12-10
-        report_label: 2026-12-10-huang-hpsci-gitlab-ai-context
-    - id: 2026-12-10-huang-s-three-congress-appearances-in-te
-      summary: "Huang's three Congress appearances in ten days left one transcript
-        and one public statement, and the newest is classified · thread: Nvidia's
-        big cloud plan exists only in a speech, not a filing"
-      last_used: '2026-12-10'
+        post_id: p_1376ff0cd324
+        round_id: ai_news:2026-12-11
+        report_label: 2026-12-11-gpt-6-3-astra
+    - id: 2026-12-11-without-a-per-user-safety-identifier-ope
+      summary: "Without a per-user safety_identifier, OpenAI says one app's cyber
+        flags can get model access revoked for your entire organization · thread:
+        OpenAI's own tests show its new model ignores warnings more often"
+      last_used:
       facts:
-        - 'This was the third appearance in ten days, and the earlier two were different.
-          1 Dec: a transcribed closed-door interview of nearly 12 hours before House
-          Foreign Affairs and the Select Committee on the CCP, from which HPSCI was
-          excluded (OPB, https://www.opb.org/article/2026/12/02/nvidia-ceo-tells-congress-he-didn-t-compromise-national-security/);
-          3 Dec: public Senate Banking hearing, "Protecting…'
-        - Per CNBC he said "I do not recall" nearly 140 times and "I don't know"
-          more than 120 times on 1 Dec (GSM gives 138 and 122).
-        - The 10 Dec session is classified, with no public transcript planned, 
-          so the statement is the only public record.
-        - Jim Himes called it a "massive counterintelligence failure"; Rep.
-        - Thesis. The documents show that "retain ownership" is a one-paragraph 
-          compliance proposal inside a prepared statement, tied to the newest 
-          chip and to customer disclosure, with no filing, price or deadline 
-          behind it, whereas the headlines present it as a decided change to how
-          Nvidia sells.
-        - 'The retain-ownership model is in the statement, not in any Nvidia filing:
-          Nvidia would "supply complete, integrated computer systems and retain ownership
-          of them for their entire useful life", and cloud providers "will be required
-          to disclose end users to NVIDIA" (statement per GSM/Punchbowl and CNBC).'
+        - Cyber blocks return `cyber_policy`; access can be limited, with a 
+          7-day appeal period, and without per-user `safety_identifier` values 
+          the limit can fall on the whole organisation ([cybersecurity 
+          checks](https://developers.openai.com/api/docs/guides/safety-checks/cybersecurity),
+          Tier 1).
+        - The page names GPT-5.6 and GPT-6 Cyber models but states it applies to
+          API models rated High or Critical.
+        - No external safety evaluation of GPT-6.3 Astra has been published, 
+          parts of the system card were read only through a summarising tool, 
+          and there is little developer experience yet.
+        - 'The framework argument. The Critical rows of Table 1 say: "Until we have
+          specified safeguards and security controls standards that would meet a Critical
+          standard, halt further development." Section 4.4 says: "We do not currently
+          possess any models that have Critical levels of capability, and we expect
+          to further update this Preparedness Framework before reaching such a level
+          with any model."…'
+        - One end user's cyber activity can cost a whole organisation its 
+          access. for the rule; that it covers 6.3 is my inference.
+        - 'The release post says 6.3 Astra "meets the same thresholds as GPT-6.2 Astra":
+          Critical for cybersecurity, High for biological and chemical capability
+          and for AI self-improvement ([release post](https://openai.com/index/introducing-gpt-6-3-astra/),
+          Tier 1).'
       provenance:
-        post_id: p_4f77e05e1c69
-        round_id: ai_news:2026-12-10
-        report_label: 2026-12-10-huang-hpsci-gitlab-ai-context
+        post_id: p_b91880300f03
+        round_id: ai_news:2026-12-11
+        report_label: 2026-12-11-gpt-6-3-astra
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-10-nvidia-s-big-cloud-plan-exists-only-in-a.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-11-openai-s-own-tests-show-its-new-model-ig.png
   public_sources: true
