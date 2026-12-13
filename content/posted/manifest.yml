@@ -9963,3 +9963,39 @@
   angle: 2026-12-11-without-a-per-user-safety-identifier-ope
   source_id: research-2026-12-11-5
   posted_at: '2026-12-12'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4ka2t3ilr2e
+  angle: echo:2026-12-12:vibe-coding
+  source_id: echo-2026-12-12
+  posted_at: '2026-12-13'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4ka2vfxf62p
+  angle: 2026-12-12-a-2022-search-method-used-made-up-answer
+  source_id: research-2026-12-12-1
+  posted_at: '2026-12-13'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4ka2xcfd627
+  angle: 2026-12-12-more-reasoning-took-dan-shapiro-s-price
+  source_id: research-2026-12-12-2
+  posted_at: '2026-12-13'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4ka2yyufv2q
+  angle: 2026-12-12-a-wrong-user-hunch-cost-gpt-5-6-luna-43
+  source_id: research-2026-12-12-3
+  posted_at: '2026-12-13'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4ka32po3r2f
+  angle: 2026-12-12-google-scores-gemini-4-carbon-92-on-hone
+  source_id: research-2026-12-12-4
+  posted_at: '2026-12-13'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4ka34e7ul24
+  angle: 2026-12-12-a-23-november-preprint-fed-search-agents
+  source_id: research-2026-12-12-5
+  posted_at: '2026-12-13'
