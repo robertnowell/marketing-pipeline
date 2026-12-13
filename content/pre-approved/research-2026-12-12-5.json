@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-12-5",
+  "date": "2026-12-12",
+  "project": "research",
+  "angle": "2026-12-12-a-23-november-preprint-fed-search-agents",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "AI search can find the right page and still repeat its own wrong guess. When two models got that guess before searching, adoption rose from 2% to 10% and 3% to 21%. Open the source before trusting the answer.\nPagadala et al. preprint: https://arxiv.org/html/2611.30243"
+    }
+  ]
+}

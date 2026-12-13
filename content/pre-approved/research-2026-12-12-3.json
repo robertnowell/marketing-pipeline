@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-12-3",
+  "date": "2026-12-12",
+  "project": "research",
+  "angle": "2026-12-12-a-wrong-user-hunch-cost-gpt-5-6-luna-43",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "A wrong answer planted before an AI searched cost GPT-5.6 Luna 43.5 points of accuracy. Claude Sonnet 5 barely moved.\n\nIf you research with AI, I'd keep your guess out of the prompt.\n\nPreprint by Xiao and Yu (AWS): https://arxiv.org/html/2611.05720"
+    }
+  ]
+}

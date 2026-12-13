@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-12-4",
+  "date": "2026-12-12",
+  "project": "research",
+  "angle": "2026-12-12-google-scores-gemini-4-carbon-92-on-hone",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "AI agents often put a guessed price into their own web search: 579 of 1,075 runs in tests from blogger Dan Shapiro. Google's Gemini 4 Carbon did it in 68 of 75. Its safety report says evaluations run \"without search grounding\" unless noted. Check what your agent searched, not just its citations."
+    }
+  ]
+}

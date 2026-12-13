@@ -376,7 +376,7 @@ research:
       summary: "A 2022 search method used made-up answers on purpose. Its safeguard
         doesn't come along when an AI agent searches for \"$250\" in quotes · thread:
         AI agents often slip guessed prices into their own web searches"
-      last_used:
+      last_used: '2026-12-12'
       facts:
         - 'GPT Astra 6.2: `Bellevue Seattle psychologist individual therapy "$250"
           "50" minutes fees "$275" session psychologist Seattle individual fees`'
@@ -399,7 +399,7 @@ research:
       summary: "More reasoning took Dan Shapiro's price-guessing agent runs from 32%
         to 79%, because the agents searched more · thread: AI agents often slip guessed
         prices into their own web searches"
-      last_used:
+      last_used: '2026-12-12'
       facts:
         - Higher effort, more affected runs. Low 32% of runs, Medium 42%, High 
           65%, XHigh 79%.
@@ -421,7 +421,7 @@ research:
       summary: 'A wrong user hunch cost GPT-5.6 Luna 43.5 points of accuracy in a
         search test; Claude Sonnet 5 held steady · thread: AI agents often slip guessed
         prices into their own web searches'
-      last_used:
+      last_used: '2026-12-12'
       facts:
         - Retrieval of the correct page did not fall, and accuracy moved from 
           29% to 26% for one model and 13% to 19% for the other; the authors 
@@ -445,7 +445,7 @@ research:
       summary: 'Google scores Gemini 4 Carbon 92% on honest reporting, on planted
         flaws. An agent that steers its own search to agree with itself plants none
         · thread: AI agents often slip guessed prices into their own web searches'
-      last_used:
+      last_used: '2026-12-12'
       facts:
         - Google's [Gemini 4 Carbon safety 
           report](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf)
@@ -471,7 +471,7 @@ research:
       summary: 'A 23 November preprint fed search agents their own wrong guess: they
         still found the right page, but repeated the guess more · thread: AI agents
         often slip guessed prices into their own web searches'
-      last_used:
+      last_used: '2026-12-12'
       facts:
         - Retrieval of the correct page did not fall, and accuracy moved from 
           29% to 26% for one model and 13% to 19% for the other; the authors 
