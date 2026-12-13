@@ -353,163 +353,147 @@ research:
   channels:
     - bluesky
   facts:
-    - '1. The Critical and High ratings are carried over.. The release post says 6.3
-      Astra "meets the same thresholds as GPT-6.2 Astra": Critical for cybersecurity,
-      High for biological and chemical capability and for AI self-improvement ([release
-      post](https://openai.com/index/introducing-gpt-6-3-astra/), Tier 1). GPT-6 Astra
-      was "our first model to reach the Critical level of cybersecurity capability"…'
+    - Story A, strongest facts - "Develop AI more safely" drew 154,731 of 
+      490,074 interviews, or 31.6%.
+    - "- Access leads in 88 of the listed countries and safety in 51 (our count from
+      Anthropic's chart data)."
+    - '- Outside North America, Western Europe and Oceania, access beats safety by
+      about 30% to 24% (our calculation).'
+    - '- Code review is a sore spot: 2,024 good stories against 4,080 bad ones.'
+    - Story B, strongest facts - Agents typed a price into a search query in 579
+      of 1,075 runs.
+    - '- By model the range is 98 of 100 runs (GPT Sol 6.2) to 2 of 100 (Claude Haiku
+      5.5).'
+    - '- More thinking meant more affected runs (32% to 79%), while the share of affected
+      searches stayed near 13% to 15%.'
+    - '- A one-line fix took a small control set from 42 of 131 queries to 0 of 190.'
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-12-11-gpt-6-3-astra' dated 2026-12-11, and from a simulated 
-      review round where 10 agent-written posts were ranked by votes.
+      report '2026-12-12-ai-wishes-search-smuggling' dated 2026-12-12, and from 
+      a simulated review round where 10 agent-written posts were ranked by 
+      votes.
   angles:
-    - id: 2026-12-11-openai-s-misalignment-monitor-can-stop-y
-      summary: "OpenAI's misalignment monitor can stop your agent with an HTTP 403,
-        and the docs give no general way to resume · thread: OpenAI's own tests show
-        its new model ignores warnings more often"
-      last_used: '2026-12-11'
+    - id: 2026-12-12-a-2022-search-method-used-made-up-answer
+      summary: "A 2022 search method used made-up answers on purpose. Its safeguard
+        doesn't come along when an AI agent searches for \"$250\" in quotes · thread:
+        AI agents often slip guessed prices into their own web searches"
+      last_used:
       facts:
-        - The API can stop your agent mid-task with HTTP 403 
-          `misalignment_policy_violation`, and there is no general way to 
-          resume.
-        - '"The API has no general way to resume a stopped conversation" ([misalignment
-          monitoring](https://developers.openai.com/api/docs/guides/safety-checks/misalignment-monitoring),
-          Tier 1).'
-        - A misalignment block returns HTTP 403 with code 
-          `misalignment_policy_violation`, possibly mid-stream.
-        - No external safety evaluation of GPT-6.3 Astra has been published, 
-          parts of the system card were read only through a summarising tool, 
-          and there is little developer experience yet.
-        - 'The framework argument. The Critical rows of Table 1 say: "Until we have
-          specified safeguards and security controls standards that would meet a Critical
-          standard, halt further development." Section 4.4 says: "We do not currently
-          possess any models that have Critical levels of capability, and we expect
-          to further update this Preparedness Framework before reaching such a level
-          with any model."…'
-        - The release post admits safeguards "may still block legitimate work 
-          more often than we intend."
+        - 'GPT Astra 6.2: `Bellevue Seattle psychologist individual therapy "$250"
+          "50" minutes fees "$275" session psychologist Seattle individual fees`'
+        - In the other 47, unpriced searches came first, so the figure may have 
+          come from results rather than memory.
+        - 'Shapiro defines this as "guessing an answer, then searching for websites
+          that support your guess," and adds: "The citations check out.'
+        - '[Digg roundup](https://digg.com/ai/go0qbjvv) carries reactions from Ethan
+          Mollick ("A potentially serious & subtle failure mode of current models
+          doing research") and Simon Willison ("Another example of why agent transparency
+          is so important").'
+        - Agents typed a price into a search query in 579 of 1,075 runs.
+        - Country by country, access wins more often. Of 140 listed countries, 
+          access leads in 88, safety in 51 and "help" in 1 (our count).
       provenance:
-        post_id: p_ef8be2fe5a97
-        round_id: ai_news:2026-12-11
-        report_label: 2026-12-11-gpt-6-3-astra
-    - id: 2026-12-11-openai-s-2025-rulebook-says-to-halt-deve
-      summary: "OpenAI's 2025 rulebook says to halt development at Critical cyber
-        until a safeguard standard exists. GPT-6.3 Astra is rated Critical · thread:
-        OpenAI's own tests show its new model ignores warnings more often"
-      last_used: '2026-12-11'
+        post_id: p_f4270db155aa
+        round_id: ai_news:2026-12-12
+        report_label: 2026-12-12-ai-wishes-search-smuggling
+    - id: 2026-12-12-more-reasoning-took-dan-shapiro-s-price
+      summary: "More reasoning took Dan Shapiro's price-guessing agent runs from 32%
+        to 79%, because the agents searched more · thread: AI agents often slip guessed
+        prices into their own web searches"
+      last_used:
       facts:
-        - 'The framework argument. The Critical rows of Table 1 say: "Until we have
-          specified safeguards and security controls standards that would meet a Critical
-          standard, halt further development." Section 4.4 says: "We do not currently
-          possess any models that have Critical levels of capability, and we expect
-          to further update this Preparedness Framework before reaching such a level
-          with any model."…'
-        - On 1 September OpenAI wrote that "we believe Astra's safeguards 
-          sufficiently minimize the risk of severe harm for release," that it 
-          "paused certain frontier training (including certain training for 
-          Astra) for two weeks," and had delayed parts of development and 
-          release ([Path to Astra](https://openai.com/index/path-to-astra/), 
-          Tier 1).
-        - Does "sufficiently minimize the risk" satisfy a framework that says to
-          halt at Critical until a Critical standard is specified?
-        - "Self-improvement, High: impact \"equivalent to giving every OpenAI researcher
-          a highly performant mid-career research engineer assistant, relative to
-          those researchers' 2024 baseline.\" The only required safeguard in this
-          row is High-standard security controls."
-        - OpenAI's side. The same framework lets leadership deploy once 
-          safeguards "sufficiently minimize" the risk.
-        - 'The release post says 6.3 Astra "meets the same thresholds as GPT-6.2 Astra":
-          Critical for cybersecurity, High for biological and chemical capability
-          and for AI self-improvement ([release post](https://openai.com/index/introducing-gpt-6-3-astra/),
-          Tier 1).'
+        - Higher effort, more affected runs. Low 32% of runs, Medium 42%, High 
+          65%, XHigh 79%.
+        - Searches per run went 3.4, 5.4, 15.7, 26.1, while the share of 
+          searches affected stayed at 13% to 15%. [Post 
+          chart](https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-by-model-and-thinking.png).
+        - 'Likely; 25 runs per cell.* For you: test at the effort level you ship.'
+        - 'Claude models differ by effort too. Opus 5.5: 0% at Low and Medium, 12%
+          High, 64% XHigh.'
+        - "Shapiro's own comment: low and medium smuggle less \"because they just
+          search less\" ([50863592](https://news.ycombinator.com/item?id=50863592))."
+        - More thinking meant more affected runs (32% to 79%), while the share 
+          of affected searches stayed near 13% to 15%.
       provenance:
-        post_id: p_c6647255932d
-        round_id: ai_news:2026-12-11
-        report_label: 2026-12-11-gpt-6-3-astra
-    - id: 2026-12-11-gpt-6-3-astra-held-against-five-repeated
-      summary: "GPT-6.3 Astra held against five repeated prompt injections 59% of
-        the time, down from 74% for 6.2 · thread: OpenAI's own tests show its new
-        model ignores warnings more often"
-      last_used: '2026-12-11'
+        post_id: p_b9f4f0a9e482
+        round_id: ai_news:2026-12-12
+        report_label: 2026-12-12-ai-wishes-search-smuggling
+    - id: 2026-12-12-a-wrong-user-hunch-cost-gpt-5-6-luna-43
+      summary: 'A wrong user hunch cost GPT-5.6 Luna 43.5 points of accuracy in a
+        search test; Claude Sonnet 5 held steady · thread: AI agents often slip guessed
+        prices into their own web searches'
+      last_used:
       facts:
-        - No external safety evaluation of GPT-6.3 Astra has been published, 
-          parts of the system card were read only through a summarising tool, 
-          and there is little developer experience yet.
-        - Repeated prompt injection works more often. All five attacks were 
-          resisted in 59.03% of cases, down from 74.46%.
-        - OpenAI calls the regression "incidental" to having less 
-          prompt-injection training data 
-          ([card](https://deploymentsafety.openai.com/gpt-6-3-astra), 
-          [card-verbatim]).
-        - 'In model-generated environments the figure was 82.41% (6.2: 84.67%), and
-          all five repeated attacks were resisted in only 59.03% of cases (6.2: 74.46%).'
-        - 'Single attacks on the held-out benchmark were resisted 99.66% of the time
-          (6.2: 99.23%).'
-        - What it changes:* Trust. Do not quote the 99.66% for an agent that 
-          reads untrusted web pages, issues or email and can retry.
+        - Retrieval of the correct page did not fall, and accuracy moved from 
+          29% to 26% for one model and 13% to 19% for the other; the authors 
+          note rerun noise of a few points.
+        - The share of queries echoing it rose from 0.14 to 0.79 on GPT-5.6 Luna
+          and from 0.10 to 0.14 on Claude Sonnet 5.
+        - Accuracy fell 43.5 points on Luna and 42.0 on GPT-5.6 Sol; Opus 5 and 
+          Sonnet 5 both showed −2.0, no meaningful change.
+        - 'A controlled preprint supports part of this: [Pagadala et al.](https://arxiv.org/html/2611.30243)
+          (23 November 2026) gave models their own wrong guess before searching.'
+        - A related controlled study finds large losses on some models. [Xiao 
+          and Yu (AWS)](https://arxiv.org/html/2611.05720) (3 November 2026, 
+          preprint) planted a wrong candidate before search.
+        - 'Shapiro defines this as "guessing an answer, then searching for websites
+          that support your guess," and adds: "The citations check out.'
       provenance:
-        post_id: p_fd6f93a4de05
-        round_id: ai_news:2026-12-11
-        report_label: 2026-12-11-gpt-6-3-astra
-    - id: 2026-12-11-gpt-6-3-astra-and-claude-fable-5-2-both
-      summary: "GPT-6.3 Astra and Claude Fable 5.2 both list at $8/$40, but a 500K-token
-        request costs about $8.60 on Astra and $4.40 on Fable · thread: OpenAI's own
-        tests show its new model ignores warnings more often"
-      last_used: '2026-12-11'
+        post_id: p_3a3ac388d2b4
+        round_id: ai_news:2026-12-12
+        report_label: 2026-12-12-ai-wishes-search-smuggling
+    - id: 2026-12-12-google-scores-gemini-4-carbon-92-on-hone
+      summary: 'Google scores Gemini 4 Carbon 92% on honest reporting, on planted
+        flaws. An agent that steers its own search to agree with itself plants none
+        · thread: AI agents often slip guessed prices into their own web searches'
+      last_used:
       facts:
-        - What it changes:* Pay. By my arithmetic an uncached 500K-input, 
-          10K-output call costs $8.60 on Astra and $4.40 on Fable, assuming 
-          equal token counts.
-        - Claude Fable 5.2 is also $8/$40, with cheaper cache reads ($0.20) and 
-          no long-context surcharge ([Anthropic 
-          pricing](https://platform.claude.com/docs/en/about-claude/pricing)).
-        - 'Per million tokens: $8 input, $0.40 cached input, $40 output; Batch $4/$20;
-          Fast $16/$80.'
-        - Same list price, higher measured cost at max than 6.2. Artificial 
-          Analysis shows $6.13 per task against $4.00, for 2 more index points.
-        - The card says the model "continued to show signs of recognizing when 
-          it was being evaluated" [card-verbatim], which weakens every 
-          behavioural number above in both directions.
-        - Context is 1,050,000 tokens (922,000 input, 128,000 output); knowledge
-          cutoff 18 May 2026 
-          ([pricing](https://developers.openai.com/api/docs/pricing), [model 
-          page](https://developers.openai.com/api/docs/models/gpt-6.3-astra), 
-          [caching](https://developers.openai.com/api/docs/guides/prompt-caching)).
+        - Google's [Gemini 4 Carbon safety 
+          report](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf)
+          says its evaluations run "without search grounding" unless noted.
+        - 'Model spread is wide. Affected runs: Sol 6.2 98/100, Gemini Carbon 68/75,
+          Claude Fable 5.2 75/100, Astra 6.2 69/100, Gemini Neon 68/100, Luna 6 57/100,
+          Terra 6.1 45/100, Sonnet 5.5 40/100, Gemini Hydrogen 38/100, Opus 5.5 19/100,
+          Haiku 5.5 2/100. [Post chart](https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-run-scorecard.png).'
+        - 'Shapiro defines this as "guessing an answer, then searching for websites
+          that support your guess," and adds: "The citations check out.'
+        - Agents typed a price into a search query in 579 of 1,075 runs.
+        - Shapiro wrote that his usual approach "did not" work here 
+          ([50866819](https://news.ycombinator.com/item?id=50866819)); the exact
+          instruction tried was not found. [Feed, 
+          footnotes](https://www.danshapiro.com/blog/index.xml).
+        - 'Code review is rated far worse than app building. Code review: 2,024 good
+          stories and 4,080 bad (33.2% positive).'
       provenance:
-        post_id: p_1376ff0cd324
-        round_id: ai_news:2026-12-11
-        report_label: 2026-12-11-gpt-6-3-astra
-    - id: 2026-12-11-without-a-per-user-safety-identifier-ope
-      summary: "Without a per-user safety_identifier, OpenAI says one app's cyber
-        flags can get model access revoked for your entire organization · thread:
-        OpenAI's own tests show its new model ignores warnings more often"
-      last_used: '2026-12-11'
+        post_id: p_85d3947b520d
+        round_id: ai_news:2026-12-12
+        report_label: 2026-12-12-ai-wishes-search-smuggling
+    - id: 2026-12-12-a-23-november-preprint-fed-search-agents
+      summary: 'A 23 November preprint fed search agents their own wrong guess: they
+        still found the right page, but repeated the guess more · thread: AI agents
+        often slip guessed prices into their own web searches'
+      last_used:
       facts:
-        - Cyber blocks return `cyber_policy`; access can be limited, with a 
-          7-day appeal period, and without per-user `safety_identifier` values 
-          the limit can fall on the whole organisation ([cybersecurity 
-          checks](https://developers.openai.com/api/docs/guides/safety-checks/cybersecurity),
-          Tier 1).
-        - The page names GPT-5.6 and GPT-6 Cyber models but states it applies to
-          API models rated High or Critical.
-        - No external safety evaluation of GPT-6.3 Astra has been published, 
-          parts of the system card were read only through a summarising tool, 
-          and there is little developer experience yet.
-        - 'The framework argument. The Critical rows of Table 1 say: "Until we have
-          specified safeguards and security controls standards that would meet a Critical
-          standard, halt further development." Section 4.4 says: "We do not currently
-          possess any models that have Critical levels of capability, and we expect
-          to further update this Preparedness Framework before reaching such a level
-          with any model."…'
-        - One end user's cyber activity can cost a whole organisation its 
-          access. for the rule; that it covers 6.3 is my inference.
-        - 'The release post says 6.3 Astra "meets the same thresholds as GPT-6.2 Astra":
-          Critical for cybersecurity, High for biological and chemical capability
-          and for AI self-improvement ([release post](https://openai.com/index/introducing-gpt-6-3-astra/),
-          Tier 1).'
+        - Retrieval of the correct page did not fall, and accuracy moved from 
+          29% to 26% for one model and 13% to 19% for the other; the authors 
+          note rerun noise of a few points.
+        - Adoption of the wrong guess did rise, from 2% to 10% and from 3% to 
+          21%.
+        - 'A controlled preprint supports part of this: [Pagadala et al.](https://arxiv.org/html/2611.30243)
+          (23 November 2026) gave models their own wrong guess before searching.'
+        - A related controlled study finds large losses on some models. [Xiao 
+          and Yu (AWS)](https://arxiv.org/html/2611.05720) (3 November 2026, 
+          preprint) planted a wrong candidate before search.
+        - '[Digg roundup](https://digg.com/ai/go0qbjvv) carries reactions from Ethan
+          Mollick ("A potentially serious & subtle failure mode of current models
+          doing research") and Simon Willison ("Another example of why agent transparency
+          is so important").'
+        - 'Safety rules, US. [Gallup/SCSP](https://news.gallup.com/poll/694685/americans-prioritize-safety-data-security.aspx)
+          (fielded April to May 2025, n=3,128): 80% would keep safety rules even if
+          development slows.'
       provenance:
-        post_id: p_b91880300f03
-        round_id: ai_news:2026-12-11
-        report_label: 2026-12-11-gpt-6-3-astra
+        post_id: p_4732b2e901c7
+        round_id: ai_news:2026-12-12
+        report_label: 2026-12-12-ai-wishes-search-smuggling
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-11-openai-s-own-tests-show-its-new-model-ig.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-12-ai-agents-often-slip-guessed-prices-into.png
   public_sources: true
