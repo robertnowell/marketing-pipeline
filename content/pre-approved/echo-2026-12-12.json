@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-12",
+  "date": "2026-12-12",
+  "project": "echo",
+  "angle": "echo:2026-12-12:vibe-coding",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "That'll do it. I'm very good for having one session solely for prompting and building up a plan and using that plan in a new session. It's like having a staff engineer break down a plan for senior and mid-level devs to work on",
+      "quote": {
+        "uri": "at://did:plc:gotnvwkr56ibs33l4hwgfoet/app.bsky.feed.post/3n4gys74xox2u",
+        "cid": "bafyreifrjkbfx73namorzim66k6t3gmokn7juknnzwm4vtacjoknaw5xfi"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to jacky.wtf"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "vibe coding",
+    "topic_growth": 0.98,
+    "trend_score": 0.34,
+    "source_uri": "at://did:plc:gotnvwkr56ibs33l4hwgfoet/app.bsky.feed.post/3n4gys74xox2u",
+    "source_url": "https://bsky.app/profile/zeu.dev/post/3n4gys74xox2u",
+    "source_author": "zeu.dev",
+    "source_engagement": 46,
+    "reply_url": "https://bsky.app/profile/jacky.wtf/post/3n4gz5lzxik2c",
+    "reply_author": "jacky.wtf",
+    "reply_likes": 3,
+    "judge_reason": "The reply describes a clear plan-in-one-session, execute-in-another workflow that a practitioner would post."
+  }
+}
