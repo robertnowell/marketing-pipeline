@@ -395,7 +395,7 @@ research:
       summary: "In OpenAI's October math release, Kevin Buzzard counted about 38 of
         290 Lean codebases that never stated the paper's main theorem · thread: OpenAI
         released twelve math papers; proof files cover only eight."
-      last_used:
+      last_used: '2026-12-13'
       facts:
         - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
           writes that whether the checked statements "say what the papers claim is
@@ -431,7 +431,7 @@ research:
       summary: "Pirate Face's 13 December torrent spec hashes the folder name, so
         two people with identical model files can still end up in separate swarms
         · thread: OpenAI released twelve math papers; proof files cover only eight."
-      last_used:
+      last_used: '2026-12-13'
       facts:
         - A Hugging Face cache snapshot folder is named by commit hash, so 
           packing one without `--name` would likely change the infohash. [Tier 
@@ -462,7 +462,7 @@ research:
       summary: "Mathematicians asked AI labs on 29 September for prompts, cost and
         failed attempts. OpenAI's 12 December release gives an average · thread: OpenAI
         released twelve math papers; proof files cover only eight."
-      last_used:
+      last_used: '2026-12-13'
       facts:
         - A second objection concerns process. The mathematicians' advisory 
           group [AGMAI asked on 29 September](https://agmai.org/general-sep29/) 
@@ -496,7 +496,7 @@ research:
       summary: "Page 5 of OpenAI's math overview states a bound on curve solutions.
         Its own Lean note says the checked statement gives no such bound · thread:
         OpenAI released twelve math papers; proof files cover only eight."
-      last_used:
+      last_used: '2026-12-13'
       facts:
         - 'The overview and the Lean disagree on one claim. [Overview](https://raw.githubusercontent.com/openai/math/main/overview.pdf),
           page 5: the number of rational points on curves of genus at least two "is
@@ -529,7 +529,7 @@ research:
       summary: "OpenAI's abc proof runs 248,201 lines of Lean. The file saying what
         it proves is short, credited to outside authors, and marked \"This file was
         modified\" · thread: OpenAI released twelve math papers; proof files cover…"
-      last_used:
+      last_used: '2026-12-13'
       facts:
         - The [abc 
           challenge](https://raw.githubusercontent.com/openai/math/main/lean/ComparatorChallenges/ClassicalABC.lean)

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-13-2",
+  "date": "2026-12-13",
+  "project": "research",
+  "angle": "2026-12-13-pirate-face-s-13-december-torrent-spec-h",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Identical AI model files can still split into separate torrent swarms. In Pirate Face's sharing spec, the ID depends on the folder name and file list, not only the weights. Match both before seeding.\nhttps://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+    }
+  ]
+}

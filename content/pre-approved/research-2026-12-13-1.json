@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-13-1",
+  "date": "2026-12-13",
+  "project": "research",
+  "angle": "2026-12-13-in-openai-s-october-math-release-kevin-b",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "OpenAI's computer-checked proofs cover only 8 of its 12 headline math results. Read \"verified\" as a claim about specific statements, not whole papers. One of OpenAI's own scope notes shows what was left out: https://raw.githubusercontent.com/openai/math/main/lean/docs/382.md"
+    }
+  ]
+}

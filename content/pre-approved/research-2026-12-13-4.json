@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-13-4",
+  "date": "2026-12-13",
+  "project": "research",
+  "angle": "2026-12-13-page-5-of-openai-s-math-overview-states",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "OpenAI states a math limit that its proof check does not cover.\n\nPage 5 of the overview caps certain curve solutions. The note for Lean, the checker: \"The finiteness statement does not give a bound\"\n\nRead what \"verified\" covers.\nhttps://raw.githubusercontent.com/openai/math/main/lean/docs/383.md"
+    }
+  ]
+}
