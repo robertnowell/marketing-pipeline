@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-13",
+  "date": "2026-12-13",
+  "project": "echo",
+  "angle": "echo:2026-12-13:vibe-coding",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "i have wasted a ton of time trying to get claude to write well and a big part of why it struggles is that the choice of what to say depends on a bunch of tacit contextual/relational factors that nobody generally makes explicit.",
+      "quote": {
+        "uri": "at://did:plc:cnddqp7bdwbst24lgiax5kbu/app.bsky.feed.post/3n4ldjayj2c27",
+        "cid": "bafyreiev3iwjaewhausl32qub6quu7wdcvwjeflmnjkxnam6lqjwkytgke"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to 1t2ls.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "vibe coding",
+    "topic_growth": 1.04,
+    "trend_score": 0.59,
+    "source_uri": "at://did:plc:cnddqp7bdwbst24lgiax5kbu/app.bsky.feed.post/3n4ldjayj2c27",
+    "source_url": "https://bsky.app/profile/ernesto.bsky.social/post/3n4ldjayj2c27",
+    "source_author": "ernesto.bsky.social",
+    "source_engagement": 14,
+    "reply_url": "https://bsky.app/profile/1t2ls.bsky.social/post/3n4ldyleqg224",
+    "reply_author": "1t2ls.bsky.social",
+    "reply_likes": 1,
+    "judge_reason": "The reply makes a clear claim that models struggle to write well because choosing what to say depends on tacit context."
+  }
+}
