@@ -353,147 +353,210 @@ research:
   channels:
     - bluesky
   facts:
-    - Story A, strongest facts - "Develop AI more safely" drew 154,731 of 
-      490,074 interviews, or 31.6%.
-    - "- Access leads in 88 of the listed countries and safety in 51 (our count from
-      Anthropic's chart data)."
-    - '- Outside North America, Western Europe and Oceania, access beats safety by
-      about 30% to 24% (our calculation).'
-    - '- Code review is a sore spot: 2,024 good stories against 4,080 bad ones.'
-    - Story B, strongest facts - Agents typed a price into a search query in 579
-      of 1,075 runs.
-    - '- By model the range is 98 of 100 runs (GPT Sol 6.2) to 2 of 100 (Claude Haiku
-      5.5).'
-    - '- More thinking meant more affected runs (32% to 79%), while the share of affected
-      searches stayed near 13% to 15%.'
-    - '- A one-line fix took a small control set from 42 of 131 queries to 0 of 190.'
+    - "Story A: OpenAI's twelve manuscripts — - Lean covers 8 of the 12 headline results.
+      OpenAI's own scope note excludes the general tensor bounds, adelic comparison,
+      the monodromy theorem and Mumford–Tate."
+    - 'Story B: deterministic infohashes for model weights — - The same folder does
+      not guarantee the same hash. The spec documents three different file-selection
+      flows.'
+    - Primary documents — - The release is a GitHub repository, 
+      [openai/math](https://github.com/openai/math), with the 
+      [README](https://raw.githubusercontent.com/openai/math/main/README.md), 
+      [list of 
+      manuscripts](https://raw.githubusercontent.com/openai/math/main/history.md),
+      [overview](https://raw.githubusercontent.com/openai/math/main/overview.pdf)
+      and [merge PR…
+    - 'Independent reports and the strongest opposing view — - [Scientific American,
+      12 December](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/)
+      [Tier 2]: says outside mathematicians verified some results and found bugs in
+      others.'
+    - 'Disputed and unknown — - Disputed: whether this kind of release helps mathematics.'
+    - 'Thesis — "Lean-verified" is a claim about particular statement files, not about
+      twelve manuscripts: four headline results have no formalization, the overview
+      states a bound the Lean omits, and outside checks do not yet pass cleanly for
+      every family.'
+    - Primary documents — - 
+      [PACKING_SPEC.md](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md),
+      Pirate Face's "Canonical Packing Standard v1" 
+      ([raw](https://raw.githubusercontent.com/pirateface/pirateface_cli/main/docs/PACKING_SPEC.md)).
+    - Independent reports and the strongest opposing view — No major publication
+      was found covering the spec or Pirate Face.
+    - 'Disputed and unknown — - Disputed: whether to include model cards and other
+      metadata in the hashed set.'
+    - Thesis — The determinism belongs to one builder fed the same file list and
+      folder name, not to the model itself, and the spec's own test vectors 
+      already mix two conventions.
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-12-12-ai-wishes-search-smuggling' dated 2026-12-12, and from 
-      a simulated review round where 10 agent-written posts were ranked by 
+      report '2026-12-13-openai-math-and-model-infohashes' dated 2026-12-13, and
+      from a simulated review round where 10 agent-written posts were ranked by 
       votes.
   angles:
-    - id: 2026-12-12-a-2022-search-method-used-made-up-answer
-      summary: "A 2022 search method used made-up answers on purpose. Its safeguard
-        doesn't come along when an AI agent searches for \"$250\" in quotes · thread:
-        AI agents often slip guessed prices into their own web searches"
-      last_used: '2026-12-12'
+    - id: 2026-12-13-in-openai-s-october-math-release-kevin-b
+      summary: "In OpenAI's October math release, Kevin Buzzard counted about 38 of
+        290 Lean codebases that never stated the paper's main theorem · thread: OpenAI
+        released twelve math papers; proof files cover only eight."
+      last_used:
       facts:
-        - 'GPT Astra 6.2: `Bellevue Seattle psychologist individual therapy "$250"
-          "50" minutes fees "$275" session psychologist Seattle individual fees`'
-        - In the other 47, unpriced searches came first, so the figure may have 
-          come from results rather than memory.
-        - 'Shapiro defines this as "guessing an answer, then searching for websites
-          that support your guess," and adds: "The citations check out.'
-        - '[Digg roundup](https://digg.com/ai/go0qbjvv) carries reactions from Ethan
-          Mollick ("A potentially serious & subtle failure mode of current models
-          doing research") and Simon Willison ("Another example of why agent transparency
-          is so important").'
-        - Agents typed a price into a search query in 579 of 1,075 runs.
-        - Country by country, access wins more often. Of 140 listed countries, 
-          access leads in 88, safety in 51 and "help" in 1 (our count).
+        - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
+          writes that whether the checked statements "say what the papers claim is
+          a separate question, not settled by these checks" ([page](https://math.mit.edu/~drew/schanuel/)).
+          [Kevin Buzzard wrote on 12 November](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
+          that about 38 Lean codebases from…'
+        - 'Four of the twelve have no formalized headline result. [Scope note 382](https://raw.githubusercontent.com/openai/math/main/lean/docs/382.md)
+          excludes "general tensor bounds, adelic comparison of Hodge filtrations,
+          monodromy theorem for period relations, or the Mumford–Tate conjecture for
+          abelian varieties". [Tier 1; Likely: the 8-of-12 count is mapped from scope
+          notes and theorem names]'
+        - Lean covers 8 of the 12 headline results. OpenAI's own scope note 
+          excludes the general tensor bounds, adelic comparison, the monodromy 
+          theorem and Mumford–Tate.
+        - An earlier batch needed withdrawals. On 7 October OpenAI withdrew 3 
+          manuscripts and revised 14 after "a sign error invalidates a 
+          stabilization-trace cancellation argument" 
+          ([history](https://raw.githubusercontent.com/openai/math/main/history.md)).
+          [Tier 1; Likely]
+        - '"Lean-verified" is a claim about particular statement files, not about
+          twelve manuscripts: four headline results have no formalization, the overview
+          states a bound the Lean omits, and outside checks do not yet pass cleanly
+          for every family.'
+        - 'The overview and the Lean disagree on one claim. [Overview](https://raw.githubusercontent.com/openai/math/main/overview.pdf),
+          page 5: the number of rational points on curves of genus at least two "is
+          bounded in terms of the genus and the number field alone". [Scope note 383](https://raw.githubusercontent.com/openai/math/main/lean/docs/383.md):
+          "The finiteness statement does not give a bound for…'
       provenance:
-        post_id: p_f4270db155aa
-        round_id: ai_news:2026-12-12
-        report_label: 2026-12-12-ai-wishes-search-smuggling
-    - id: 2026-12-12-more-reasoning-took-dan-shapiro-s-price
-      summary: "More reasoning took Dan Shapiro's price-guessing agent runs from 32%
-        to 79%, because the agents searched more · thread: AI agents often slip guessed
-        prices into their own web searches"
-      last_used: '2026-12-12'
+        post_id: p_a7b9d8036320
+        round_id: ai_news:2026-12-13
+        report_label: 2026-12-13-openai-math-and-model-infohashes
+    - id: 2026-12-13-pirate-face-s-13-december-torrent-spec-h
+      summary: "Pirate Face's 13 December torrent spec hashes the folder name, so
+        two people with identical model files can still end up in separate swarms
+        · thread: OpenAI released twelve math papers; proof files cover only eight."
+      last_used:
       facts:
-        - Higher effort, more affected runs. Low 32% of runs, Medium 42%, High 
-          65%, XHigh 79%.
-        - Searches per run went 3.4, 5.4, 15.7, 26.1, while the share of 
-          searches affected stayed at 13% to 15%. [Post 
-          chart](https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-by-model-and-thinking.png).
-        - 'Likely; 25 runs per cell.* For you: test at the effort level you ship.'
-        - 'Claude models differ by effort too. Opus 5.5: 0% at Low and Medium, 12%
-          High, 64% XHigh.'
-        - "Shapiro's own comment: low and medium smuggle less \"because they just
-          search less\" ([50863592](https://news.ycombinator.com/item?id=50863592))."
-        - More thinking meant more affected runs (32% to 79%), while the share 
-          of affected searches stayed near 13% to 15%.
+        - A Hugging Face cache snapshot folder is named by commit hash, so 
+          packing one without `--name` would likely change the infohash. [Tier 
+          1; Likely; the cache case is an inference]
+        - No publisher signature was found. The 
+          [README](https://raw.githubusercontent.com/pirateface/pirateface_cli/main/README.md)
+          says files are checked against Hugging Face's SHA-256, and offline 
+          only against piece hashes.
+        - 'Strongest opposing view: the hash identifies a repository snapshot, not
+          the weights. HN commenter riedel argues that including mutable metadata
+          such as model cards is "fragmenting swarms of identical weights". v2 per-file
+          roots already identify each weight file regardless of its neighbours.'
+        - The listed [Qwen4-35B-A3B-GGUF 
+          torrent](https://api.pirateface.co/api/torrents?repo=unsloth/Qwen4-35B-A3B-GGUF)
+          has 61 files including `.gitattributes`, so the dotfile-dropping flow 
+          did not make it. [Tier 1; Established for the rules, untested for the 
+          resulting hashes]
+        - 'The spec defines conformance as byte-identical output to `hybrid.py`, which
+          writes only indexed paths. [Tier 1; Likely: read from text and code, not
+          run]'
+        - 'Demand context: the [TRACE Act (H.R. 11301)](https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html),
+          introduced 9 December, would require ID checks to download covered models.'
       provenance:
-        post_id: p_b9f4f0a9e482
-        round_id: ai_news:2026-12-12
-        report_label: 2026-12-12-ai-wishes-search-smuggling
-    - id: 2026-12-12-a-wrong-user-hunch-cost-gpt-5-6-luna-43
-      summary: 'A wrong user hunch cost GPT-5.6 Luna 43.5 points of accuracy in a
-        search test; Claude Sonnet 5 held steady · thread: AI agents often slip guessed
-        prices into their own web searches'
-      last_used: '2026-12-12'
+        post_id: p_ee03efbc8901
+        round_id: ai_news:2026-12-13
+        report_label: 2026-12-13-openai-math-and-model-infohashes
+    - id: 2026-12-13-mathematicians-asked-ai-labs-on-29-septe
+      summary: "Mathematicians asked AI labs on 29 September for prompts, cost and
+        failed attempts. OpenAI's 12 December release gives an average · thread: OpenAI
+        released twelve math papers; proof files cover only eight."
+      last_used:
       facts:
-        - Retrieval of the correct page did not fall, and accuracy moved from 
-          29% to 26% for one model and 13% to 19% for the other; the authors 
-          note rerun noise of a few points.
-        - The share of queries echoing it rose from 0.14 to 0.79 on GPT-5.6 Luna
-          and from 0.10 to 0.14 on Claude Sonnet 5.
-        - Accuracy fell 43.5 points on Luna and 42.0 on GPT-5.6 Sol; Opus 5 and 
-          Sonnet 5 both showed −2.0, no meaningful change.
-        - 'A controlled preprint supports part of this: [Pagadala et al.](https://arxiv.org/html/2611.30243)
-          (23 November 2026) gave models their own wrong guess before searching.'
-        - A related controlled study finds large losses on some models. [Xiao 
-          and Yu (AWS)](https://arxiv.org/html/2611.05720) (3 November 2026, 
-          preprint) planted a wrong candidate before search.
-        - 'Shapiro defines this as "guessing an answer, then searching for websites
-          that support your guess," and adds: "The citations check out.'
+        - A second objection concerns process. The mathematicians' advisory 
+          group [AGMAI asked on 29 September](https://agmai.org/general-sep29/) 
+          for labs to publish the model name, prompts, summarized chain of 
+          thought, time, cost and failed attempts, and to stop testing advanced 
+          problems on proprietary models.
+        - The production details are thin and averaged. The 
+          [README](https://raw.githubusercontent.com/openai/math/main/README.md)
+          gives "an unreleased internal OpenAI model", "three hours of ChatGPT 
+          Pro thinking compute" per result on average, and "approximately 4,000 
+          problems" posed.
+        - No figure specific to the twelve was found, and no statement of human 
+          review for them. [Tier 1; Likely]
+        - The model is unreleased and unnamed, and the compute figure (about 3 
+          hours of ChatGPT Pro thinking per result) is a repository-wide 
+          average.
+        - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
+          writes that whether the checked statements "say what the papers claim is
+          a separate question, not settled by these checks" ([page](https://math.mit.edu/~drew/schanuel/)).
+          [Kevin Buzzard wrote on 12 November](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
+          that about 38 Lean codebases from…'
+        - 'The release PR did not run the checker. [PR #8](https://github.com/openai/math/pull/8)
+          adds 27 challenge files and states "Lean and Comparator were not run while
+          preparing this PR." This refers to preparing the PR, not to whether the
+          proofs were ever built. [Tier 1; Likely]'
       provenance:
-        post_id: p_3a3ac388d2b4
-        round_id: ai_news:2026-12-12
-        report_label: 2026-12-12-ai-wishes-search-smuggling
-    - id: 2026-12-12-google-scores-gemini-4-carbon-92-on-hone
-      summary: 'Google scores Gemini 4 Carbon 92% on honest reporting, on planted
-        flaws. An agent that steers its own search to agree with itself plants none
-        · thread: AI agents often slip guessed prices into their own web searches'
-      last_used: '2026-12-12'
+        post_id: p_b30aff4a9de3
+        round_id: ai_news:2026-12-13
+        report_label: 2026-12-13-openai-math-and-model-infohashes
+    - id: 2026-12-13-page-5-of-openai-s-math-overview-states
+      summary: "Page 5 of OpenAI's math overview states a bound on curve solutions.
+        Its own Lean note says the checked statement gives no such bound · thread:
+        OpenAI released twelve math papers; proof files cover only eight."
+      last_used:
       facts:
-        - Google's [Gemini 4 Carbon safety 
-          report](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf)
-          says its evaluations run "without search grounding" unless noted.
-        - 'Model spread is wide. Affected runs: Sol 6.2 98/100, Gemini Carbon 68/75,
-          Claude Fable 5.2 75/100, Astra 6.2 69/100, Gemini Neon 68/100, Luna 6 57/100,
-          Terra 6.1 45/100, Sonnet 5.5 40/100, Gemini Hydrogen 38/100, Opus 5.5 19/100,
-          Haiku 5.5 2/100. [Post chart](https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-run-scorecard.png).'
-        - 'Shapiro defines this as "guessing an answer, then searching for websites
-          that support your guess," and adds: "The citations check out.'
-        - Agents typed a price into a search query in 579 of 1,075 runs.
-        - Shapiro wrote that his usual approach "did not" work here 
-          ([50866819](https://news.ycombinator.com/item?id=50866819)); the exact
-          instruction tried was not found. [Feed, 
-          footnotes](https://www.danshapiro.com/blog/index.xml).
-        - 'Code review is rated far worse than app building. Code review: 2,024 good
-          stories and 4,080 bad (33.2% positive).'
+        - 'The overview and the Lean disagree on one claim. [Overview](https://raw.githubusercontent.com/openai/math/main/overview.pdf),
+          page 5: the number of rational points on curves of genus at least two "is
+          bounded in terms of the genus and the number field alone". [Scope note 383](https://raw.githubusercontent.com/openai/math/main/lean/docs/383.md):
+          "The finiteness statement does not give a bound for…'
+        - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
+          writes that whether the checked statements "say what the papers claim is
+          a separate question, not settled by these checks" ([page](https://math.mit.edu/~drew/schanuel/)).
+          [Kevin Buzzard wrote on 12 November](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
+          that about 38 Lean codebases from…'
+        - '"Lean-verified" is a claim about particular statement files, not about
+          twelve manuscripts: four headline results have no formalization, the overview
+          states a bound the Lean omits, and outside checks do not yet pass cleanly
+          for every family.'
+        - Lean covers 8 of the 12 headline results. OpenAI's own scope note 
+          excludes the general tensor bounds, adelic comparison, the monodromy 
+          theorem and Mumford–Tate.
+        - 'The release PR did not run the checker. [PR #8](https://github.com/openai/math/pull/8)
+          adds 27 challenge files and states "Lean and Comparator were not run while
+          preparing this PR." This refers to preparing the PR, not to whether the
+          proofs were ever built. [Tier 1; Likely]'
+        - The scope of what gets mirrored is broad, with limits added that day. 
+          The site's [license list](https://api.pirateface.co/api/licenses) has 
+          78 entries, including Llama and Gemma terms.
       provenance:
-        post_id: p_85d3947b520d
-        round_id: ai_news:2026-12-12
-        report_label: 2026-12-12-ai-wishes-search-smuggling
-    - id: 2026-12-12-a-23-november-preprint-fed-search-agents
-      summary: 'A 23 November preprint fed search agents their own wrong guess: they
-        still found the right page, but repeated the guess more · thread: AI agents
-        often slip guessed prices into their own web searches'
-      last_used: '2026-12-12'
+        post_id: p_9400427027ff
+        round_id: ai_news:2026-12-13
+        report_label: 2026-12-13-openai-math-and-model-infohashes
+    - id: 2026-12-13-openai-s-abc-proof-runs-248-201-lines-of
+      summary: "OpenAI's abc proof runs 248,201 lines of Lean. The file saying what
+        it proves is short, credited to outside authors, and marked \"This file was
+        modified\" · thread: OpenAI released twelve math papers; proof files cover…"
+      last_used:
       facts:
-        - Retrieval of the correct page did not fall, and accuracy moved from 
-          29% to 26% for one model and 13% to 19% for the other; the authors 
-          note rerun noise of a few points.
-        - Adoption of the wrong guess did rise, from 2% to 10% and from 3% to 
-          21%.
-        - 'A controlled preprint supports part of this: [Pagadala et al.](https://arxiv.org/html/2611.30243)
-          (23 November 2026) gave models their own wrong guess before searching.'
-        - A related controlled study finds large losses on some models. [Xiao 
-          and Yu (AWS)](https://arxiv.org/html/2611.05720) (3 November 2026, 
-          preprint) planted a wrong candidate before search.
-        - '[Digg roundup](https://digg.com/ai/go0qbjvv) carries reactions from Ethan
-          Mollick ("A potentially serious & subtle failure mode of current models
-          doing research") and Simon Willison ("Another example of why agent transparency
-          is so important").'
-        - 'Safety rules, US. [Gallup/SCSP](https://news.gallup.com/poll/694685/americans-prioritize-safety-data-security.aspx)
-          (fielded April to May 2025, n=3,128): 80% would keep safety rules even if
-          development slows.'
+        - The [abc 
+          challenge](https://raw.githubusercontent.com/openai/math/main/lean/ComparatorChallenges/ClassicalABC.lean)
+          is three, in a file headed "The Formal Conjectures Authors" and "This 
+          file was modified".
+        - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
+          writes that whether the checked statements "say what the papers claim is
+          a separate question, not settled by these checks" ([page](https://math.mit.edu/~drew/schanuel/)).
+          [Kevin Buzzard wrote on 12 November](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
+          that about 38 Lean codebases from…'
+        - 'The release PR did not run the checker. [PR #8](https://github.com/openai/math/pull/8)
+          adds 27 challenge files and states "Lean and Comparator were not run while
+          preparing this PR." This refers to preparing the PR, not to whether the
+          proofs were ever built. [Tier 1; Likely]'
+        - 'The proofs are far too large to read. Schanuel: 1,410,020 lines, 5,993
+          modules. abc: 248,201 lines, 1,189 modules.'
+        - Piece size follows total size only. 256 KiB up to 524,288,000 bytes, 
+          doubling to 32 MiB up to 67,108,864,000, then 64, 128 and 256 MiB.
+        - OpenAI labels the output unreviewed. The 
+          [README](https://raw.githubusercontent.com/openai/math/main/README.md)
+          calls the manuscripts "raw research data", says "Some of the 
+          unformalized results could have issues" and puts formalization at 
+          about 42% of top-line results across the whole repository.
       provenance:
-        post_id: p_4732b2e901c7
-        round_id: ai_news:2026-12-12
-        report_label: 2026-12-12-ai-wishes-search-smuggling
+        post_id: p_0a871ce41fca
+        round_id: ai_news:2026-12-13
+        report_label: 2026-12-13-openai-math-and-model-infohashes
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-12-ai-agents-often-slip-guessed-prices-into.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-13-openai-released-twelve-math-papers-proof.png
   public_sources: true
