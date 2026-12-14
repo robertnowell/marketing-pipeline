@@ -9999,3 +9999,39 @@
   angle: 2026-12-12-a-23-november-preprint-fed-search-agents
   source_id: research-2026-12-12-5
   posted_at: '2026-12-13'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4mqn5bsby2c
+  angle: echo:2026-12-13:vibe-coding
+  source_id: echo-2026-12-13
+  posted_at: '2026-12-14'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4mqn7xfr427
+  angle: 2026-12-13-in-openai-s-october-math-release-kevin-b
+  source_id: research-2026-12-13-1
+  posted_at: '2026-12-14'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4mqnbxvcm2m
+  angle: 2026-12-13-pirate-face-s-13-december-torrent-spec-h
+  source_id: research-2026-12-13-2
+  posted_at: '2026-12-14'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4mqndxhdr2f
+  angle: 2026-12-13-mathematicians-asked-ai-labs-on-29-septe
+  source_id: research-2026-12-13-3
+  posted_at: '2026-12-14'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4mqnfx7bl2p
+  angle: 2026-12-13-page-5-of-openai-s-math-overview-states
+  source_id: research-2026-12-13-4
+  posted_at: '2026-12-14'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4mqnhui7l2p
+  angle: 2026-12-13-openai-s-abc-proof-runs-248-201-lines-of
+  source_id: research-2026-12-13-5
+  posted_at: '2026-12-14'
