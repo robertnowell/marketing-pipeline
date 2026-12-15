@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-14",
+  "date": "2026-12-14",
+  "project": "echo",
+  "angle": "echo:2026-12-14:mcp",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "companies that don't give my agents ways to use their service are going to quickly find me not using their services at all",
+      "quote": {
+        "uri": "at://did:plc:fz3kr4g5pnitv6ofmgujfttz/app.bsky.feed.post/3n4o2dgcr722m",
+        "cid": "bafyreigjkwucphtdm4chpw32lnrv4s4ywq4qszorumpwoulr3fsbaufdyy"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to presidentgoku.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "MCP",
+    "topic_growth": 1.55,
+    "trend_score": 9.65,
+    "source_uri": "at://did:plc:fz3kr4g5pnitv6ofmgujfttz/app.bsky.feed.post/3n4o2dgcr722m",
+    "source_url": "https://bsky.app/profile/fuck.mom/post/3n4o2dgcr722m",
+    "source_author": "fuck.mom",
+    "source_engagement": 105,
+    "reply_url": "https://bsky.app/profile/presidentgoku.bsky.social/post/3n4o3k3hj222x",
+    "reply_author": "presidentgoku.bsky.social",
+    "reply_likes": 6,
+    "judge_reason": "The reply makes a clear point that services without agent access will lose users, matching the source's call for MCP or real APIs."
+  }
+}
