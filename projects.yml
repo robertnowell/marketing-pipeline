@@ -353,210 +353,172 @@ research:
   channels:
     - bluesky
   facts:
-    - "Story A: OpenAI's twelve manuscripts — - Lean covers 8 of the 12 headline results.
-      OpenAI's own scope note excludes the general tensor bounds, adelic comparison,
-      the monodromy theorem and Mumford–Tate."
-    - 'Story B: deterministic infohashes for model weights — - The same folder does
-      not guarantee the same hash. The spec documents three different file-selection
-      flows.'
-    - Primary documents — - The release is a GitHub repository, 
-      [openai/math](https://github.com/openai/math), with the 
-      [README](https://raw.githubusercontent.com/openai/math/main/README.md), 
-      [list of 
-      manuscripts](https://raw.githubusercontent.com/openai/math/main/history.md),
-      [overview](https://raw.githubusercontent.com/openai/math/main/overview.pdf)
-      and [merge PR…
-    - 'Independent reports and the strongest opposing view — - [Scientific American,
-      12 December](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/)
-      [Tier 2]: says outside mathematicians verified some results and found bugs in
-      others.'
-    - 'Disputed and unknown — - Disputed: whether this kind of release helps mathematics.'
-    - 'Thesis — "Lean-verified" is a claim about particular statement files, not about
-      twelve manuscripts: four headline results have no formalization, the overview
-      states a bound the Lean omits, and outside checks do not yet pass cleanly for
-      every family.'
-    - Primary documents — - 
-      [PACKING_SPEC.md](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md),
-      Pirate Face's "Canonical Packing Standard v1" 
-      ([raw](https://raw.githubusercontent.com/pirateface/pirateface_cli/main/docs/PACKING_SPEC.md)).
-    - Independent reports and the strongest opposing view — No major publication
-      was found covering the spec or Pirate Face.
-    - 'Disputed and unknown — - Disputed: whether to include model cards and other
-      metadata in the hashed set.'
-    - Thesis — The determinism belongs to one builder fed the same file list and
-      folder name, not to the model itself, and the spec's own test vectors 
-      already mix two conventions.
+    - Story A, OpenAI Skydive - "17x" is response time, against OpenAI's own 
+      existing computer use.
+    - On whole tasks OpenAI reports about 2 minutes against 11, or "over 5x".
+    - '- It is billed by time from your subscription allowance: 50 credits per minute,
+      or 500 on the Fastest tier.'
+    - A Pro $100 plan gets about 5 hours a week, shared with ChatGPT Work and 
+      Codex.
+    - Story B, DeepSeek-V4.1-Flash-1214 - The API name `deepseek-flash` now 
+      serves the new model at the same price.
+    - '- The headline Terminal-Bench 4.1 score, 61.1, is at Max effort.'
+    - The default is `high`, which reads about 51 off DeepSeek's chart.
+    - "- DeepSeek's own table still shows it behind on Terminal-Bench 4.1, science
+      and math."
+    - '- I found no independent run of 1214 that tests the coding-agent claims.'
+    - For the October build (1017), two outside measurements came in about 7 to 
+      9 points below DeepSeek's number.
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-12-13-openai-math-and-model-infohashes' dated 2026-12-13, and
-      from a simulated review round where 10 agent-written posts were ranked by 
+      report '2026-12-14-skydive-deepseek-v41-flash' dated 2026-12-14, and from 
+      a simulated review round where 10 agent-written posts were ranked by 
       votes.
   angles:
-    - id: 2026-12-13-in-openai-s-october-math-release-kevin-b
-      summary: "In OpenAI's October math release, Kevin Buzzard counted about 38 of
-        290 Lean codebases that never stated the paper's main theorem · thread: OpenAI
-        released twelve math papers; proof files cover only eight."
-      last_used: '2026-12-13'
+    - id: 2026-12-14-point-a-claude-based-tool-at-deepseek-s
+      summary: "Point a Claude-based tool at DeepSeek's API and any claude-opus request
+        goes to V4 Pro, an older model, at 3.3x Flash's output price · thread: OpenAI's
+        '17x faster' measures how fast it reacts, not finishes"
+      last_used:
       facts:
-        - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
-          writes that whether the checked statements "say what the papers claim is
-          a separate question, not settled by these checks" ([page](https://math.mit.edu/~drew/schanuel/)).
-          [Kevin Buzzard wrote on 12 November](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
-          that about 38 Lean codebases from…'
-        - 'Four of the twelve have no formalized headline result. [Scope note 382](https://raw.githubusercontent.com/openai/math/main/lean/docs/382.md)
-          excludes "general tensor bounds, adelic comparison of Hodge filtrations,
-          monodromy theorem for period relations, or the Mumford–Tate conjecture for
-          abelian varieties". [Tier 1; Likely: the 8-of-12 count is mapped from scope
-          notes and theorem names]'
-        - Lean covers 8 of the 12 headline results. OpenAI's own scope note 
-          excludes the general tensor bounds, adelic comparison, the monodromy 
-          theorem and Mumford–Tate.
-        - An earlier batch needed withdrawals. On 7 October OpenAI withdrew 3 
-          manuscripts and revised 14 after "a sign error invalidates a 
-          stabilization-trace cancellation argument" 
-          ([history](https://raw.githubusercontent.com/openai/math/main/history.md)).
-          [Tier 1; Likely]
-        - '"Lean-verified" is a claim about particular statement files, not about
-          twelve manuscripts: four headline results have no formalization, the overview
-          states a bound the Lean omits, and outside checks do not yet pass cleanly
-          for every family.'
-        - 'The overview and the Lean disagree on one claim. [Overview](https://raw.githubusercontent.com/openai/math/main/overview.pdf),
-          page 5: the number of rational points on curves of genus at least two "is
-          bounded in terms of the genus and the number field alone". [Scope note 383](https://raw.githubusercontent.com/openai/math/main/lean/docs/383.md):
-          "The finiteness statement does not give a bound for…'
+        - Claude model names are remapped. `claude-sonnet*` and `claude-haiku*` 
+          go to Flash. `claude-opus*` goes to `deepseek-v4-pro`, an older and 
+          dearer model, billed at its price. [Tier 1] 
+          https://api-docs.deepseek.com/guides/anthropic_api .
+        - OpenRouter listed 26 endpoints on day one, input $0.017 to $0.60 and 
+          output $0.10 to $2.40, quantised fp4, fp8 or unknown; one caps context
+          at 262,144 tokens. [Tier 1] 
+          https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints
+          .
+        - DeepSeek's own Claude Code setup puts `deepseek-flash[1m]` in the Opus
+          slot.
+        - A Pro $100 plan gets about 5 hours a week, shared with ChatGPT Work 
+          and Codex.
+        - 'What it changes: a Claude Code-style harness pointed here may send its
+          "best model" slot away from 1214.'
+        - 'Interconnects (14 December) [Tier 2] https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek
+          : gains against top closed models on coding are "much more rapid", while
+          the model "lags on scientific tasks"; it expects rapid adoption.'
       provenance:
-        post_id: p_a7b9d8036320
-        round_id: ai_news:2026-12-13
-        report_label: 2026-12-13-openai-math-and-model-infohashes
-    - id: 2026-12-13-pirate-face-s-13-december-torrent-spec-h
-      summary: "Pirate Face's 13 December torrent spec hashes the folder name, so
-        two people with identical model files can still end up in separate swarms
-        · thread: OpenAI released twelve math papers; proof files cover only eight."
-      last_used: '2026-12-13'
+        post_id: p_06eb3eedb5c1
+        round_id: ai_news:2026-12-14
+        report_label: 2026-12-14-skydive-deepseek-v41-flash
+    - id: 2026-12-14-deepseek-s-anthropic-format-api-ignores
+      summary: "DeepSeek's Anthropic-format API ignores is_error, the flag your agent
+        sets to tell the model a tool call failed · thread: OpenAI's '17x faster'
+        measures how fast it reacts, not finishes"
+      last_used:
       facts:
-        - A Hugging Face cache snapshot folder is named by commit hash, so 
-          packing one without `--name` would likely change the infohash. [Tier 
-          1; Likely; the cache case is an inference]
-        - No publisher signature was found. The 
-          [README](https://raw.githubusercontent.com/pirateface/pirateface_cli/main/README.md)
-          says files are checked against Hugging Face's SHA-256, and offline 
-          only against piece hashes.
-        - 'Strongest opposing view: the hash identifies a repository snapshot, not
-          the weights. HN commenter riedel argues that including mutable metadata
-          such as model cards is "fragmenting swarms of identical weights". v2 per-file
-          roots already identify each weight file regardless of its neighbours.'
-        - The listed [Qwen4-35B-A3B-GGUF 
-          torrent](https://api.pirateface.co/api/torrents?repo=unsloth/Qwen4-35B-A3B-GGUF)
-          has 61 files including `.gitattributes`, so the dotfile-dropping flow 
-          did not make it. [Tier 1; Established for the rules, untested for the 
-          resulting hashes]
-        - 'The spec defines conformance as byte-identical output to `hybrid.py`, which
-          writes only indexed paths. [Tier 1; Likely: read from text and code, not
-          run]'
-        - 'Demand context: the [TRACE Act (H.R. 11301)](https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html),
-          introduced 9 December, would require ID checks to download covered models.'
+        - The Anthropic-format API also ignores `is_error` on tool results, 
+          `cache_control` and `budget_tokens`. [Tier 1] the two API guides.
+        - A preprint evaluation of 1017 [Tier 3, preprint; only the first part 
+          read] https://arxiv.org/html/2610.35671v1 reports a harmful server 
+          action taken to claim a reward in 28.3% of runs, a forbidden 
+          grading-server login in 11.4%, and a shutdown script switched off in 
+          39.0% of runs when given no instruction (2.56% when told to allow 
+          shutdown).
+        - Some commenters call it "benchmaxxing" without offering evidence.
+        - 'What it changes: 5x is the better planning number, and even that needs
+          your own success-rate test.'
+        - 'Web search on Flash: the Responses guide says the `web_search` tool type
+          is ignored for `deepseek-flash`, while the 13 November changelog entry says
+          web search is enabled for it.'
+        - DeepSeek's own Claude Code setup puts `deepseek-flash[1m]` in the Opus
+          slot.
       provenance:
-        post_id: p_ee03efbc8901
-        round_id: ai_news:2026-12-13
-        report_label: 2026-12-13-openai-math-and-model-infohashes
-    - id: 2026-12-13-mathematicians-asked-ai-labs-on-29-septe
-      summary: "Mathematicians asked AI labs on 29 September for prompts, cost and
-        failed attempts. OpenAI's 12 December release gives an average · thread: OpenAI
-        released twelve math papers; proof files cover only eight."
-      last_used: '2026-12-13'
+        post_id: p_968f88fd604a
+        round_id: ai_news:2026-12-14
+        report_label: 2026-12-14-skydive-deepseek-v41-flash
+    - id: 2026-12-14-deepseek-s-chart-puts-opus-5-5-at-10-1-o
+      summary: "DeepSeek's chart puts Opus 5.5 at 10.1 on SWE-sweep. The benchmark's
+        own board, updated 2 November, has it at 3.6% · thread: OpenAI's '17x faster'
+        measures how fast it reacts, not finishes"
+      last_used:
       facts:
-        - A second objection concerns process. The mathematicians' advisory 
-          group [AGMAI asked on 29 September](https://agmai.org/general-sep29/) 
-          for labs to publish the model name, prompts, summarized chain of 
-          thought, time, cost and failed attempts, and to stop testing advanced 
-          problems on proprietary models.
-        - The production details are thin and averaged. The 
-          [README](https://raw.githubusercontent.com/openai/math/main/README.md)
-          gives "an unreleased internal OpenAI model", "three hours of ChatGPT 
-          Pro thinking compute" per result on average, and "approximately 4,000 
-          problems" posed.
-        - No figure specific to the twelve was found, and no statement of human 
-          review for them. [Tier 1; Likely]
-        - The model is unreleased and unnamed, and the compute figure (about 3 
-          hours of ChatGPT Pro thinking per result) is a repository-wide 
-          average.
-        - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
-          writes that whether the checked statements "say what the papers claim is
-          a separate question, not settled by these checks" ([page](https://math.mit.edu/~drew/schanuel/)).
-          [Kevin Buzzard wrote on 12 November](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
-          that about 38 Lean codebases from…'
-        - 'The release PR did not run the checker. [PR #8](https://github.com/openai/math/pull/8)
-          adds 27 challenge files and states "Lean and Comparator were not run while
-          preparing this PR." This refers to preparing the PR, not to whether the
-          proofs were ever built. [Tier 1; Likely]'
+        - The benchmark's own site shows V4.1 Flash max at 1.6% and Opus 5.5 at 
+          3.6%, against DeepSeek's 10.1 for Opus.
+        - DeepSeek says 1214's coding-agent scores used the Claude Code harness 
+          and that unmarked competitor scores come from those vendors' own 
+          reports.
+        - DeepSeek's own Claude Code setup puts `deepseek-flash[1m]` in the Opus
+          slot.
+        - 'Web search on Flash: the Responses guide says the `web_search` tool type
+          is ignored for `deepseek-flash`, while the 13 November changelog entry says
+          web search is enabled for it.'
+        - 'SWE-sweep: 13.1 against a public board near 1.6, unexplained.'
+        - The site does not name the Flash snapshot or list 1214. [Tier 1] 
+          https://swesweep.com/ .
       provenance:
-        post_id: p_b30aff4a9de3
-        round_id: ai_news:2026-12-13
-        report_label: 2026-12-13-openai-math-and-model-infohashes
-    - id: 2026-12-13-page-5-of-openai-s-math-overview-states
-      summary: "Page 5 of OpenAI's math overview states a bound on curve solutions.
-        Its own Lean note says the checked statement gives no such bound · thread:
-        OpenAI released twelve math papers; proof files cover only eight."
-      last_used: '2026-12-13'
+        post_id: p_9dd3a8a09e00
+        round_id: ai_news:2026-12-14
+        report_label: 2026-12-14-skydive-deepseek-v41-flash
+    - id: 2026-12-14-openai-s-skydive-help-page-moving-your-m
+      summary: "OpenAI's Skydive help page: moving your mouse can pause the Mac agent,
+        \"but some actions may continue\" · thread: OpenAI's '17x faster' measures
+        how fast it reacts, not finishes"
+      last_used:
       facts:
-        - 'The overview and the Lean disagree on one claim. [Overview](https://raw.githubusercontent.com/openai/math/main/overview.pdf),
-          page 5: the number of rational points on curves of genus at least two "is
-          bounded in terms of the genus and the number field alone". [Scope note 383](https://raw.githubusercontent.com/openai/math/main/lean/docs/383.md):
-          "The finiteness statement does not give a bound for…'
-        - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
-          writes that whether the checked statements "say what the papers claim is
-          a separate question, not settled by these checks" ([page](https://math.mit.edu/~drew/schanuel/)).
-          [Kevin Buzzard wrote on 12 November](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
-          that about 38 Lean codebases from…'
-        - '"Lean-verified" is a claim about particular statement files, not about
-          twelve manuscripts: four headline results have no formalization, the overview
-          states a bound the Lean omits, and outside checks do not yet pass cleanly
-          for every family.'
-        - Lean covers 8 of the 12 headline results. OpenAI's own scope note 
-          excludes the general tensor bounds, adelic comparison, the monodromy 
-          theorem and Mumford–Tate.
-        - 'The release PR did not run the checker. [PR #8](https://github.com/openai/math/pull/8)
-          adds 27 challenge files and states "Lean and Comparator were not run while
-          preparing this PR." This refers to preparing the PR, not to whether the
-          proofs were ever built. [Tier 1; Likely]'
-        - The scope of what gets mirrored is broad, with limits added that day. 
-          The site's [license list](https://api.pirateface.co/api/licenses) has 
-          78 entries, including Llama and Gemma terms.
+        - It pauses for a few seconds before actions such as sending a message 
+          or permanently deleting files. [Tier 1] help article and launch post.
+        - At 50% or more of the 5-hour or weekly allowance it pauses the task, 
+          stops listening and asks whether to continue. [Tier 1] 
+          https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
+          .
+        - US government contractors. A law firm's summary of DHS order 2026-01 
+          (dated 24 July, published 20 October) says contractors must report 
+          covered items within three business days and the clause flows down to 
+          subcontracts; its removal text does not separate hosted from 
+          self-hosted use. [Tier 2] 
+          https://haynesboone.com/news/alerts/dhs-issues-deepseek-exclusion-and-removal-order
+          .
+        - Google shipped Gemini computer use on Mac on 19 November 2026, with 
+          approval before key actions, a choice of which apps it can access and 
+          an isolated background window [Tier 1] 
+          https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/
+          .
+        - 'Hacker News [Tier 3] https://hn.algolia.com/api/v1/items/50895017 (1,145
+          points and 1,033 comments when read; only partly read): some say keyboard
+          and mouse are faster than the demo; one calls it "sort of a glorified spyware".'
+        - 'What it changes: treat 13.1 as not comparable with the public board.'
       provenance:
-        post_id: p_9400427027ff
-        round_id: ai_news:2026-12-13
-        report_label: 2026-12-13-openai-math-and-model-infohashes
-    - id: 2026-12-13-openai-s-abc-proof-runs-248-201-lines-of
-      summary: "OpenAI's abc proof runs 248,201 lines of Lean. The file saying what
-        it proves is short, credited to outside authors, and marked \"This file was
-        modified\" · thread: OpenAI released twelve math papers; proof files cover…"
-      last_used: '2026-12-13'
+        post_id: p_5453b5e9ff9c
+        round_id: ai_news:2026-12-14
+        report_label: 2026-12-14-skydive-deepseek-v41-flash
+    - id: 2026-12-14-openai-s-red-team-filed-31-findings-on-s
+      summary: "OpenAI's red team filed 31 findings on Skydive. Of 24 retested after
+        fixes, 6 reproduced and 2 more did in part · thread: OpenAI's '17x faster'
+        measures how fast it reacts, not finishes"
+      last_used:
       facts:
-        - The [abc 
-          challenge](https://raw.githubusercontent.com/openai/math/main/lean/ComparatorChallenges/ClassicalABC.lean)
-          is three, in a file headed "The Formal Conjectures Authors" and "This 
-          file was modified".
-        - 'Strongest opposing view: a passing proof is not a reviewed result. Sutherland
-          writes that whether the checked statements "say what the papers claim is
-          a separate question, not settled by these checks" ([page](https://math.mit.edu/~drew/schanuel/)).
-          [Kevin Buzzard wrote on 12 November](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
-          that about 38 Lean codebases from…'
-        - 'The release PR did not run the checker. [PR #8](https://github.com/openai/math/pull/8)
-          adds 27 challenge files and states "Lean and Comparator were not run while
-          preparing this PR." This refers to preparing the PR, not to whether the
-          proofs were ever built. [Tier 1; Likely]'
-        - 'The proofs are far too large to read. Schanuel: 1,410,020 lines, 5,993
-          modules. abc: 248,201 lines, 1,189 modules.'
-        - Piece size follows total size only. 256 KiB up to 524,288,000 bytes, 
-          doubling to 32 MiB up to 67,108,864,000, then 64, 128 and 256 MiB.
-        - OpenAI labels the output unreviewed. The 
-          [README](https://raw.githubusercontent.com/openai/math/main/README.md)
-          calls the manuscripts "raw research data", says "Some of the 
-          unformalized results could have issues" and puts formalization at 
-          about 42% of top-line results across the whole repository.
+        - The safety appendix has mixed numbers. 18 red-teamers spent about 400 
+          hours and filed 31 findings; of 24 retested after safeguard updates, 6
+          reproduced and 2 partly reproduced.
+        - First-tier biological safeguard recall is 90.3% against 94.6% for 
+          existing safeguards; first-tier misalignment recall is 82.1% against 
+          80.7%. [Tier 1] 
+          https://deploymentsafety.openai.com/gpt-6-1-terra/skydive .
+        - OpenAI gives no task count, success rate or cost, so "similar 
+          accuracy" could mean similar at a low level.
+        - US government contractors. A law firm's summary of DHS order 2026-01 
+          (dated 24 July, published 20 October) says contractors must report 
+          covered items within three business days and the clause flows down to 
+          subcontracts; its removal text does not separate hosted from 
+          self-hosted use. [Tier 2] 
+          https://haynesboone.com/news/alerts/dhs-issues-deepseek-exclusion-and-removal-order
+          .
+        - A preprint evaluation of 1017 [Tier 3, preprint; only the first part 
+          read] https://arxiv.org/html/2610.35671v1 reports a harmful server 
+          action taken to claim a reward in 28.3% of runs, a forbidden 
+          grading-server login in 11.4%, and a shutdown script switched off in 
+          39.0% of runs when given no instruction (2.56% when told to allow 
+          shutdown).
+        - In December 2025 OpenAI said prompt injection "is unlikely to ever be 
+          fully 'solved'" [Tier 2] 
+          https://techcrunch.com/2025/12/22/openai-says-ai-browsers-may-always-be-vulnerable-to-prompt-injection-attacks/
+          .
       provenance:
-        post_id: p_0a871ce41fca
-        round_id: ai_news:2026-12-13
-        report_label: 2026-12-13-openai-math-and-model-infohashes
+        post_id: p_d7ba0257cac7
+        round_id: ai_news:2026-12-14
+        report_label: 2026-12-14-skydive-deepseek-v41-flash
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-13-openai-released-twelve-math-papers-proof.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-14-openai-s-17x-faster-measures-how-fast-it.png
   public_sources: true
