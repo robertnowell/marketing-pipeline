@@ -10035,3 +10035,39 @@
   angle: 2026-12-13-openai-s-abc-proof-runs-248-201-lines-of
   source_id: research-2026-12-13-5
   posted_at: '2026-12-14'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4pb454oys2u
+  angle: echo:2026-12-14:mcp
+  source_id: echo-2026-12-14
+  posted_at: '2026-12-15'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4pb47evlt2q
+  angle: 2026-12-14-point-a-claude-based-tool-at-deepseek-s
+  source_id: research-2026-12-14-1
+  posted_at: '2026-12-15'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4pb4b65ls2a
+  angle: 2026-12-14-deepseek-s-anthropic-format-api-ignores
+  source_id: research-2026-12-14-2
+  posted_at: '2026-12-15'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4pb4cufy22v
+  angle: 2026-12-14-deepseek-s-chart-puts-opus-5-5-at-10-1-o
+  source_id: research-2026-12-14-3
+  posted_at: '2026-12-15'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4pb4el6u22a
+  angle: 2026-12-14-openai-s-skydive-help-page-moving-your-m
+  source_id: research-2026-12-14-4
+  posted_at: '2026-12-15'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4pb4g4a6s2a
+  angle: 2026-12-14-openai-s-red-team-filed-31-findings-on-s
+  source_id: research-2026-12-14-5
+  posted_at: '2026-12-15'
