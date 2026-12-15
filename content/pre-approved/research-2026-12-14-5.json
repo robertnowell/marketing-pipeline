@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-14-5",
+  "date": "2026-12-14",
+  "project": "research",
+  "angle": "2026-12-14-openai-s-red-team-filed-31-findings-on-s",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Before you let an AI agent run your computer: on Skydive, OpenAI's computer-use feature, 24 red-team findings were retested after safeguard updates. 6 reproduced, 2 partly.\n\nI'd keep it off anything that moves money.\nhttps://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    }
+  ]
+}

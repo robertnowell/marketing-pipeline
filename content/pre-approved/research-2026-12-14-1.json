@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-14-1",
+  "date": "2026-12-14",
+  "project": "research",
+  "angle": "2026-12-14-point-a-claude-based-tool-at-deepseek-s",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Running Claude Code on DeepSeek's AI to save money can backfire: any claude-opus request goes to deepseek-v4-pro, an older, dearer model.\n\nDeepSeek's own setup puts deepseek-flash[1m] in the Opus slot. I'd copy that.\n\nhttps://api-docs.deepseek.com/guides/anthropic_api"
+    }
+  ]
+}

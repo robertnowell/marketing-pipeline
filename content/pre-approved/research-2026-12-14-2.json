@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-14-2",
+  "date": "2026-12-14",
+  "project": "research",
+  "angle": "2026-12-14-deepseek-s-anthropic-format-api-ignores",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Your AI agent's error flag does nothing on DeepSeek, an AI model maker. Its Anthropic-format API ignores is_error on tool results.\n\nDon't count on that flag to tell the model a tool call failed. I'd write the failure into the result text itself.\n\nSource: DeepSeek's API guides."
+    }
+  ]
+}

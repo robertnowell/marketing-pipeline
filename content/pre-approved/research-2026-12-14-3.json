@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-14-3",
+  "date": "2026-12-14",
+  "project": "research",
+  "angle": "2026-12-14-deepseek-s-chart-puts-opus-5-5-at-10-1-o",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "DeepSeek's chart scores a rival AI model, Opus 5.5, at 10.1 on SWE-sweep, a coding test. The test's own site shows 3.6%. If you're choosing a coding model from a vendor's chart, check the benchmark's board first. https://swesweep.com/"
+    }
+  ]
+}
