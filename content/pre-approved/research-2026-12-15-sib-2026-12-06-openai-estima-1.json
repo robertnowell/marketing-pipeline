@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-15-sib-2026-12-06-openai-estima-1",
+  "date": "2026-12-15",
+  "project": "research",
+  "angle": "angle:sib-2026-12-15-2026-12-06-openai-estima-1",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "A viral AI overconfidence paper reports Gemini passing 22 of 100 coding tasks, with no interval on any pass rate. The 95% Wilson interval is 15.0% to 31.1%. Claude Opus 4.5's 27/100 spans 19.3 to 36.4, so the two overlap. Choosing a model from a headline score without checking n is guessing."
+    }
+  ]
+}
