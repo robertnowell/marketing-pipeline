@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-15",
+  "date": "2026-12-15",
+  "project": "echo",
+  "angle": "echo:2026-12-15:ai-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Ugh those mindcoders are so lazy, they literally just have to imagine what they want and they get it! They don’t even have to do the creative act of typing their thoughts out on a keyboard",
+      "quote": {
+        "uri": "at://did:plc:hs22zme55gwbp5lgygsdtdll/app.bsky.feed.post/3n4otfchldk2r",
+        "cid": "bafyreieoipz6rl5z5fu3etqsm3pcqmv5lgtq42erggbb45jpiwazytde2y"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to cee.wtf"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "AI agents",
+    "topic_growth": 1.51,
+    "trend_score": 1.12,
+    "source_uri": "at://did:plc:hs22zme55gwbp5lgygsdtdll/app.bsky.feed.post/3n4otfchldk2r",
+    "source_url": "https://bsky.app/profile/aub.bsky.social/post/3n4otfchldk2r",
+    "source_author": "aub.bsky.social",
+    "source_engagement": 82,
+    "reply_url": "https://bsky.app/profile/cee.wtf/post/3n4ow7xt2kc2v",
+    "reply_author": "cee.wtf",
+    "reply_likes": 11,
+    "judge_reason": "Source is about the work of steering and reviewing AI agents, and the sarcastic reply reads as a comment on prompting as creative work."
+  }
+}
