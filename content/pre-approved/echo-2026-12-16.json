@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-16",
+  "date": "2026-12-16",
+  "project": "echo",
+  "angle": "echo:2026-12-16:mcp",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Figma is desperate for designers to stop using Figma for some reason.",
+      "quote": {
+        "uri": "at://did:plc:uemns7yqb62n5kpwe34wgdhs/app.bsky.feed.post/3n4rzrt66js2u",
+        "cid": "bafyreibhecdcxksqihs6rxrrmyjvhao44rl6vthmqmgkbnbzpkuafv5u6q"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to basecase.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "MCP",
+    "topic_growth": 1.12,
+    "trend_score": 0.65,
+    "source_uri": "at://did:plc:uemns7yqb62n5kpwe34wgdhs/app.bsky.feed.post/3n4rzrt66js2u",
+    "source_url": "https://bsky.app/profile/brunodias.dev/post/3n4rzrt66js2u",
+    "source_author": "brunodias.dev",
+    "source_engagement": 39,
+    "reply_url": "https://bsky.app/profile/basecase.bsky.social/post/3n4rzv3wfzc2f",
+    "reply_author": "basecase.bsky.social",
+    "reply_likes": 5,
+    "judge_reason": "The reply is a dry criticism of Figma's agent and MCP onboarding that reads cleanly above the source."
+  }
+}
