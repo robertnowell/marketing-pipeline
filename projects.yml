@@ -487,7 +487,7 @@ research:
       summary: "OpenAI's red team filed 31 findings on Skydive. Of 24 retested after
         fixes, 6 reproduced and 2 more did in part · thread: OpenAI's '17x faster'
         measures how fast it reacts, not finishes"
-      last_used: '2026-12-14'
+      last_used: '2026-12-17'
       facts:
         - The safety appendix has mixed numbers. 18 red-teamers spent about 400 
           hours and filed 31 findings; of 24 retested after safeguard updates, 6
