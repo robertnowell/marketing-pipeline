@@ -378,7 +378,7 @@ research:
       summary: "Point a Claude-based tool at DeepSeek's API and any claude-opus request
         goes to V4 Pro, an older model, at 3.3x Flash's output price · thread: OpenAI's
         '17x faster' measures how fast it reacts, not finishes"
-      last_used: '2026-12-17'
+      last_used: '2026-12-18'
       facts:
         - Claude model names are remapped. `claude-sonnet*` and `claude-haiku*` 
           go to Flash. `claude-opus*` goes to `deepseek-v4-pro`, an older and 
