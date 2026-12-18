@@ -406,7 +406,7 @@ research:
       summary: "DeepSeek's Anthropic-format API ignores is_error, the flag your agent
         sets to tell the model a tool call failed · thread: OpenAI's '17x faster'
         measures how fast it reacts, not finishes"
-      last_used: '2026-12-17'
+      last_used: '2026-12-18'
       facts:
         - The Anthropic-format API also ignores `is_error` on tool results, 
           `cache_control` and `budget_tokens`. [Tier 1] the two API guides.
