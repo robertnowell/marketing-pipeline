@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-18",
+  "date": "2026-12-18",
+  "project": "echo",
+  "angle": "echo:2026-12-18:mcp",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Tbf. The old stateful MCP was terrible and it seems like some people have only recently started to get over how bad it was and integrating it better (see pi only adding support  in October)",
+      "quote": {
+        "uri": "at://did:plc:zntngpowgd6rorjt3haywj36/app.bsky.feed.post/3n4xfn2m5bq22",
+        "cid": "bafyreidiu72nfuvv44nb5dlyiqjlq5l3d2vtfotgqu5p4mbz7jzeveqoie"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to opliko.dev"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "MCP",
+    "topic_growth": 1.13,
+    "trend_score": 0.94,
+    "source_uri": "at://did:plc:zntngpowgd6rorjt3haywj36/app.bsky.feed.post/3n4xfn2m5bq22",
+    "source_url": "https://bsky.app/profile/aly.gg/post/3n4xfn2m5bq22",
+    "source_author": "aly.gg",
+    "source_engagement": 40,
+    "reply_url": "https://bsky.app/profile/opliko.dev/post/3n4xo7w3gkc2i",
+    "reply_author": "opliko.dev",
+    "reply_likes": 1,
+    "judge_reason": "Specific on-topic claim that stateful MCP was the real problem, from a developer."
+  }
+}
