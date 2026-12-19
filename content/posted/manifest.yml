@@ -10191,3 +10191,9 @@
   angle: 2026-12-14-deepseek-s-anthropic-format-api-ignores
   source_id: ''
   posted_at: '2026-12-19'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n4zkwyxapj2k
+  angle: 2026-12-14-deepseek-s-chart-puts-opus-5-5-at-10-1-o
+  source_id: ''
+  posted_at: '2026-12-19'
