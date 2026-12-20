@@ -455,7 +455,7 @@ research:
       summary: "OpenAI's Skydive help page: moving your mouse can pause the Mac agent,
         \"but some actions may continue\" · thread: OpenAI's '17x faster' measures
         how fast it reacts, not finishes"
-      last_used: '2026-12-19'
+      last_used: '2026-12-20'
       facts:
         - It pauses for a few seconds before actions such as sending a message 
           or permanently deleting files. [Tier 1] help article and launch post.
