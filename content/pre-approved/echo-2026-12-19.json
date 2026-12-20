@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-19",
+  "date": "2026-12-19",
+  "project": "echo",
+  "angle": "echo:2026-12-19:context-engineering",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Well we’ve made progress towards it, right? I haven’t actively, manually, managed context in quite some time, but AM constantly tweaking context-management SYSTEMS",
+      "quote": {
+        "uri": "at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n525safysc23",
+        "cid": "bafyreiaan2yq7wkibcfjs3tmzn2zoa5ndf272ozwohjcicasjmv3xum5sa"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to austegard.com"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "context engineering",
+    "topic_growth": 0.38,
+    "trend_score": 0.64,
+    "source_uri": "at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n525safysc23",
+    "source_url": "https://bsky.app/profile/timkellogg.me/post/3n525safysc23",
+    "source_author": "timkellogg.me",
+    "source_engagement": 46,
+    "reply_url": "https://bsky.app/profile/austegard.com/post/3n52eukm2qs2m",
+    "reply_author": "austegard.com",
+    "reply_likes": 3,
+    "judge_reason": "Source is about context engineering becoming automated, and the reply makes a specific observation that practitioners now tune context-management systems rather than manage context by hand."
+  }
+}
