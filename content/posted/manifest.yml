@@ -10245,3 +10245,15 @@
   angle: 2026-12-14-openai-s-red-team-filed-31-findings-on-s
   source_id: ''
   posted_at: '2026-12-20'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n56f5n6j6g2l
+  angle: echo:2026-12-20:ai-agents
+  source_id: echo-2026-12-20
+  posted_at: '2026-12-21'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n56f7aq75e2u
+  angle: 2026-12-14-point-a-claude-based-tool-at-deepseek-s
+  source_id: ''
+  posted_at: '2026-12-21'
