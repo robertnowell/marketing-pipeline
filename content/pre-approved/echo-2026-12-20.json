@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-20",
+  "date": "2026-12-20",
+  "project": "echo",
+  "angle": "echo:2026-12-20:ai-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Those are not independent agents. Someone created them, owns them, is responsible for them.",
+      "quote": {
+        "uri": "at://did:plc:ooq4grlnq6oduygewsvi5ub7/app.bsky.feed.post/3n55e32jfpc2u",
+        "cid": "bafyreidl33kkwpzv2uogpgdwldpj2khqrlenjz3ue45kmj6sodjb46fm4e"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to amygalford.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "AI agents",
+    "topic_growth": 0.88,
+    "trend_score": 5.16,
+    "source_uri": "at://did:plc:ooq4grlnq6oduygewsvi5ub7/app.bsky.feed.post/3n55e32jfpc2u",
+    "source_url": "https://bsky.app/profile/davidgura.bsky.social/post/3n55e32jfpc2u",
+    "source_author": "davidgura.bsky.social",
+    "source_engagement": 54,
+    "reply_url": "https://bsky.app/profile/amygalford.bsky.social/post/3n55frfhsbk2m",
+    "reply_author": "amygalford.bsky.social",
+    "reply_likes": 3,
+    "judge_reason": "The reply makes a clear point about agent accountability that a reader can follow without the thread."
+  }
+}
