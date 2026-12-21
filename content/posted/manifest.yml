@@ -10257,3 +10257,9 @@
   angle: 2026-12-14-point-a-claude-based-tool-at-deepseek-s
   source_id: ''
   posted_at: '2026-12-21'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n56ijm6xv423
+  angle: 2026-12-14-deepseek-s-anthropic-format-api-ignores
+  source_id: ''
+  posted_at: '2026-12-21'
