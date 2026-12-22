@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-21",
+  "date": "2026-12-21",
+  "project": "echo",
+  "angle": "echo:2026-12-21:ai-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "I'm not sure that I would trust an experiment like this that didn't last at least a few years, and a couple of business cycles.",
+      "quote": {
+        "uri": "at://did:plc:z6rujpf4u56jfie7aqic2nfg/app.bsky.feed.post/3n56xmz4ke223",
+        "cid": "bafyreiepqjlgklcukllmdv4e2uemlowpxe3xjvjzw4vavjwd3upcp2zgoy"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to robotpirateninja.com"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "AI agents",
+    "topic_growth": 2.95,
+    "trend_score": 56.17,
+    "source_uri": "at://did:plc:z6rujpf4u56jfie7aqic2nfg/app.bsky.feed.post/3n56xmz4ke223",
+    "source_url": "https://bsky.app/profile/carlquintanilla.bsky.social/post/3n56xmz4ke223",
+    "source_author": "carlquintanilla.bsky.social",
+    "source_engagement": 903,
+    "reply_url": "https://bsky.app/profile/robotpirateninja.com/post/3n56xxpnwys2o",
+    "reply_author": "robotpirateninja.com",
+    "reply_likes": 14,
+    "judge_reason": "It critiques the length of an agent trading experiment, which reads clearly above the quoted post."
+  }
+}
