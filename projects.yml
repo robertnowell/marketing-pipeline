@@ -380,7 +380,7 @@ research:
       summary: 'Vals gave Opus 5.6 four AI research tasks. Safeguards refused two,
         and the score is 43.42% or 18.5% · thread: Anthropic deliberately trained
         its new Claude models to know less'
-      last_used:
+      last_used: '2026-12-21'
       facts:
         - Vals filled them with Opus 5.5's scores, giving 43.42% and first 
           place; scored as zero the result is 18.5%.
@@ -405,7 +405,7 @@ research:
       summary: 'Anthropic bills a pretraining refusal from Claude even with zero output,
         while a cyber refusal at the same point is free · thread: Anthropic deliberately
         trained its new Claude models to know less'
-      last_used:
+      last_used: '2026-12-21'
       facts:
         - Anthropic admits the blocks may catch work it did not intend to block,
           especially work related to LLM training 
@@ -428,7 +428,7 @@ research:
       summary: 'Claude 5.6 returns a 400 error by default if your agent edits earlier
         turns, so test history trimming before switching · thread: Anthropic deliberately
         trained its new Claude models to know less'
-      last_used:
+      last_used: '2026-12-21'
       facts:
         - Structured outputs and strict tools can end with a new stop reason, 
           `schema_enforcement_failed`, on an HTTP 200.
@@ -451,7 +451,7 @@ research:
       summary: "\"Opus 5.6 can't write a tokenizer\" spread on launch day. Several
         Hacker News users got one · thread: Anthropic deliberately trained its new
         Claude models to know less"
-      last_used:
+      last_used: '2026-12-21'
       facts:
         - In the [Hacker News 
           thread](https://news.ycombinator.com/item?id=50999227) (read in part),
@@ -479,7 +479,7 @@ research:
       summary: "Sonnet 5.6 skips Opus 5.6's new pretraining blocker, but Anthropic's
         docs say it can still refuse as frontier_llm · thread: Anthropic deliberately
         trained its new Claude models to know less"
-      last_used:
+      last_used: '2026-12-21'
       facts:
         - The launch post says the models are trained in ways that limit what 
           they know about pretraining research, AI architectures and writing 

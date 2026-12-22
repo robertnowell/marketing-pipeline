@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-21-2",
+  "date": "2026-12-21",
+  "project": "research",
+  "angle": "2026-12-21-anthropic-bills-a-pretraining-refusal-fr",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Anthropic's Claude API can bill you for a refusal that returns no output, when the category is `frontier_llm`. It arrives as HTTP 200 with `stop_reason: \"refusal\"`, so error handling alone can miss it. Check that field and log the category."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-21-4",
+  "date": "2026-12-21",
+  "project": "research",
+  "angle": "2026-12-21-opus-5-6-can-t-write-a-tokenizer-spread",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Claude Opus 5.6 can write a tokenizer, at least sometimes: several Hacker News users got one, others were refused.\n\nAnthropic's new filter covers tokenizers and sends flagged work to Opus 5.5. If you build on the API, opt in to that fallback.\n\nhttps://news.ycombinator.com/item?id=50999227"
+    }
+  ]
+}

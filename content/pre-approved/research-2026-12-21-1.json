@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-21-1",
+  "date": "2026-12-21",
+  "project": "research",
+  "angle": "2026-12-21-vals-gave-opus-5-6-four-ai-research-task",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Anthropic's Claude Opus 5.6 ranks first on an AI research index with help from an older model. Safeguards refused 2 of 4 tasks. Vals, which benchmarks AI models, filled them with Opus 5.5's scores: 43.42%. Scored as zero: 18.5%. Check for borrowed scores before picking a model."
+    }
+  ]
+}

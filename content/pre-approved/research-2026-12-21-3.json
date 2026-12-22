@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-21-3",
+  "date": "2026-12-21",
+  "project": "research",
+  "angle": "2026-12-21-claude-5-6-returns-a-400-error-by-defaul",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Claude 5.6 rejects edited chat history by default. Change an earlier turn and you get a 400 error, \"bound to a different conversation\". If your AI agent trims old messages to save tokens, that step could break when you switch. Test it first."
+    }
+  ]
+}
