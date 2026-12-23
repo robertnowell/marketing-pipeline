@@ -380,7 +380,7 @@ research:
       summary: 'Vals gave Opus 5.6 four AI research tasks. Safeguards refused two,
         and the score is 43.42% or 18.5% · thread: Anthropic deliberately trained
         its new Claude models to know less'
-      last_used: '2026-12-21'
+      last_used: '2026-12-23'
       facts:
         - Vals filled them with Opus 5.5's scores, giving 43.42% and first 
           place; scored as zero the result is 18.5%.
