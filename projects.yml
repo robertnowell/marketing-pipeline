@@ -382,7 +382,7 @@ research:
       summary: 'If Trump got the chip bill on 22 December, it becomes law on 2 January
         without him. A day later, he can let it die · thread: China can tighten rare
         earth controls just by letting a pause lapse'
-      last_used:
+      last_used: '2026-12-23'
       facts:
         - "The effect of the Senate's pro forma sessions can be disputed. [Tier 1:
           [Constitution](https://www.archives.gov/founding-docs/constitution-transcript),
@@ -406,7 +406,7 @@ research:
       summary: 'China can tighten rare earth controls on 10 January 2027 by doing
         nothing. That is when its pause on the 2025 rules ends · thread: China can
         tighten rare earth controls just by letting a pause lapse'
-      last_used:
+      last_used: '2026-12-23'
       facts:
         - 'China does not need a new rule to tighten. No. 58 of 2026 continues the
           suspension of 2025 Announcements 55, 56, 57, 58, 61 and 62 only "自2026年11月11日起至2027年1月10日"
@@ -436,7 +436,7 @@ research:
       summary: 'The chip bill Congress passed 331-0 would require a security check,
         such as location verification, on covered AI chips in every foreign country
         · thread: China can tighten rare earth controls just by letting a pause…'
-      last_used:
+      last_used: '2026-12-23'
       facts:
         - Every non-US deployment may need a tracking mechanism. Sec. 4 
           requires, within one year, a security mechanism (audits, attestations 
@@ -465,7 +465,7 @@ research:
       summary: "Claude Opus 5.6 returns a 400 error to zero-retention API customers
         who aren't approved. Opus 5.5 had no such rule · thread: China can tighten
         rare earth controls just by letting a pause lapse"
-      last_used:
+      last_used: '2026-12-23'
       facts:
         - 'It fails hard, including in Claude Code. The API returns a 400 `invalid_request_error`:
           "In order to access this model, your organization or workspace must have
@@ -502,7 +502,7 @@ research:
       summary: "Anthropic's \"30-day\" retention has an exception: flagged Claude
         chats can be kept up to 2 years, even under zero data retention · thread:
         China can tighten rare earth controls just by letting a pause lapse"
-      last_used:
+      last_used: '2026-12-23'
       facts:
         - 'The terms reserve more than the docs grant. Service Specific Terms F.1:
           Anthropic "may retain and perform safety reviews" on Covered Model data,

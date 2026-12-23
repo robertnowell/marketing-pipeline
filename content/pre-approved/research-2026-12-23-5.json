@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-23-5",
+  "date": "2026-12-23",
+  "project": "research",
+  "angle": "2026-12-23-anthropic-s-30-day-retention-has-an-exce",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Even with zero data retention, Anthropic, maker of Claude, may keep a flagged chat's inputs and outputs for up to 2 years.\n\nDon't promise your customers deletion without that exception.\nhttps://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-23-4",
+  "date": "2026-12-23",
+  "project": "research",
+  "angle": "2026-12-23-claude-opus-5-6-returns-a-400-error-to-z",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "If your API account uses zero data retention, moving to Anthropic's Claude Opus 5.6 can break it: unless approved, calls return a 400 error until 30-day retention is on. Opus 5.5 had no such rule. Review can take several weeks, so I'd apply before switching."
+    }
+  ]
+}
