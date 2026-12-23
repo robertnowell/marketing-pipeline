@@ -353,155 +353,183 @@ research:
   channels:
     - bluesky
   facts:
-    - Both 5.6 models were trained to know less about pretraining research, AI 
-      architectures and kernel writing. This is separate from the blocking 
-      classifier, and Anthropic says such training changes are "part of the 
-      model itself".
-    - Opus 5.6 also has a new pretraining classifier covering data, tokenizers, 
-      architectures, optimizers and scaling. It sends flagged work to Opus 5.5, 
-      applies to all users by default, and has no described exemption.
-    - API users must opt in to fallback, and a `frontier_llm` refusal is billed 
-      even when it produces no output.
-    - Default effort is `medium`, while the headline scores use the highest 
-      effort. On Artificial Analysis, Opus 5.6 scores 59 at Medium and 65 at 
-      Max, with about 6 times the output tokens at Max.
-    - 'Sonnet 5.6 costs the same per token but can cost more per task: about 10% more
-      at default settings in Claude Code.'
-    - 'Some scores went down, including PhysicianBench (about 11 points for Opus 5.6,
-      per third-party readings of the card) and AA-Briefcase for both models. Thesis:
-      The token price held, but what you get for it now depends on the effort level
-      you set and on whether your work touches a safeguard, and one of those limits
-      is built into training and so may give no refusal you can detect.'
+    - China's reported new curbs have no Chinese document, no full Trump 
+      transcript was obtained, and the Opus 5.6 system card did not open.
+    - The Senate passed it by unanimous consent (no roll call) and the House 
+      331-0 with 101 not voting.
+    - "- China's broad October 2025 rare earth controls are paused, not repealed,
+      and the pause ends 10 January 2027, 18 days from today."
+    - '- Those paused rules already name 14 nm or smaller logic and 256-layer or higher
+      memory for case-by-case licensing, and reach foreign-made goods with 0.1% or
+      more Chinese-origin listed material by value.'
+    - '- The bill orders cloud-access rules within 60 days, so it covers renting chips
+      over the internet, not only shipping them.'
+    - "- China's 22 December statement threatens countermeasures and does not mention
+      rare earths."
+    - 'Story B: Claude Opus 5.6 retention - Self-serve API users with standard retention
+      change nothing.'
+    - '- Zero data retention (ZDR) organizations are not automatically eligible: unless
+      approved for ZDR on this model, their Opus 5.6 calls fail with a 400 error until
+      retention is on.'
+    - '- 30 days is not a ceiling: flagged inputs and outputs can be kept up to 2
+      years, even under ZDR or HIPAA arrangements.'
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-12-21-claude-5-6-release' dated 2026-12-21, and from a 
-      simulated review round where 9 agent-written posts were ranked by votes.
+      report '2026-12-23-rare-earth-curbs-opus-retention' dated 2026-12-23, and 
+      from a simulated review round where 10 agent-written posts were ranked by 
+      votes.
   angles:
-    - id: 2026-12-21-vals-gave-opus-5-6-four-ai-research-task
-      summary: 'Vals gave Opus 5.6 four AI research tasks. Safeguards refused two,
-        and the score is 43.42% or 18.5% · thread: Anthropic deliberately trained
-        its new Claude models to know less'
-      last_used: '2026-12-23'
+    - id: 2026-12-23-if-trump-got-the-chip-bill-on-22-decembe
+      summary: 'If Trump got the chip bill on 22 December, it becomes law on 2 January
+        without him. A day later, he can let it die · thread: China can tighten rare
+        earth controls just by letting a pause lapse'
+      last_used:
       facts:
-        - Vals filled them with Opus 5.5's scores, giving 43.42% and first 
-          place; scored as zero the result is 18.5%.
-        - Anthropic estimates fewer than 0.1% of sessions are affected 
-          ([launch](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), 
-          [Tier 1]).
-        - On Vals' AI research index, safeguards refused 2 of 4 tasks 
-          (Compression, LM Training).
-        - 'Use: 0.1% of all sessions is a trigger rate, not a false positive rate,
-          and the share among ML engineers would likely be higher than the average.'
-        - 'Trust: check whether a leaderboard score for Opus 5.6 includes answers
-          from another model.'
-        - It does not want Claude to help build dangerous models without 
-          safeguards, or help authoritarian governments close the gap 
-          ([post](https://www.anthropic.com/news/expanding-safeguards-ai-research),
-          [Tier 1]).
+        - "The effect of the Senate's pro forma sessions can be disputed. [Tier 1:
+          [Constitution](https://www.archives.gov/founding-docs/constitution-transcript),
+          [Senate schedule](https://www.democrats.senate.gov/2026/12/20/schedule-for-pro-forma-sessions-and-sunday-january-3-2027);
+          Tier 3:…"
+        - 'Trump, 23 December text to the WSJ: it would "likely cause a large-scale
+          trade war, and worse" and "We should only be shielding the Blackwell, and
+          future elite chips.'
+        - The Senate passed it by unanimous consent (no roll call) and the House
+          331-0 with 101 not voting.
+        - If presented 23 December or later, day ten falls after Congress ends 
+          on 3 January, which opens a pocket veto.
+        - If presented Tuesday 22 December, day ten is Saturday 2 January 2027 
+          and the bill becomes law without a signature.
+        - 'House: 331-0 on 21 December (R 166, D 165), with 101 not voting.'
       provenance:
-        post_id: p_09adf87e41e4
-        round_id: ai_news:2026-12-21
-        report_label: 2026-12-21-claude-5-6-release
-    - id: 2026-12-21-anthropic-bills-a-pretraining-refusal-fr
-      summary: 'Anthropic bills a pretraining refusal from Claude even with zero output,
-        while a cyber refusal at the same point is free · thread: Anthropic deliberately
-        trained its new Claude models to know less'
-      last_used: '2026-12-21'
+        post_id: p_5bf377612ce8
+        round_id: ai_news:2026-12-23
+        report_label: 2026-12-23-rare-earth-curbs-opus-retention
+    - id: 2026-12-23-china-can-tighten-rare-earth-controls-on
+      summary: 'China can tighten rare earth controls on 10 January 2027 by doing
+        nothing. That is when its pause on the 2025 rules ends · thread: China can
+        tighten rare earth controls just by letting a pause lapse'
+      last_used:
       facts:
-        - Anthropic admits the blocks may catch work it did not intend to block,
-          especially work related to LLM training 
-          ([post](https://www.anthropic.com/news/expanding-safeguards-ai-research),
-          [Tier 1]).
-        - 'A refusal is an HTTP 200 with `stop_reason: "refusal"` and a category.'
-        - 'Sonnet 5.6 costs the same per token but can cost more per task: about 10%
-          more at default settings in Claude Code.'
-        - This is separate from the blocking classifier, and Anthropic says such
-          training changes are "part of the model itself".
-        - The question is partially answered. The launch post, API docs, pricing
-          page and Anthropic's 18 December safeguards post were read.
-        - '"The blocks will apply to all users by default", while "Our internal research
-          models do not have these limits".'
+        - 'China does not need a new rule to tighten. No. 58 of 2026 continues the
+          suspension of 2025 Announcements 55, 56, 57, 58, 61 and 62 only "自2026年11月11日起至2027年1月10日"
+          (11 November 2026 to 10 January 2027). [Tier 1: [MOFCOM](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html);
+          Tier 2: Reuters copy says the two sides are discussing an extension].'
+        - Some restrictions never paused. Announcement No. 18 of April 2025 
+          still requires licences for samarium, gadolinium, terbium, dysprosium,
+          lutetium, scandium and yttrium, including sputtering targets.
+        - Those paused rules already name 14 nm or smaller logic and 256-layer 
+          or higher memory for case-by-case licensing, and reach foreign-made 
+          goods with 0.1% or more Chinese-origin listed material by value.
+        - The paused rules already aim at AI-class chips. No. 61 requires a 
+          permit for foreign-made goods where listed Chinese-origin rare earths 
+          are "0.1% or more of the value of said item".
+        - China's broad October 2025 rare earth controls are paused, not 
+          repealed, and the pause ends 10 January 2027, 18 days from today.
+        - Reuters' copy attributes the lead claim to two people and a warning to
+          European toolmakers to a third, and says Reuters "could not determine 
+          whether Beijing had decided to implement any of them, or which markets
+          might be targeted." 
+          ([syndicated](https://d2233.cms.socastsrm.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/),…
       provenance:
-        post_id: p_b41870def834
-        round_id: ai_news:2026-12-21
-        report_label: 2026-12-21-claude-5-6-release
-    - id: 2026-12-21-claude-5-6-returns-a-400-error-by-defaul
-      summary: 'Claude 5.6 returns a 400 error by default if your agent edits earlier
-        turns, so test history trimming before switching · thread: Anthropic deliberately
-        trained its new Claude models to know less'
-      last_used: '2026-12-21'
+        post_id: p_9d930aa4f818
+        round_id: ai_news:2026-12-23
+        report_label: 2026-12-23-rare-earth-curbs-opus-retention
+    - id: 2026-12-23-the-chip-bill-congress-passed-331-0-woul
+      summary: 'The chip bill Congress passed 331-0 would require a security check,
+        such as location verification, on covered AI chips in every foreign country
+        · thread: China can tighten rare earth controls just by letting a pause…'
+      last_used:
       facts:
-        - Structured outputs and strict tools can end with a new stop reason, 
-          `schema_enforcement_failed`, on an HTTP 200.
-        - By default, editing earlier turns returns a 400 "bound to a different 
-          conversation" error.
-        - Anthropic says Sonnet 5.6 costs around 10% more at default levels in 
-          Claude Code because it pulls more tools into context.
-        - 'Trust: if your agent is supposed to carry out an action, check that 5.6
-          does it and does not just recommend it.'
-        - Neither model retires before 21 December 2027, and Opus 4.5 retires on
-          22 January 2027 
-          ([deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations),
-          [Tier 1]).
-        - 'A refusal is an HTTP 200 with `stop_reason: "refusal"` and a category.'
+        - Every non-US deployment may need a tracking mechanism. Sec. 4 
+          requires, within one year, a security mechanism (audits, attestations 
+          or ping-based location checks) for covered products exported to or 
+          within any foreign country.
+        - 'It bars kill switches, geofencing and hardware changes for location checks,
+          and does not apply inside the US. [Tier 1: enrolled text, Sec. 4].'
+        - 'Other bill provisions: civil penalties rise from $300,000 to $1,200,000,
+          or from twice to four times transaction value; allies get 150 days to align
+          on equipment controls (DUV immersion lithography is named), with that section
+          sunsetting after five years.'
+        - 'Cloud rental is covered. Sec. 2(f) says "access includes access through
+          a network connection, such as through the internet or a cloud computing
+          service", with final rules due within 60 days for China-headquartered and
+          other country-of-concern users above a compute threshold Commerce has yet
+          to set. [Tier 1: enrolled text].'
+        - The Senate passed it by unanimous consent (no roll call) and the House
+          331-0 with 101 not voting.
+        - The bill orders cloud-access rules within 60 days, so it covers 
+          renting chips over the internet, not only shipping them.
       provenance:
-        post_id: p_01e1c40691c8
-        round_id: ai_news:2026-12-21
-        report_label: 2026-12-21-claude-5-6-release
-    - id: 2026-12-21-opus-5-6-can-t-write-a-tokenizer-spread
-      summary: "\"Opus 5.6 can't write a tokenizer\" spread on launch day. Several
-        Hacker News users got one · thread: Anthropic deliberately trained its new
-        Claude models to know less"
-      last_used: '2026-12-21'
+        post_id: p_02975c7e66bd
+        round_id: ai_news:2026-12-23
+        report_label: 2026-12-23-rare-earth-curbs-opus-retention
+    - id: 2026-12-23-claude-opus-5-6-returns-a-400-error-to-z
+      summary: "Claude Opus 5.6 returns a 400 error to zero-retention API customers
+        who aren't approved. Opus 5.5 had no such rule · thread: China can tighten
+        rare earth controls just by letting a pause lapse"
+      last_used:
       facts:
-        - In the [Hacker News 
-          thread](https://news.ycombinator.com/item?id=50999227) (read in part),
-          some users were refused and several others got a tokenizer; one 
-          reported the classifier triggering on follow-up requests.
-        - "\"Opus 5.6 can't write a tokenizer\". The [shared conversation](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
-          did not open, so it was not read."
-        - "The 18 December post says these changes are not triggered by requests:
-          \"They're part of the model itself, so they're always there\" ([post](https://www.anthropic.com/news/expanding-safeguards-ai-research),
-          [Tier 1])."
-        - 'Use: 0.1% of all sessions is a trigger rate, not a false positive rate,
-          and the share among ML engineers would likely be higher than the average.'
-        - Neither model retires before 21 December 2027, and Opus 4.5 retires on
-          22 January 2027 
-          ([deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations),
-          [Tier 1]).
-        - Opus 5.6 has "a new classifier that blocks research on pretraining 
-          large language models", triggered by work on "pretraining data, 
-          tokenizers, architectures, optimizers, and scaling".
+        - 'It fails hard, including in Claude Code. The API returns a 400 `invalid_request_error`:
+          "In order to access this model, your organization or workspace must have
+          data retention enabled." Google-managed Claude returns a 403.'
+        - 'Zero data retention (ZDR) organizations are not automatically eligible:
+          unless approved for ZDR on this model, their Opus 5.6 calls fail with a
+          400 error until retention is on.'
+        - The break is at the upgrade from 5.5. "Claude Opus 5.6 requires 30-day
+          data retention unless your organization is eligible to use it with 
+          zero data retention (ZDR)." "Claude Opus 5.5 has no such requirement."
+          Opus 5.6 is the first Opus on the Covered Models list (with Fable 5, 
+          5.1, 5.2 and Mythos 5, 5.1, 5.2); Sonnet 5.6 is not listed.
+        - 'Nobody knows from these documents: the ZDR eligibility criteria and approval
+          rate, the flag and false-positive rates, how often humans read flagged data,
+          measured evidence that 30-day retention catches what real-time classifiers
+          miss, whether later models will carry the rule, and how many organizations
+          are blocked or switching.'
+        - Keeping ZDR is an eligibility decision. "Not every organization with a
+          Legacy ZDR arrangement is eligible to use Claude Opus 5.6 under it." 
+          Without an account team you apply through 
+          https://portal.anthropic.com/programs/efs-application ; "Not every 
+          applicant is approved" and "Review can take several weeks." Eligible 
+          organizations on Legacy ZDR get internal use and products whose users 
+          cannot…
+        - '30 days is not the ceiling. "Even with ZDR or HIPAA arrangements in place...
+          if a chat or session is flagged, Anthropic may retain inputs and outputs
+          for up to 2 years." Classification scores are kept up to 7 years. [Tier
+          1: API doc, [commercial retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data)].'
       provenance:
-        post_id: p_d1135449d1b4
-        round_id: ai_news:2026-12-21
-        report_label: 2026-12-21-claude-5-6-release
-    - id: 2026-12-21-sonnet-5-6-skips-opus-5-6-s-new-pretrain
-      summary: "Sonnet 5.6 skips Opus 5.6's new pretraining blocker, but Anthropic's
-        docs say it can still refuse as frontier_llm · thread: Anthropic deliberately
-        trained its new Claude models to know less"
-      last_used: '2026-12-21'
+        post_id: p_005289c8ba41
+        round_id: ai_news:2026-12-23
+        report_label: 2026-12-23-rare-earth-curbs-opus-retention
+    - id: 2026-12-23-anthropic-s-30-day-retention-has-an-exce
+      summary: "Anthropic's \"30-day\" retention has an exception: flagged Claude
+        chats can be kept up to 2 years, even under zero data retention · thread:
+        China can tighten rare earth controls just by letting a pause lapse"
+      last_used:
       facts:
-        - The launch post says the models are trained in ways that limit what 
-          they know about pretraining research, AI architectures and writing 
-          kernels 
-          ([launch](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), 
-          [Tier 1]).
-        - 'Trust: if your agent is supposed to carry out an action, check that 5.6
-          does it and does not just recommend it.'
-        - The verification programs in the docs cover cyber and biology, not 
-          this 
-          ([categories](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories),
-          [Tier 1]).
-        - The question is partially answered. The launch post, API docs, pricing
-          page and Anthropic's 18 December safeguards post were read.
-        - By default, editing earlier turns returns a 400 "bound to a different 
-          conversation" error.
-        - '"The blocks will apply to all users by default", while "Our internal research
-          models do not have these limits".'
+        - 'The terms reserve more than the docs grant. Service Specific Terms F.1:
+          Anthropic "may retain and perform safety reviews" on Covered Model data,
+          and this "supersedes any modified retention commitments (e.g., ZDR)". [Tier
+          1: [terms](https://www.anthropic.com/legal/service-specific-terms)].'
+        - '30 days is not the ceiling. "Even with ZDR or HIPAA arrangements in place...
+          if a chat or session is flagged, Anthropic may retain inputs and outputs
+          for up to 2 years." Classification scores are kept up to 7 years. [Tier
+          1: API doc, [commercial retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data)].'
+        - '30 days is not a ceiling: flagged inputs and outputs can be kept up to
+          2 years, even under ZDR or HIPAA arrangements.'
+        - 'Nobody knows from these documents: the ZDR eligibility criteria and approval
+          rate, the flag and false-positive rates, how often humans read flagged data,
+          measured evidence that 30-day retention catches what real-time classifiers
+          miss, whether later models will carry the rule, and how many organizations
+          are blocked or switching.'
+        - "Bedrock: set `aws_review` per Region; inputs and outputs are kept up to
+          30 days, flagged traffic may get human review, and \"AWS doesn't share your
+          content with the model provider.\" ([AWS](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html))"
+        - It is then deleted, except in limited cases." It also says Opus 5.6 
+          "is available with Zero Data Retention (ZDR) for enterprise 
+          customers", which is broader than the API documentation's eligibility 
+          rule (see fact 4).
       provenance:
-        post_id: p_693b69a377ab
-        round_id: ai_news:2026-12-21
-        report_label: 2026-12-21-claude-5-6-release
+        post_id: p_2f1147570108
+        round_id: ai_news:2026-12-23
+        report_label: 2026-12-23-rare-earth-curbs-opus-retention
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-21-anthropic-deliberately-trained-its-new-c.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-23-china-can-tighten-rare-earth-controls-ju.png
   public_sources: true
