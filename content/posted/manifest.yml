@@ -10347,3 +10347,39 @@
   angle: 2026-12-23-anthropic-s-30-day-retention-has-an-exce
   source_id: research-2026-12-23-5
   posted_at: '2026-12-24'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5igvpaayk2n
+  angle: echo:2026-12-24:ai-agents
+  source_id: echo-2026-12-24
+  posted_at: '2026-12-25'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5igvru7jw2v
+  angle: 2026-12-24-nvidia-s-free-model-api-on-terms-dated-1
+  source_id: research-2026-12-24-1
+  posted_at: '2026-12-25'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5igvtr6oi2i
+  angle: 2026-12-24-section-6-of-the-chip-bill-would-have-co
+  source_id: research-2026-12-24-2
+  posted_at: '2026-12-25'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5igvvvtvk22
+  angle: 2026-12-24-a-commerce-rule-in-force-since-19-novemb
+  source_id: research-2026-12-24-3
+  posted_at: '2026-12-25'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5igvxrwrv2u
+  angle: 2026-12-24-nvidia-s-own-table-has-nemotron-3-ultra
+  source_id: research-2026-12-24-4
+  posted_at: '2026-12-25'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5igvzlsk42k
+  angle: 2026-12-24-jensen-huang-calls-nvidia-a-frontier-ai
+  source_id: research-2026-12-24-5
+  posted_at: '2026-12-25'
