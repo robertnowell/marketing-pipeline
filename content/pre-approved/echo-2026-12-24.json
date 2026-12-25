@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-24",
+  "date": "2026-12-24",
+  "project": "echo",
+  "angle": "echo:2026-12-24:ai-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "I think \"you can spin up your own software to fit your workflow without knowing anything about software\" is relevant to more knowledge work than most people are comfortable admitting. High margin knowledge work is basically central to the American economy",
+      "quote": {
+        "uri": "at://did:plc:kjixfa7wudorsmbyyfios3kp/app.bsky.feed.post/3n5fa73p3fc2g",
+        "cid": "bafyreibn7hf3v4so2jfmh5vwlcfw7hrulwxsv2qxz7vdl4am2o6nksy7ke"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to lowrhoufo.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "AI agents",
+    "topic_growth": 1.06,
+    "trend_score": 26.43,
+    "source_uri": "at://did:plc:kjixfa7wudorsmbyyfios3kp/app.bsky.feed.post/3n5fa73p3fc2g",
+    "source_url": "https://bsky.app/profile/iwriteok.bsky.social/post/3n5fa73p3fc2g",
+    "source_author": "iwriteok.bsky.social",
+    "source_engagement": 3156,
+    "reply_url": "https://bsky.app/profile/lowrhoufo.bsky.social/post/3n5fac4d5ok26",
+    "reply_author": "lowrhoufo.bsky.social",
+    "reply_likes": 185,
+    "judge_reason": "It makes a clear argument that agents let non-programmers build software for their own knowledge work, answering the source's doubt about use cases."
+  }
+}
