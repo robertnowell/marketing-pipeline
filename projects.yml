@@ -353,183 +353,172 @@ research:
   channels:
     - bluesky
   facts:
-    - China's reported new curbs have no Chinese document, no full Trump 
-      transcript was obtained, and the Opus 5.6 system card did not open.
-    - The Senate passed it by unanimous consent (no roll call) and the House 
-      331-0 with 101 not voting.
-    - "- China's broad October 2025 rare earth controls are paused, not repealed,
-      and the pause ends 10 January 2027, 18 days from today."
-    - '- Those paused rules already name 14 nm or smaller logic and 256-layer or higher
-      memory for case-by-case licensing, and reach foreign-made goods with 0.1% or
-      more Chinese-origin listed material by value.'
-    - '- The bill orders cloud-access rules within 60 days, so it covers renting chips
-      over the internet, not only shipping them.'
-    - "- China's 22 December statement threatens countermeasures and does not mention
-      rare earths."
-    - 'Story B: Claude Opus 5.6 retention - Self-serve API users with standard retention
-      change nothing.'
-    - '- Zero data retention (ZDR) organizations are not automatically eligible: unless
-      approved for ZDR on this model, their Opus 5.6 calls fail with a 400 error until
-      retention is on.'
-    - '- 30 days is not a ceiling: flagged inputs and outputs can be kept up to 2
-      years, even under ZDR or HIPAA arrangements.'
+    - Facts the headlines leave out — All section references are to the enrolled
+      text unless another link is given.
+    - 'Opposing views — - Chip industry: the Semiconductor Industry Association says
+      "concerns remain with certain provisions", while welcoming the enforcement parts
+      ([Manufacturing Dive](https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/)
+      [Tier 2]).'
+    - Disputed — - Has it reached the desk? BILLSTATUS shows presentment on 21 
+      December.
+    - Unknown — The remote-access threshold and how it fits the 12,000,000 TPP 
+      rule; what providers will demand of customers; which security mechanism 
+      Commerce picks and its cost; whether waivers are used; China's response; 
+      allied alignment within the 150-day deadline (extendable once by 90).
+    - Thesis — The documents show a standing rulebook that makes providers 
+      police who reaches a chip, where it sits and how a model was distilled, 
+      which "Trump will sign a chip export bill" does not convey.
+    - Opposing view — - Competing with customers. This is the obvious objection,
+      but we found it only in low-tier commentary, and found no response from 
+      OpenAI or Anthropic.
+    - Disputed — - In March Huang said at 
+      [GTC](https://www.nvidia.com/gtc/keynote/transcript.md), "We are now at 
+      the frontier of every single domain of AI models." The December remark 
+      excludes language.
+    - Unknown — Nemotron 4's size, benchmarks, license and price; how much of 
+      the R&D spend goes to language models; whether Nvidia will sell its own 
+      model API or agent product; how OpenAI and Anthropic respond.
+    - Thesis — The documents show a funded open-model program with a frontier 
+      claim that excludes language, while the shipping language models sit far 
+      below the leaders on the independent index checked, which "Nvidia will be 
+      a frontier model company" hides.
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-12-23-rare-earth-curbs-opus-retention' dated 2026-12-23, and 
-      from a simulated review round where 10 agent-written posts were ranked by 
-      votes.
+      report '2026-12-24-chip-bill-nvidia-frontier' dated 2026-12-24, and from a
+      simulated review round where 10 agent-written posts were ranked by votes.
   angles:
-    - id: 2026-12-23-if-trump-got-the-chip-bill-on-22-decembe
-      summary: 'If Trump got the chip bill on 22 December, it becomes law on 2 January
-        without him. A day later, he can let it die · thread: China can tighten rare
-        earth controls just by letting a pause lapse'
-      last_used: '2026-12-23'
+    - id: 2026-12-24-nvidia-s-free-model-api-on-terms-dated-1
+      summary: "Nvidia's free model API, on terms dated 19 September 2025, takes your
+        prompts to improve its models and caps its liability at $10 · thread: A new
+        chip bill would police renting AI chips online, too"
+      last_used:
       facts:
-        - "The effect of the Senate's pro forma sessions can be disputed. [Tier 1:
-          [Constitution](https://www.archives.gov/founding-docs/constitution-transcript),
-          [Senate schedule](https://www.democrats.senate.gov/2026/12/20/schedule-for-pro-forma-sessions-and-sunday-january-3-2027);
-          Tier 3:…"
-        - 'Trump, 23 December text to the WSJ: it would "likely cause a large-scale
-          trade war, and worse" and "We should only be shielding the Blackwell, and
-          future elite chips.'
-        - The Senate passed it by unanimous consent (no roll call) and the House
-          331-0 with 101 not voting.
-        - If presented 23 December or later, day ten falls after Congress ends 
-          on 3 January, which opens a pocket veto.
-        - If presented Tuesday 22 December, day ten is Saturday 2 January 2027 
-          and the bill becomes law without a signature.
-        - 'House: 331-0 on 21 December (R 166, D 165), with 101 not voting.'
+        - The free hosted API is a trial only. The [API Trial 
+          Terms](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf)
+          (v. 19 September 2025) bar use "of the API Service or Generated 
+          Content in production" (§1.2), let Nvidia collect your content and 
+          outputs to improve its products and AI models (§3.3), bar confidential
+          and personal data (§2.6(a)), and…
+        - Applicants must screen for unauthorized remote access and list remote 
+          end users from seven places, including China, Russia and Iran 
+          (§1758A(b)(4)).
+        - The older [NVIDIA Open Model 
+          License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/),
+          still used for some Cosmos and GR00T weights, ends automatically if 
+          you bypass a safety guardrail without a substantially similar 
+          substitute.
+        - 'There is a small agent part you can use now. [Nemotron 3.5 Decision](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b.md):
+          8.49B parameters, 128K context, about 17GB in BF16, dated 15 December, built
+          for routing and tool selection. [3.5 Lightning](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4)
+          (30B/3B) runs on one H100 or a DGX Spark, but Nvidia reports only…'
+        - 'The largest one you can download is from June. [Nemotron 3 Ultra](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16):
+          550B total, 55B active, up to 1M context (serving configs default to 256K).'
+        - The line was an aside in a podcast, and the same interview says "with 
+          the exception of language, we are the frontier."
       provenance:
-        post_id: p_5bf377612ce8
-        round_id: ai_news:2026-12-23
-        report_label: 2026-12-23-rare-earth-curbs-opus-retention
-    - id: 2026-12-23-china-can-tighten-rare-earth-controls-on
-      summary: 'China can tighten rare earth controls on 10 January 2027 by doing
-        nothing. That is when its pause on the 2025 rules ends · thread: China can
-        tighten rare earth controls just by letting a pause lapse'
-      last_used: '2026-12-23'
+        post_id: p_8849bb147448
+        round_id: ai_news:2026-12-24
+        report_label: 2026-12-24-chip-bill-nvidia-frontier
+    - id: 2026-12-24-section-6-of-the-chip-bill-would-have-co
+      summary: 'Section 6 of the chip bill would have Commerce publicly name AI models
+        built by copying US ones. I found no ban there on using them · thread: A new
+        chip bill would police renting AI chips online, too'
+      last_used:
       facts:
-        - 'China does not need a new rule to tighten. No. 58 of 2026 continues the
-          suspension of 2025 Announcements 55, 56, 57, 58, 61 and 62 only "自2026年11月11日起至2027年1月10日"
-          (11 November 2026 to 10 January 2027). [Tier 1: [MOFCOM](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html);
-          Tier 2: Reuters copy says the two sides are discussing an extension].'
-        - Some restrictions never paused. Announcement No. 18 of April 2025 
-          still requires licences for samarium, gadolinium, terbium, dysprosium,
-          lutetium, scandium and yttrium, including sputtering targets.
-        - Those paused rules already name 14 nm or smaller logic and 256-layer 
-          or higher memory for case-by-case licensing, and reach foreign-made 
-          goods with 0.1% or more Chinese-origin listed material by value.
-        - The paused rules already aim at AI-class chips. No. 61 requires a 
-          permit for foreign-made goods where listed Chinese-origin rare earths 
-          are "0.1% or more of the value of said item".
-        - China's broad October 2025 rare earth controls are paused, not 
-          repealed, and the pause ends 10 January 2027, 18 days from today.
-        - Reuters' copy attributes the lead claim to two people and a warning to
-          European toolmakers to a third, and says Reuters "could not determine 
-          whether Beijing had decided to implement any of them, or which markets
-          might be targeted." 
-          ([syndicated](https://d2233.cms.socastsrm.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/),…
+        - Commerce will publish an "AI Model Extraction Attackers List" naming 
+          attackers and derived models, after notice and a chance to respond.
+        - The equipment section (§3) and the extraction list and sanctions 
+          provisions of §6 end after five years.
+        - A "model extraction attack" must be unauthorized and industrial-scale,
+          and must also circumvent access or geographic controls, use false or 
+          unauthorized credentials, or evade a suspension.
+        - 'Drafting: §1758A(f)(1) points to definitions "in subsection (f)"; they
+          are in (g). §6 joins three "person of concern" tests with "and", which read
+          literally requires all three.'
+        - '"Unanimous" means no recorded no votes. The House tally was 331-0 with
+          101 not voting; the Senate used unanimous consent, with no recorded vote.'
+        - NBC reports Trump saying it would be signed "as it gets sent to me".
       provenance:
-        post_id: p_9d930aa4f818
-        round_id: ai_news:2026-12-23
-        report_label: 2026-12-23-rare-earth-curbs-opus-retention
-    - id: 2026-12-23-the-chip-bill-congress-passed-331-0-woul
-      summary: 'The chip bill Congress passed 331-0 would require a security check,
-        such as location verification, on covered AI chips in every foreign country
-        · thread: China can tighten rare earth controls just by letting a pause…'
-      last_used: '2026-12-23'
+        post_id: p_c19237259265
+        round_id: ai_news:2026-12-24
+        report_label: 2026-12-24-chip-bill-nvidia-frontier
+    - id: 2026-12-24-a-commerce-rule-in-force-since-19-novemb
+      summary: 'A Commerce rule in force since 19 November gives some existing data
+        centers 90 days to get a license · thread: A new chip bill would police renting
+        AI chips online, too'
+      last_used:
       facts:
-        - Every non-US deployment may need a tracking mechanism. Sec. 4 
-          requires, within one year, a security mechanism (audits, attestations 
-          or ping-based location checks) for covered products exported to or 
-          within any foreign country.
-        - 'It bars kill switches, geofencing and hardware changes for location checks,
-          and does not apply inside the US. [Tier 1: enrolled text, Sec. 4].'
-        - 'Other bill provisions: civil penalties rise from $300,000 to $1,200,000,
-          or from twice to four times transaction value; allies get 150 days to align
-          on equipment controls (DUV immersion lithography is named), with that section
-          sunsetting after five years.'
-        - 'Cloud rental is covered. Sec. 2(f) says "access includes access through
-          a network connection, such as through the internet or a cloud computing
-          service", with final rules due within 60 days for China-headquartered and
-          other country-of-concern users above a compute threshold Commerce has yet
-          to set. [Tier 1: enrolled text].'
-        - The Senate passed it by unanimous consent (no roll call) and the House
-          331-0 with 101 not voting.
-        - The bill orders cloud-access rules within 60 days, so it covers 
-          renting chips over the internet, not only shipping them.
+        - It triggers above 12,000,000 aggregate TPP at one data center or 
+          linked data centers, for companies headquartered or parented in Macau 
+          or Country Group D:5.
+        - Part of this is already regulation. BIS interim final rule 
+          [2026-23529](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm)
+          took effect 19 November 2026.
+        - Existing data centers have 90 days (about 17 February 2027) to get a 
+          license.
+        - A related BIS rule is already in force (19 November), at 12,000,000 
+          TPP per data center or linked data centers.
+        - Remote access needs a license, and carelessness counts. §1758A(f) 
+          gives Commerce 60 days to publish final rules requiring a license for 
+          access "on a purposeful, knowing, reckless, or negligent basis".
+        - 'There is a small agent part you can use now. [Nemotron 3.5 Decision](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b.md):
+          8.49B parameters, 128K context, about 17GB in BF16, dated 15 December, built
+          for routing and tool selection. [3.5 Lightning](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4)
+          (30B/3B) runs on one H100 or a DGX Spark, but Nvidia reports only…'
       provenance:
-        post_id: p_02975c7e66bd
-        round_id: ai_news:2026-12-23
-        report_label: 2026-12-23-rare-earth-curbs-opus-retention
-    - id: 2026-12-23-claude-opus-5-6-returns-a-400-error-to-z
-      summary: "Claude Opus 5.6 returns a 400 error to zero-retention API customers
-        who aren't approved. Opus 5.5 had no such rule · thread: China can tighten
-        rare earth controls just by letting a pause lapse"
-      last_used: '2026-12-23'
+        post_id: p_71a5bd10a22a
+        round_id: ai_news:2026-12-24
+        report_label: 2026-12-24-chip-bill-nvidia-frontier
+    - id: 2026-12-24-nvidia-s-own-table-has-nemotron-3-ultra
+      summary: "Nvidia's own table has Nemotron 3 Ultra, from June, at 56.4 on a coding-agent
+        test where China's Kimi K2.6 scores 67.2 · thread: A new chip bill would police
+        renting AI chips online, too"
+      last_used:
       facts:
-        - 'It fails hard, including in Claude Code. The API returns a 400 `invalid_request_error`:
-          "In order to access this model, your organization or workspace must have
-          data retention enabled." Google-managed Claude returns a 403.'
-        - 'Zero data retention (ZDR) organizations are not automatically eligible:
-          unless approved for ZDR on this model, their Opus 5.6 calls fail with a
-          400 error until retention is on.'
-        - The break is at the upgrade from 5.5. "Claude Opus 5.6 requires 30-day
-          data retention unless your organization is eligible to use it with 
-          zero data retention (ZDR)." "Claude Opus 5.5 has no such requirement."
-          Opus 5.6 is the first Opus on the Covered Models list (with Fable 5, 
-          5.1, 5.2 and Mythos 5, 5.1, 5.2); Sonnet 5.6 is not listed.
-        - 'Nobody knows from these documents: the ZDR eligibility criteria and approval
-          rate, the flag and false-positive rates, how often humans read flagged data,
-          measured evidence that 30-day retention catches what real-time classifiers
-          miss, whether later models will carry the rule, and how many organizations
-          are blocked or switching.'
-        - Keeping ZDR is an eligibility decision. "Not every organization with a
-          Legacy ZDR arrangement is eligible to use Claude Opus 5.6 under it." 
-          Without an account team you apply through 
-          https://portal.anthropic.com/programs/efs-application ; "Not every 
-          applicant is approved" and "Review can take several weeks." Eligible 
-          organizations on Legacy ZDR get internal use and products whose users 
-          cannot…
-        - '30 days is not the ceiling. "Even with ZDR or HIPAA arrangements in place...
-          if a chat or session is flagged, Anthropic may retain inputs and outputs
-          for up to 2 years." Classification scores are kept up to 7 years. [Tier
-          1: API doc, [commercial retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data)].'
+        - Nvidia's own table puts it lowest on SWE-bench Verified (70.7) among 
+          the Chinese models compared, and at 56.4 on Terminal-Bench 2.1 against
+          67.2 for Kimi K2.6.
+        - 'The largest one you can download is from June. [Nemotron 3 Ultra](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16):
+          550B total, 55B active, up to 1M context (serving configs default to 256K).'
+        - Nemotron 4's size, benchmarks, license and price; how much of the R&D 
+          spend goes to language models; whether Nvidia will sell its own model 
+          API or agent product; how OpenAI and Anthropic respond.
+        - 'Nemotron 4 is a date, not a model. Announced 1 December: Super first, "early
+          2027", Ultra and Lightning undated; no size, license or price.'
+        - Is "close to the frontier, then post-train" enough for agent work, or 
+          does the general-model gap carry into specialized tasks?
+        - Is "frontier" meaningful in physical AI and biology, where no common 
+          independent leaderboard was found in this research?
       provenance:
-        post_id: p_005289c8ba41
-        round_id: ai_news:2026-12-23
-        report_label: 2026-12-23-rare-earth-curbs-opus-retention
-    - id: 2026-12-23-anthropic-s-30-day-retention-has-an-exce
-      summary: "Anthropic's \"30-day\" retention has an exception: flagged Claude
-        chats can be kept up to 2 years, even under zero data retention · thread:
-        China can tighten rare earth controls just by letting a pause lapse"
-      last_used: '2026-12-23'
+        post_id: p_b423563bcf2d
+        round_id: ai_news:2026-12-24
+        report_label: 2026-12-24-chip-bill-nvidia-frontier
+    - id: 2026-12-24-jensen-huang-calls-nvidia-a-frontier-ai
+      summary: 'Jensen Huang calls Nvidia a frontier AI model company, "with the exception
+        of language" · thread: A new chip bill would police renting AI chips online,
+        too'
+      last_used:
       facts:
-        - 'The terms reserve more than the docs grant. Service Specific Terms F.1:
-          Anthropic "may retain and perform safety reviews" on Covered Model data,
-          and this "supersedes any modified retention commitments (e.g., ZDR)". [Tier
-          1: [terms](https://www.anthropic.com/legal/service-specific-terms)].'
-        - '30 days is not the ceiling. "Even with ZDR or HIPAA arrangements in place...
-          if a chat or session is flagged, Anthropic may retain inputs and outputs
-          for up to 2 years." Classification scores are kept up to 7 years. [Tier
-          1: API doc, [commercial retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data)].'
-        - '30 days is not a ceiling: flagged inputs and outputs can be kept up to
-          2 years, even under ZDR or HIPAA arrangements.'
-        - 'Nobody knows from these documents: the ZDR eligibility criteria and approval
-          rate, the flag and false-positive rates, how often humans read flagged data,
-          measured evidence that 30-day retention catches what real-time classifiers
-          miss, whether later models will carry the rule, and how many organizations
-          are blocked or switching.'
-        - "Bedrock: set `aws_review` per Region; inputs and outputs are kept up to
-          30 days, flagged traffic may get human review, and \"AWS doesn't share your
-          content with the model provider.\" ([AWS](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html))"
-        - It is then deleted, except in limited cases." It also says Opus 5.6 
-          "is available with Zero Data Retention (ZDR) for enterprise 
-          customers", which is broader than the API documentation's eligibility 
-          rule (see fact 4).
+        - 'The independent gap is large. On the [Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models)
+          [Tier 2]: Claude Opus 5.6 65, Claude Fable 5.2 62, GPT-6.3 Astra 61; open
+          models Kimi K3.1 Pro 43, DeepSeek V4.1 Flash 40, Mistral 5 Flash 37; Nemotron
+          3.5 Super VL 13.'
+        - "The words, as transcribed: \"There's a whole new area that NVIDIA is going
+          to be a frontier AI model company, as you know.\" Then: \"we're frontier
+          not just in language, we're frontier in physical AI, robotics technology,
+          biology, transportation.\" Check the audio before quoting: \"not just in
+          language\" sits awkwardly with the exception in B1."
+        - On Artificial Analysis, Nvidia's Nemotron 3.5 Super VL scores 13, 
+          against 43 for the top open model and 65 for the top closed one.
+        - Nvidia's filing shows $28 billion in cloud commitments for R&D on open
+          models and autonomous-vehicle software.
+        - The line was an aside in a podcast, and the same interview says "with 
+          the exception of language, we are the frontier."
+        - 'Nemotron 4 is a date, not a model. Announced 1 December: Super first, "early
+          2027", Ultra and Lightning undated; no size, license or price.'
       provenance:
-        post_id: p_2f1147570108
-        round_id: ai_news:2026-12-23
-        report_label: 2026-12-23-rare-earth-curbs-opus-retention
+        post_id: p_d89b188f4106
+        round_id: ai_news:2026-12-24
+        report_label: 2026-12-24-chip-bill-nvidia-frontier
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-23-china-can-tighten-rare-earth-controls-ju.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-24-a-new-chip-bill-would-police-renting-ai.png
   public_sources: true
