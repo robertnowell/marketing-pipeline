@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-24-1",
+  "date": "2026-12-24",
+  "project": "research",
+  "angle": "2026-12-24-nvidia-s-free-model-api-on-terms-dated-1",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Nvidia's free model API is a trial, not a backend. Its terms bar production use and personal or confidential data, and let Nvidia collect your content and outputs to improve its AI models. Test it with dummy data only.\n\nSource: Nvidia API Trial Terms, 19 September 2025."
+    }
+  ]
+}

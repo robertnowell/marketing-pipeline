@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-24-4",
+  "date": "2026-12-24",
+  "project": "research",
+  "angle": "2026-12-24-nvidia-s-own-table-has-nemotron-3-ultra",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Nvidia's own table shows its largest downloadable AI model, June's Nemotron 3 Ultra, trailing China's Kimi K2.6 on a coding-agent test: 56.4 vs 67.2 on Terminal-Bench 2.1. If you're picking an open model for agent work, I wouldn't wait for Nemotron 4: its Ultra version has no date."
+    }
+  ]
+}

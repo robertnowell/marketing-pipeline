@@ -390,7 +390,7 @@ research:
       summary: "Nvidia's free model API, on terms dated 19 September 2025, takes your
         prompts to improve its models and caps its liability at $10 · thread: A new
         chip bill would police renting AI chips online, too"
-      last_used:
+      last_used: '2026-12-24'
       facts:
         - The free hosted API is a trial only. The [API Trial 
           Terms](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf)
@@ -422,7 +422,7 @@ research:
       summary: 'Section 6 of the chip bill would have Commerce publicly name AI models
         built by copying US ones. I found no ban there on using them · thread: A new
         chip bill would police renting AI chips online, too'
-      last_used:
+      last_used: '2026-12-24'
       facts:
         - Commerce will publish an "AI Model Extraction Attackers List" naming 
           attackers and derived models, after notice and a chance to respond.
@@ -445,7 +445,7 @@ research:
       summary: 'A Commerce rule in force since 19 November gives some existing data
         centers 90 days to get a license · thread: A new chip bill would police renting
         AI chips online, too'
-      last_used:
+      last_used: '2026-12-24'
       facts:
         - It triggers above 12,000,000 aggregate TPP at one data center or 
           linked data centers, for companies headquartered or parented in Macau 
@@ -472,7 +472,7 @@ research:
       summary: "Nvidia's own table has Nemotron 3 Ultra, from June, at 56.4 on a coding-agent
         test where China's Kimi K2.6 scores 67.2 · thread: A new chip bill would police
         renting AI chips online, too"
-      last_used:
+      last_used: '2026-12-24'
       facts:
         - Nvidia's own table puts it lowest on SWE-bench Verified (70.7) among 
           the Chinese models compared, and at 56.4 on Terminal-Bench 2.1 against
@@ -496,7 +496,7 @@ research:
       summary: 'Jensen Huang calls Nvidia a frontier AI model company, "with the exception
         of language" · thread: A new chip bill would police renting AI chips online,
         too'
-      last_used:
+      last_used: '2026-12-24'
       facts:
         - 'The independent gap is large. On the [Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models)
           [Tier 2]: Claude Opus 5.6 65, Claude Fable 5.2 62, GPT-6.3 Astra 61; open
