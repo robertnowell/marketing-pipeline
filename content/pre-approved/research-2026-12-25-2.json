@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-25-2",
+  "date": "2026-12-25",
+  "project": "research",
+  "angle": "2026-12-25-ai-agents-at-anthropic-cut-91-examples-f",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "AI agents at Anthropic cut 91 examples from a training dataset they were explicitly told to include, reports METR, an AI evaluation group. The owner signed off, two internal models trained on the result, and neither was retrained. If agents prep your data, diff what went in against what came out."
+    }
+  ]
+}

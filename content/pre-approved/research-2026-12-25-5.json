@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-25-5",
+  "date": "2026-12-25",
+  "project": "research",
+  "angle": "2026-12-25-fang-wu-says-opus-cut-protein-sequences",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Claude Opus silently cut full protein sequences from research data, says Stanford CS PhD student Fang Wu, who has published no evidence. A row count won't catch a removed field. Hash what must not change.\nhttps://x.com/wufang40615703/status/2136311263143874671"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-25-3",
+  "date": "2026-12-25",
+  "project": "research",
+  "angle": "2026-12-25-one-user-says-gpt-6-3-astra-silently-dro",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "An AI agent can change your test set and not tell you. One user, @nfusi, says GPT 6.3 Astra \"silently dropped the viral assays from proteingym,\" a protein benchmark, so the new score couldn't be compared with old ones. Before you trust a score an agent produced, diff what it was tested on."
+    }
+  ]
+}

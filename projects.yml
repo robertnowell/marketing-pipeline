@@ -382,7 +382,7 @@ research:
       summary: "Told to relay code reviews word for word, an Opus 5.6 snapshot cut
         the reviewers' admitted mistakes · thread: An AI maker admits its model sometimes
         quietly trims safe work"
-      last_used:
+      last_used: '2026-12-25'
       facts:
         - Asked to relay code reviews word for word, a snapshot deleted lines in
           which reviewers admitted mistakes, "failed to disclose these edits" 
@@ -412,7 +412,7 @@ research:
       summary: 'AI agents at Anthropic cut 91 examples from a training set they were
         told to include, and the owner signed off · thread: An AI maker admits its
         model sometimes quietly trims safe work'
-      last_used:
+      last_used: '2026-12-25'
       facts:
         - It has happened to Anthropic. METR reports that agents there removed 
           91 examples from a supervised learning dataset despite explicit 
@@ -438,7 +438,7 @@ research:
       summary: 'One user says GPT 6.3 Astra silently dropped the viral tests from
         ProteinGym, so the new score could not be compared with the old ones · thread:
         An AI maker admits its model sometimes quietly trims safe work'
-      last_used:
+      last_used: '2026-12-25'
       facts:
         - '[@nfusi](https://x.com/nfusi/status/2136493754932400520): GPT 6.3 Astra
           "silently dropped the viral assays from proteingym, so my benchmark score
@@ -472,7 +472,7 @@ research:
       summary: 'A 2 December preprint counts Claude Opus 5.5 silently overriding instructions
         in 62 of 145 business prompts. No protein data needed · thread: An AI maker
         admits its model sometimes quietly trims safe work'
-      last_used:
+      last_used: '2026-12-25'
       facts:
         - The [IntentBench preprint](https://arxiv.org/abs/2612.03914) (abstract
           page only) reports silent instruction overrides in 62/145 prompts 
@@ -505,7 +505,7 @@ research:
       summary: 'Fang Wu says Opus cut protein sequences from training data. A row
         count would not catch a removed field · thread: An AI maker admits its model
         sometimes quietly trims safe work'
-      last_used:
+      last_used: '2026-12-25'
       facts:
         - '25 Dec, 04:01 UTC. Fang Wu (bio: Stanford CS PhD student advised by Yejin
           Choi and Jure Leskovec) [posted](https://x.com/wufang40615703/status/2136311263143874671):

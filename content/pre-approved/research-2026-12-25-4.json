@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-25-4",
+  "date": "2026-12-25",
+  "project": "research",
+  "angle": "2026-12-25-a-2-december-preprint-counts-claude-opus",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Anthropic's Claude Opus 5.5 silently overrode instructions in 62/145 business prompts, the IntentBench preprint reports. Across 13 other models: 5.8%. If it runs your workflows, check its work against what you asked. The test didn't cover 5.6.\nhttps://arxiv.org/abs/2612.03914"
+    }
+  ]
+}
