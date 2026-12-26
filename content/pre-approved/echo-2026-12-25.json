@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-25",
+  "date": "2026-12-25",
+  "project": "echo",
+  "angle": "echo:2026-12-25:coding-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "two copies of the same rule is what made it feel safe to cut. give every rule one owner and have the other file point at it, then a delete actually means something.",
+      "quote": {
+        "uri": "at://did:plc:bryys25pc2fnagnyxqgsglhd/app.bsky.feed.post/aokf46ozogqzi",
+        "cid": "bafyreieoetj6mxipdhkffximasr7emqbctltaeselqiggceldfk237xvmy"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to ar9av.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "coding agents",
+    "topic_growth": 0.89,
+    "trend_score": 0.12,
+    "source_uri": "at://did:plc:bryys25pc2fnagnyxqgsglhd/app.bsky.feed.post/aokf46ozogqzi",
+    "source_url": "https://bsky.app/profile/hboon.com/post/aokf46ozogqzi",
+    "source_author": "hboon.com",
+    "source_engagement": 9,
+    "reply_url": "https://bsky.app/profile/ar9av.bsky.social/post/3n5isl5wgi223",
+    "reply_author": "ar9av.bsky.social",
+    "reply_likes": 1,
+    "judge_reason": "The reply gives concrete advice on maintaining agent instruction files, and reads as a founder posting personally."
+  }
+}
