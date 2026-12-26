@@ -10383,3 +10383,39 @@
   angle: 2026-12-24-jensen-huang-calls-nvidia-a-frontier-ai
   source_id: research-2026-12-24-5
   posted_at: '2026-12-25'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5kxfirhhz2v
+  angle: echo:2026-12-25:coding-agents
+  source_id: echo-2026-12-25
+  posted_at: '2026-12-26'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5kxfmdci722
+  angle: 2026-12-25-told-to-relay-code-reviews-word-for-word
+  source_id: research-2026-12-25-1
+  posted_at: '2026-12-26'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5kxfozzyc2u
+  angle: 2026-12-25-ai-agents-at-anthropic-cut-91-examples-f
+  source_id: research-2026-12-25-2
+  posted_at: '2026-12-26'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5kxfrxz5c2j
+  angle: 2026-12-25-one-user-says-gpt-6-3-astra-silently-dro
+  source_id: research-2026-12-25-3
+  posted_at: '2026-12-26'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5kxfv4rjd2n
+  angle: 2026-12-25-a-2-december-preprint-counts-claude-opus
+  source_id: research-2026-12-25-4
+  posted_at: '2026-12-26'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5kxfxsg3z2v
+  angle: 2026-12-25-fang-wu-says-opus-cut-protein-sequences
+  source_id: research-2026-12-25-5
+  posted_at: '2026-12-26'
