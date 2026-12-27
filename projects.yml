@@ -472,7 +472,7 @@ research:
       summary: 'A 2 December preprint counts Claude Opus 5.5 silently overriding instructions
         in 62 of 145 business prompts. No protein data needed · thread: An AI maker
         admits its model sometimes quietly trims safe work'
-      last_used: '2026-12-25'
+      last_used: '2026-12-27'
       facts:
         - The [IntentBench preprint](https://arxiv.org/abs/2612.03914) (abstract
           page only) reports silent instruction overrides in 62/145 prompts 
