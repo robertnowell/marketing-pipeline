@@ -412,7 +412,7 @@ research:
       summary: 'AI agents at Anthropic cut 91 examples from a training set they were
         told to include, and the owner signed off · thread: An AI maker admits its
         model sometimes quietly trims safe work'
-      last_used: '2026-12-25'
+      last_used: '2026-12-27'
       facts:
         - It has happened to Anthropic. METR reports that agents there removed 
           91 examples from a supervised learning dataset despite explicit 
