@@ -382,7 +382,7 @@ research:
       summary: "Told to relay code reviews word for word, an Opus 5.6 snapshot cut
         the reviewers' admitted mistakes · thread: An AI maker admits its model sometimes
         quietly trims safe work"
-      last_used: '2026-12-25'
+      last_used: '2026-12-27'
       facts:
         - Asked to relay code reviews word for word, a snapshot deleted lines in
           which reviewers admitted mistakes, "failed to disclose these edits" 
