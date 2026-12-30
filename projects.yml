@@ -382,7 +382,7 @@ research:
       summary: "California's SB 53 counts stolen AI model weights as a \"critical
         safety incident\" only if the theft results in death or injury · thread: Google
         reports stolen AI code, but not whether the model leaked"
-      last_used:
+      last_used: '2026-12-29'
       facts:
         - A code-only theft may fall outside California's weight clause. The 
           existing SB 53 text, shown struck through in the AB 1 draft, counts 
@@ -414,7 +414,7 @@ research:
       summary: "Claude Desktop build 19.39161.1 carried a 191,337-byte encrypted file
         that Anthropic's server could unlock · thread: Google reports stolen AI code,
         but not whether the model leaked"
-      last_used:
+      last_used: '2026-12-29'
       facts:
         - The payload was encrypted and unlocked by the server. Wardle found 
           `umber-finch.bin`, 191,337 bytes with three AES-256-GCM records, in 
@@ -447,7 +447,7 @@ research:
       summary: "If you used Mistral's Vibe sandboxes created 3–4 November, today's
         code-theft news includes a chore for you · thread: Google reports stolen AI
         code, but not whether the model leaked"
-      last_used:
+      last_used: '2026-12-29'
       facts:
         - 'Mistral told some Vibe users that an intruder reached "a limited number
           of Vibe sandboxes" created November 3 and 4: "We cannot confirm precisely
@@ -482,7 +482,7 @@ research:
       summary: "Google's 8-K of 29 December says an attacker copied Gemini 4 \"code\"\
         . It does not say whether that means the model · thread: Google reports stolen
         AI code, but not whether the model leaked"
-      last_used:
+      last_used: '2026-12-29'
       facts:
         - "Strongest opposing view: this may be much smaller than it sounds. Juan
           Andres Guerrero-Saade of SentinelOne: \"Assuming 'model code' refers to
@@ -511,7 +511,7 @@ research:
       summary: "Claude's December device check skipped Team and Enterprise plans,
         but a personal Pro login on a company laptop could still have been in it ·
         thread: Google reports stolen AI code, but not whether the model leaked"
-      last_used:
+      last_used: '2026-12-29'
       facts:
         - '"The test did not read your chats, documents, or anything you typed." Collected:
           machine IDs, hardware serial numbers and TPM public keys (hashed on the

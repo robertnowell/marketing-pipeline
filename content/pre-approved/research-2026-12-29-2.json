@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-29-2",
+  "date": "2026-12-29",
+  "project": "research",
+  "angle": "2026-12-29-claude-desktop-build-19-39161-1-carried",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Anthropic's Claude Desktop app shipped encrypted code that only a server grant could unlock. The release notes don't mention it.\n\nSecurity researcher Wardle found the 191,337-byte file in build 19.39161.1.\n\nI'd want notice before any app on my machine does that."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-29-5",
+  "date": "2026-12-29",
+  "project": "research",
+  "angle": "2026-12-29-claude-s-december-device-check-skipped-t",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Anthropic's Claude device check skipped Team and Enterprise plans, but a personal Pro login in the desktop app on a work laptop was still in scope. The December 15 to 27 test collected hashed hardware serial numbers and managed-device status. I'd update that app."
+    }
+  ]
+}

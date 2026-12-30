@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-29-1",
+  "date": "2026-12-29",
+  "project": "research",
+  "angle": "2026-12-29-california-s-sb-53-counts-stolen-ai-mode",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Stealing an AI model's weights (the trained model itself) counts under California's SB 53 safety law if it \"results in death or bodily injury\". The EU's AI Code of Practice asks for a report within five days of a serious breach, weight theft included. Don't assume one covers the other."
+    }
+  ]
+}
