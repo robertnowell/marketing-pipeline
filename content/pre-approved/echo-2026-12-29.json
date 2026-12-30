@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-29",
+  "date": "2026-12-29",
+  "project": "echo",
+  "angle": "echo:2026-12-29:subagents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Yeah. I think I understand why AI labs are so excited about agent swarms.",
+      "quote": {
+        "uri": "at://did:plc:sxywkdxliruthtz3j4nqqpd2/app.bsky.feed.post/3n5sds26txt2p",
+        "cid": "bafyreidfdmfzlfjpydpyxedj535r3wp47gsxgzhtvqvqzkprk4wacreqny"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to apenwarr.ca"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "subagents",
+    "topic_growth": 1.24,
+    "trend_score": 1.22,
+    "source_uri": "at://did:plc:sxywkdxliruthtz3j4nqqpd2/app.bsky.feed.post/3n5sds26txt2p",
+    "source_url": "https://bsky.app/profile/niri.pet/post/3n5sds26txt2p",
+    "source_author": "niri.pet",
+    "source_engagement": 110,
+    "reply_url": "https://bsky.app/profile/apenwarr.ca/post/3n5stngegqk2b",
+    "reply_author": "apenwarr.ca",
+    "reply_likes": 15,
+    "judge_reason": "The wry remark about why labs like agent swarms reads clearly above the post about spawning subagents."
+  }
+}
