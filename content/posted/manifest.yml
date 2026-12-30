@@ -10449,3 +10449,39 @@
   angle: 2026-12-25-fang-wu-says-opus-cut-protein-sequences
   source_id: ''
   posted_at: '2026-12-27'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5uzj6fahu22
+  angle: echo:2026-12-29:subagents
+  source_id: echo-2026-12-29
+  posted_at: '2026-12-30'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5uzjbsztc2k
+  angle: 2026-12-29-california-s-sb-53-counts-stolen-ai-mode
+  source_id: research-2026-12-29-1
+  posted_at: '2026-12-30'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5uzjeh6ep2v
+  angle: 2026-12-29-claude-desktop-build-19-39161-1-carried
+  source_id: research-2026-12-29-2
+  posted_at: '2026-12-30'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5uzjhfrw422
+  angle: 2026-12-29-if-you-used-mistral-s-vibe-sandboxes-cre
+  source_id: research-2026-12-29-3
+  posted_at: '2026-12-30'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5uzjjzhwn2e
+  angle: 2026-12-29-google-s-8-k-of-29-december-says-an-atta
+  source_id: research-2026-12-29-4
+  posted_at: '2026-12-30'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5uzjmpnjl2z
+  angle: 2026-12-29-claude-s-december-device-check-skipped-t
+  source_id: research-2026-12-29-5
+  posted_at: '2026-12-30'
