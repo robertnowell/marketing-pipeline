@@ -353,190 +353,182 @@ research:
   channels:
     - bluesky
   facts:
-    - 'Independent reports and the opposing view — - Reuters, via NBC News [2]: https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960'
-    - 'Context: Mistral, the incident with a customer action — Mistral told some Vibe
-      users that an intruder reached "a limited number of Vibe sandboxes" created
-      November 3 and 4: "We cannot confirm precisely what data was present in each
-      sandbox or what was actually copied." [2] https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
-      .'
-    - 'Disputed and unknown — - Disputed: how serious it is, which turns on what "code"
-      means.'
-    - Thesis — Google judged this serious enough to file under the SEC's 
-      material-incident item, yet neither filing nor blog says whether "code" 
-      includes weights, the one fact that separates a source-code leak from the 
-      loss of a model.
-    - 'Independent reports and the opposing views — - CyberInsider, Dec 28 and 29
-      [2]: https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/
-      ; https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/'
-    - 'Disputed and unknown — - Disputed: whether it is spyware (Kobeissi vs.'
-    - "Thesis — The deeper problem is not the list of device attributes but the delivery:
-      encrypted code shipped in the app and switched on by a server-held key, absent
-      from the changelogs, and by Anthropic's own account able to reach data it did
-      not collect."
+    - How weak these algorithms really are cannot be answered from public 
+      evidence. - The list. A joint statement by ODNI, ONCD, NSA, CISA and NIST 
+      puts DSA, deprecated Diffie-Hellman groups, pairing-based cryptography and
+      prime-field elliptic curves other than P-384 or P-521 (P-256 and Ed25519 
+      are named) on an accelerated migration timeline.
+    - ([statement](https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography))
+      - The dates. NIST's pages, updated the same day, mark P-256 and Ed25519 
+      deprecated now and disallowed for signing and new keys after 31 December 
+      2027.
+    - NIST's October report had scheduled quantum-vulnerable public-key 
+      cryptography for deprecation after 2030 and disallowance after 2035.
+    - ([NIST 
+      news](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition),
+      [IR 8547](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf)) - 
+      The evidence. The government cites discoveries by US frontier labs and 
+      publishes none of them.
+    - The public elliptic-curve papers we read say they give no practical attack
+      at 256 bits.
+    - ([Bochum 
+      paper](https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/main/subexponential-ecdl.pdf))
+      - Your stack. GitHub App tokens require RS256, Cloudflare's agent-identity
+      check supports only Ed25519, Discord signs with Ed25519, and Anthropic's 
+      workload identity federation lists RSA and ECDSA only.
     - This thread comes from the operator's own multi-source deep-research 
-      report '2026-12-29-gemini-code-theft-umber-finch' dated 2026-12-29, and 
-      from a simulated review round where 10 agent-written posts were ranked by 
-      votes.
+      report '2026-12-30-nsa-ai-cryptanalysis-pqc' dated 2026-12-30, and from a 
+      simulated review round where 10 agent-written posts were ranked by votes.
   angles:
-    - id: 2026-12-29-california-s-sb-53-counts-stolen-ai-mode
-      summary: "California's SB 53 counts stolen AI model weights as a \"critical
-        safety incident\" only if the theft results in death or injury · thread: Google
-        reports stolen AI code, but not whether the model leaked"
-      last_used: '2026-12-29'
+    - id: 2026-12-30-chrome-s-p-256-cutoff-is-15-march-2027-a
+      summary: "Chrome's P-256 cutoff is 15 March 2027, and it targets the certificate
+        authority's key above yours · thread: US warns AI threatens everyday encryption,
+        though no public attack works"
+      last_used:
       facts:
-        - A code-only theft may fall outside California's weight clause. The 
-          existing SB 53 text, shown struck through in the AB 1 draft, counts 
-          unauthorized exfiltration of weights that "results in death or bodily 
-          injury".
-        - The EU Code of Practice, Measure 9.3, asks for reporting within five 
-          days of a serious cybersecurity breach including weight exfiltration.
-        - '"First publicly known" is narrower than the headline. The attributed quote
-          comes from one named expert, Isaac Evans of Semgrep: "the first publicly
-          known occurrence of code theft from a leading AI company".'
-        - '"The test did not read your chats, documents, or anything you typed." Collected:
-          machine IDs, hardware serial numbers and TPM public keys (hashed on the
-          device, except an app-created public key hashed before storage); hardware
-          models; OS version, disk encryption and antivirus status; connection type
-          and VPN or proxy use; time zone, language and country; remote-access or
-          managed-device status; and…'
-        - Google judged this serious enough to file under the SEC's 
-          material-incident item, yet neither filing nor blog says whether 
-          "code" includes weights, the one fact that separates a source-code 
-          leak from the loss of a model.
-        - Google "cannot rule out" that Carbon without external mitigations 
-          reaches Cyber Uplift Level 1, one of its Critical Capability Levels 
-          (same report, p.4).
+        - A P-256 leaf key alone keeps working, and locally trusted private PKIs
+          are not blocked.
+        - 'Before 15 March 2027: clear P-256 CA keys from public certificate chains.'
+        - Chrome will block chains to its root store that contain a P-256 CA 
+          key.
+        - 'This month: inventory SSH and deploy keys, commit and package signing,
+          OAuth client keys, JWT `alg` values (ES256 and EdDSA are both affected),
+          webhook and bot signatures, DSA and pairing dependencies.'
+        - openssl s_client -connect example.com:443 -tls1_3 </dev/null 2>&1 | 
+          grep 'Negotiated TLS1.3 group'
+        - '[Cybersecurity Dive](https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/)
+          [Tier 2], on the 2 December warning: Rob Joyce said, "This is a strategic
+          call to arms.'
       provenance:
-        post_id: p_beffd9126d54
-        round_id: ai_news:2026-12-29
-        report_label: 2026-12-29-gemini-code-theft-umber-finch
-    - id: 2026-12-29-claude-desktop-build-19-39161-1-carried
-      summary: "Claude Desktop build 19.39161.1 carried a 191,337-byte encrypted file
-        that Anthropic's server could unlock · thread: Google reports stolen AI code,
-        but not whether the model leaked"
-      last_used: '2026-12-29'
+        post_id: p_774a8d9dca55
+        round_id: ai_news:2026-12-30
+        report_label: 2026-12-30-nsa-ai-cryptanalysis-pqc
+    - id: 2026-12-30-a-new-elliptic-curve-paper-estimates-its
+      summary: 'A new elliptic-curve paper estimates its method wins once log2 of
+        the key size reaches about 10^15. For P-256, that figure is 8 · thread: US
+        warns AI threatens everyday encryption, though no public attack works'
+      last_used:
       facts:
-        - The payload was encrypted and unlocked by the server. Wardle found 
-          `umber-finch.bin`, 191,337 bytes with three AES-256-GCM records, in 
-          build 19.39161.1, decryptable only with a server-issued grant, and 
-          none in 20.3155.2.
-        - The release notes do not tell you this happened. Neither changelog 
-          page read mentions the test or its removal; the entry for v20.3155.2 
-          (Dec 28) says only that it is "an update to 20.3155.1".
-        - Based on what I could verify on macOS, I wouldn't," and Anthropic's 
-          fraud explanation is plausible.
-        - '"The test did not read your chats, documents, or anything you typed." Collected:
-          machine IDs, hardware serial numbers and TPM public keys (hashed on the
-          device, except an app-created public key hashed before storage); hardware
-          models; OS version, disk encryption and antivirus status; connection type
-          and VPN or proxy use; time zone, language and country; remote-access or
-          managed-device status; and…'
-        - "Anthropic's own apology goes further than its statement. Osmani, as quoted
-          by press: \"I feel it was overzealous in what was being collected\" and
-          \"That wasn't okay at all, whatever our reasons were.\" Anthropic pledges
-          more transparency in future tests and does not say it will stop running
-          them or give advance notice."
-        - The security section of that framework is written around weights and 
-          "model parameters". In pages 1-10 and 12-13 no commitment specifically
-          about code was seen; other pages were not checked.
+        - "Bochum/MPI-SP: \"For curves such as P-256 and Ed25519, our analysis therefore
+          gives no improvement over Pollard's rho algorithm, which takes roughly 2^128
+          group operations.\" Also conditional on an OpenAI theorem still under external
+          review."
+        - Unchained reported on 30 December that Antonio Sanso's group claims to
+          beat Pollard's rho "comfortably" on P-521 and narrowly on P-384, with 
+          no cost figure or proof published. [Tier 3] 
+          ([article](https://unchainedcrypto.com/ethereum-cryptographer-claims-attack-on-curve-in-bitcoins-quantum-upgrade-plans/))
+        - The public record does not support urgency at this level for 256-bit 
+          curves. The authors of the Bochum paper say their own result gives 
+          P-256 and Ed25519 no improvement.
+        - X25519. The follow-up's wording ("Prime Field Elliptic Curves other 
+          than P-384 or P-521") would seem to cover it, but neither the 
+          statement nor NIST's table names it.
+        - "Zhang: \"As of this version, no part of the work has been both checked
+          and understood by a human.\" ([paper](https://hexagonmath.org/2612.02490v1))
+          Scott Aaronson reports Zhang's loose estimate of about 2^151 operations
+          against 2^128 for Pollard's rho."
+        - 'The NSA advisory lists six actions: inventory cryptography; move to TLS
+          1.3, enable post-quantum where available and remove weaker curves and old
+          DH groups; stand up post-quantum certificate authorities; reissue certificates
+          and re-sign software; update products and "not leave non-PQC defaults in
+          place"; isolate and monitor what cannot be upgraded.'
       provenance:
-        post_id: p_54a70afeb4ad
-        round_id: ai_news:2026-12-29
-        report_label: 2026-12-29-gemini-code-theft-umber-finch
-    - id: 2026-12-29-if-you-used-mistral-s-vibe-sandboxes-cre
-      summary: "If you used Mistral's Vibe sandboxes created 3–4 November, today's
-        code-theft news includes a chore for you · thread: Google reports stolen AI
-        code, but not whether the model leaked"
-      last_used: '2026-12-29'
+        post_id: p_7b90661f25a8
+        round_id: ai_news:2026-12-30
+        report_label: 2026-12-30-nsa-ai-cryptanalysis-pqc
+    - id: 2026-12-30-an-ml-dsa-65-signature-is-about-4-412-ch
+      summary: 'An ML-DSA-65 signature is about 4,412 characters in a token, more
+        than a 4,096-byte browser cookie holds · thread: US warns AI threatens everyday
+        encryption, though no public attack works'
+      last_used:
       facts:
-        - 'Mistral told some Vibe users that an intruder reached "a limited number
-          of Vibe sandboxes" created November 3 and 4: "We cannot confirm precisely
-          what data was present in each sandbox or what was actually copied." [2]
-          https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
-          .'
-        - GitHub source, uploaded files, session history and API keys or tokens 
-          were possibly exposed [3] 
-          https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/
-          .
-        - What Google says. An attacker exploited "a vulnerability involving an 
-          employee credential" and obtained copies of code from versions of the 
-          two models, held in a standalone cloud testing environment.
-        - Older advisory guidance (WP29 Opinion 9/2014, §7.4) says linking 
-          accounts to devices for access control is not "strictly necessary" and
-          needs consent [1] 
-          https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp224_en.pdf
-          .
-        - Google judged this serious enough to file under the SEC's 
-          material-incident item, yet neither filing nor blog says whether 
-          "code" includes weights, the one fact that separates a source-code 
-          leak from the loss of a model.
-        - "A file on disk proves less than you think, and the accounts conflict. Anthropic's
-          FAQ: the \"Umber Finch\" file was created \"when it asked our servers for
-          permission to run the check, before collecting anything\" and does not show
-          data was collected."
+        - By our arithmetic an ML-DSA-65 signature alone is about 4,412 
+          base64url characters. [Tier 1]
+        - Your stack. GitHub App tokens require RS256, Cloudflare's 
+          agent-identity check supports only Ed25519, Discord signs with 
+          Ed25519, and Anthropic's workload identity federation lists RSA and 
+          ECDSA only.
+        - "Bochum/MPI-SP: \"For curves such as P-256 and Ed25519, our analysis therefore
+          gives no improvement over Pollard's rho algorithm, which takes roughly 2^128
+          group operations.\" Also conditional on an OpenAI theorem still under external
+          review."
+        - The [MCP authorization 
+          spec](https://modelcontextprotocol.io/specification/latest/basic/authorization)
+          (2026-07-28) core requires no algorithm in the text we read; its 
+          experimental DPoP extension says implementations SHOULD support 
+          algorithms "such as ES256". 
+          [A2A](https://a2a-protocol.org/latest/specification/) agent cards use 
+          JWS with ES256 and RS256 as examples.
+        - ML-DSA signatures are 2,420 bytes (ML-DSA-44), 3,309 (65) and 4,627 
+          (87).
+        - NIST's recommended post-quantum defaults are ML-KEM-768 and ML-DSA-65.
       provenance:
-        post_id: p_4438e972601b
-        round_id: ai_news:2026-12-29
-        report_label: 2026-12-29-gemini-code-theft-umber-finch
-    - id: 2026-12-29-google-s-8-k-of-29-december-says-an-atta
-      summary: "Google's 8-K of 29 December says an attacker copied Gemini 4 \"code\"\
-        . It does not say whether that means the model · thread: Google reports stolen
-        AI code, but not whether the model leaked"
-      last_used: '2026-12-29'
+        post_id: p_1fc3b87390d3
+        round_id: ai_news:2026-12-30
+        report_label: 2026-12-30-nsa-ai-cryptanalysis-pqc
+    - id: 2026-12-30-openssh-10-7-made-ssh-keygen-produce-p-3
+      summary: 'OpenSSH 10.7 made ssh-keygen produce P-384 keys instead of Ed25519
+        on 28 December · thread: US warns AI threatens everyday encryption, though
+        no public attack works'
+      last_used:
       facts:
-        - "Strongest opposing view: this may be much smaller than it sounds. Juan
-          Andres Guerrero-Saade of SentinelOne: \"Assuming 'model code' refers to
-          their inferencing stack or surrounding systems, this isn't all that worrying.\"\
-          \ The same person added that if it means weights, \"that's a different level
-          of concern altogether\" (NBC)."
-        - What Google says. An attacker exploited "a vulnerability involving an 
-          employee credential" and obtained copies of code from versions of the 
-          two models, held in a standalone cloud testing environment.
-        - Google judged this serious enough to file under the SEC's 
-          material-incident item, yet neither filing nor blog says whether 
-          "code" includes weights, the one fact that separates a source-code 
-          leak from the loss of a model.
-        - It is an SEC material-incident filing. The 8-K uses Item 1.05, 
-          "Material Cybersecurity Incidents"; the earliest event date is 
-          December 24.
-        - Neither document says whether the copied "code from versions of" 
-          Gemini 4 Hydrogen and Carbon includes model weights.
-        - Google reported the theft to the SEC under 8-K Item 1.05, "Material 
-          Cybersecurity Incidents", not only in a blog post.
+        - OpenSSH 10.7 (28 December) makes `ssh-keygen` produce ECDSA P-384 
+          instead of Ed25519, prefers the post-quantum hybrid signatures 
+          `ssh-mldsa44-ed25519` and `ssh-mldsa87-p384`, and ranks P-384 and 
+          P-521 ahead of curve25519 among non-post-quantum key exchanges. [Tier 
+          1] ([release notes](https://www.openssh.org/txt/release-10.7))
+        - GitHub staff said on 4 December that ML-DSA SSH authentication and 
+          signing have [not shipped, with no 
+          timeline](https://github.com/orgs/community/discussions/214623).
+        - The [Ethereum 
+          Foundation](https://blog.ethereum.org/2026/12/06/bn254-security-warning)
+          said on 6 December that the BN254 pairing curve "should now be treated
+          as insecure, including against classical, non-quantum attackers", and 
+          that Ethereum L1 is not at risk.
+        - Your stack. GitHub App tokens require RS256, Cloudflare's 
+          agent-identity check supports only Ed25519, Discord signs with 
+          Ed25519, and Anthropic's workload identity federation lists RSA and 
+          ECDSA only.
+        - The list. A joint statement by ODNI, ONCD, NSA, CISA and NIST puts 
+          DSA, deprecated Diffie-Hellman groups, pairing-based cryptography and 
+          prime-field elliptic curves other than P-384 or P-521 (P-256 and 
+          Ed25519 are named) on an accelerated migration timeline.
+        - They are not publishing methods, and both aim to finish their own 
+          migration in the first half of 2027. [Tier 1] 
+          ([statement](https://www.anthropic.com/news/joint-statement-cryptography))
       provenance:
-        post_id: p_f0a24c131a89
-        round_id: ai_news:2026-12-29
-        report_label: 2026-12-29-gemini-code-theft-umber-finch
-    - id: 2026-12-29-claude-s-december-device-check-skipped-t
-      summary: "Claude's December device check skipped Team and Enterprise plans,
-        but a personal Pro login on a company laptop could still have been in it ·
-        thread: Google reports stolen AI code, but not whether the model leaked"
-      last_used: '2026-12-29'
+        post_id: p_78a5301ed624
+        round_id: ai_news:2026-12-30
+        report_label: 2026-12-30-nsa-ai-cryptanalysis-pqc
+    - id: 2026-12-30-the-30-december-encryption-warning-cites
+      summary: 'The 30 December encryption warning cites AI lab discoveries and publishes
+        none of them · thread: US warns AI threatens everyday encryption, though no
+        public attack works'
+      last_used:
       facts:
-        - '"The test did not read your chats, documents, or anything you typed." Collected:
-          machine IDs, hardware serial numbers and TPM public keys (hashed on the
-          device, except an app-created public key hashed before storage); hardware
-          models; OS version, disk encryption and antivirus status; connection type
-          and VPN or proxy use; time zone, language and country; remote-access or
-          managed-device status; and…'
-        - The test ran December 15 to 27 on fewer than 10% of Free, Pro, Max and
-          Ultra accounts.
-        - You need a minimum version, and some users must update by hand. 
-          20.3155.2 (stable), 20.9373.0+ (latest), 19.39161.8+ (staggered).
-        - Scope is narrow, with one trap. Under 10% of Free, Pro, Max and Ultra 
-          accounts using Desktop; not Team, Enterprise, API, Claude for 
-          Government, third-party deployments or Claude Code in the terminal.
-        - Versions 20.3155.2 (stable), 20.9373.0+ (latest) or 19.39161.8+ 
-          (staggered) remove the inactive code.
-        - "Anthropic's own apology goes further than its statement. Osmani, as quoted
-          by press: \"I feel it was overzealous in what was being collected\" and
-          \"That wasn't okay at all, whatever our reasons were.\" Anthropic pledges
-          more transparency in future tests and does not say it will stop running
-          them or give advance notice."
+        - "The statement's core sentence: \"mathematical discoveries by U.S. frontier
+          SI labs have revealed novel findings that pose a risk to some traditional
+          public key cryptography.\""
+        - The public record does not support urgency at this level for 256-bit 
+          curves. The authors of the Bochum paper say their own result gives 
+          P-256 and Ed25519 no improvement.
+        - "Bochum/MPI-SP: \"For curves such as P-256 and Ed25519, our analysis therefore
+          gives no improvement over Pollard's rho algorithm, which takes roughly 2^128
+          group operations.\" Also conditional on an OpenAI theorem still under external
+          review."
+        - '[Nextgov/FCW](https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/)
+          [Tier 2]: an official called it "a fairly low-resource attack comparatively",
+          and officials said they remain confident in P-384 and P-521.'
+        - What weighs against it. BSI also advises replacing 256-bit curves 
+          soon, because if the results are confirmed and optimized, 256-bit and 
+          384-bit curves could fall below its 120-bit target.
+        - Germany's BSI says the publications create no acute threat on current 
+          assessment and are not yet scientifically validated 
+          ([notice](https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html)).
       provenance:
-        post_id: p_d4a333bf759e
-        round_id: ai_news:2026-12-29
-        report_label: 2026-12-29-gemini-code-theft-umber-finch
+        post_id: p_f721a24fe301
+        round_id: ai_news:2026-12-30
+        report_label: 2026-12-30-nsa-ai-cryptanalysis-pqc
   cover_image: 
-    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-29-google-reports-stolen-ai-code-but-not-wh.png
+    https://raw.githubusercontent.com/robertnowell/marketing-pipeline/main/content/covers/2026-12-30-us-warns-ai-threatens-everyday-encryptio.png
   public_sources: true
