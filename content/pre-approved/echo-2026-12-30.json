@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-30",
+  "date": "2026-12-30",
+  "project": "echo",
+  "angle": "echo:2026-12-30:ai-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "well, the HR departments have been using automated response stuff for sometime so it’s just gonna be a bunch of bots going back-and-forth",
+      "quote": {
+        "uri": "at://did:plc:gjqmj6z7sboffvvduvqd7oam/app.bsky.feed.post/3n5vgo7enrs2l",
+        "cid": "bafyreidgiakqgpjc5vgzglr5kmisvtkd2lb3zvmzztvngzwkynwbon5h6q"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to profusional.bsky.social"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "AI agents",
+    "topic_growth": 1.03,
+    "trend_score": 4.91,
+    "source_uri": "at://did:plc:gjqmj6z7sboffvvduvqd7oam/app.bsky.feed.post/3n5vgo7enrs2l",
+    "source_url": "https://bsky.app/profile/quantian.bsky.social/post/3n5vgo7enrs2l",
+    "source_author": "quantian.bsky.social",
+    "source_engagement": 355,
+    "reply_url": "https://bsky.app/profile/profusional.bsky.social/post/3n5vgqsrxqs2u",
+    "reply_author": "profusional.bsky.social",
+    "reply_likes": 67,
+    "judge_reason": "Agents mass-sending cold emails is real agent behaviour, and the bots-replying-to-bots observation reads on its own."
+  }
+}
