@@ -10485,3 +10485,39 @@
   angle: 2026-12-29-claude-s-december-device-check-skipped-t
   source_id: research-2026-12-29-5
   posted_at: '2026-12-30'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5xjypdjb42i
+  angle: echo:2026-12-30:ai-agents
+  source_id: echo-2026-12-30
+  posted_at: '2026-12-31'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5xjyrmozd2n
+  angle: 2026-12-30-chrome-s-p-256-cutoff-is-15-march-2027-a
+  source_id: research-2026-12-30-1
+  posted_at: '2026-12-31'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5xjytfanh2k
+  angle: 2026-12-30-a-new-elliptic-curve-paper-estimates-its
+  source_id: research-2026-12-30-2
+  posted_at: '2026-12-31'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5xjyv6nro2v
+  angle: 2026-12-30-an-ml-dsa-65-signature-is-about-4-412-ch
+  source_id: research-2026-12-30-3
+  posted_at: '2026-12-31'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5xjyxaqss2u
+  angle: 2026-12-30-openssh-10-7-made-ssh-keygen-produce-p-3
+  source_id: research-2026-12-30-4
+  posted_at: '2026-12-31'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n5xjyyzxgj22
+  angle: 2026-12-30-the-30-december-encryption-warning-cites
+  source_id: research-2026-12-30-5
+  posted_at: '2026-12-31'
