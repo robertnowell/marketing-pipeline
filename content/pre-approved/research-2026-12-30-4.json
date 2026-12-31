@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-30-4",
+  "date": "2026-12-30",
+  "project": "research",
+  "angle": "2026-12-30-openssh-10-7-made-ssh-keygen-produce-p-3",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "OpenSSH 10.7, released 28 December, makes ssh-keygen produce ECDSA P-384 keys, not Ed25519. NIST now marks Ed25519 deprecated, with no new keys after 31 December 2027. I'd check what your stack assumes.\nhttps://www.openssh.org/txt/release-10.7"
+    }
+  ]
+}

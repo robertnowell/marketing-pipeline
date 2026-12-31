@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-30-1",
+  "date": "2026-12-30",
+  "project": "research",
+  "angle": "2026-12-30-chrome-s-p-256-cutoff-is-15-march-2027-a",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Your site's own P-256 certificate key keeps working. One held by a certificate authority above it is the problem: Chrome will block chains to its root store that contain it. Clear those from public chains before 15 March 2027. Check the whole chain, not just your cert."
+    }
+  ]
+}

@@ -384,7 +384,7 @@ research:
       summary: "Chrome's P-256 cutoff is 15 March 2027, and it targets the certificate
         authority's key above yours · thread: US warns AI threatens everyday encryption,
         though no public attack works"
-      last_used:
+      last_used: '2026-12-30'
       facts:
         - A P-256 leaf key alone keeps working, and locally trusted private PKIs
           are not blocked.
@@ -407,7 +407,7 @@ research:
       summary: 'A new elliptic-curve paper estimates its method wins once log2 of
         the key size reaches about 10^15. For P-256, that figure is 8 · thread: US
         warns AI threatens everyday encryption, though no public attack works'
-      last_used:
+      last_used: '2026-12-30'
       facts:
         - "Bochum/MPI-SP: \"For curves such as P-256 and Ed25519, our analysis therefore
           gives no improvement over Pollard's rho algorithm, which takes roughly 2^128
@@ -440,7 +440,7 @@ research:
       summary: 'An ML-DSA-65 signature is about 4,412 characters in a token, more
         than a 4,096-byte browser cookie holds · thread: US warns AI threatens everyday
         encryption, though no public attack works'
-      last_used:
+      last_used: '2026-12-30'
       facts:
         - By our arithmetic an ML-DSA-65 signature alone is about 4,412 
           base64url characters. [Tier 1]
@@ -470,7 +470,7 @@ research:
       summary: 'OpenSSH 10.7 made ssh-keygen produce P-384 keys instead of Ed25519
         on 28 December · thread: US warns AI threatens everyday encryption, though
         no public attack works'
-      last_used:
+      last_used: '2026-12-30'
       facts:
         - OpenSSH 10.7 (28 December) makes `ssh-keygen` produce ECDSA P-384 
           instead of Ed25519, prefers the post-quantum hybrid signatures 
@@ -504,7 +504,7 @@ research:
       summary: 'The 30 December encryption warning cites AI lab discoveries and publishes
         none of them · thread: US warns AI threatens everyday encryption, though no
         public attack works'
-      last_used:
+      last_used: '2026-12-30'
       facts:
         - "The statement's core sentence: \"mathematical discoveries by U.S. frontier
           SI labs have revealed novel findings that pose a risk to some traditional

@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-30-3",
+  "date": "2026-12-30",
+  "project": "research",
+  "angle": "2026-12-30-an-ml-dsa-65-signature-is-about-4-412-ch",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "A post-quantum signature alone adds about 4,412 characters to a login token, by our arithmetic. That's ML-DSA-65, the default recommended by NIST, the US standards agency. If your tokens ride in cookies or headers, I'd test size limits early."
+    }
+  ]
+}

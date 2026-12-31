@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-30-5",
+  "date": "2026-12-30",
+  "project": "research",
+  "angle": "2026-12-30-the-30-december-encryption-warning-cites",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "US security agencies say AI labs made math discoveries that threaten some encryption, and publish none of them. One key type on their list, Ed25519, is what Discord signs with. Germany's cyber agency BSI sees no acute threat but advises replacing 256-bit curves soon. Plan the swap, skip the panic."
+    }
+  ]
+}

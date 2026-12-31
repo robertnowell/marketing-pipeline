@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-30-2",
+  "date": "2026-12-30",
+  "project": "research",
+  "angle": "2026-12-30-a-new-elliptic-curve-paper-estimates-its",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "NIST now marks P-256 and Ed25519, two widely used signing standards, as deprecated. Yet Bochum/MPI-SP researchers say their new elliptic-curve analysis gives no improvement against either. Signing with them is disallowed after 31 December 2027. Plan the swap, skip the panic."
+    }
+  ]
+}
