@@ -10521,3 +10521,39 @@
   angle: 2026-12-30-the-30-december-encryption-warning-cites
   source_id: research-2026-12-30-5
   posted_at: '2026-12-31'
+- project: echo
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n622i63ycx2v
+  angle: echo:2026-12-31:ai-agents
+  source_id: echo-2026-12-31
+  posted_at: '2027-01-01'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n622iae3sc2k
+  angle: 2026-12-31-on-grok-5-a-prompt-that-reaches-256-000
+  source_id: research-2026-12-31-1
+  posted_at: '2027-01-01'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n622icas6k2k
+  angle: 2026-12-31-turning-on-zero-data-retention-for-grok
+  source_id: research-2026-12-31-2
+  posted_at: '2027-01-01'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n622ie6eua25
+  angle: 2026-12-31-grok-5-got-48-5-on-a-closed-book-knowled
+  source_id: research-2026-12-31-3
+  posted_at: '2027-01-01'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n622ig5kvq2l
+  angle: 2026-12-31-grok-4-7-defaulted-to-high-reasoning-eff
+  source_id: research-2026-12-31-4
+  posted_at: '2027-01-01'
+- project: research
+  channel: bluesky
+  url: https://bsky.app/profile/palo-alto-eng.bsky.social/post/3n622ihwze62k
+  angle: 2026-12-31-spacexsi-s-enterprise-terms-updated-27-o
+  source_id: research-2026-12-31-5
+  posted_at: '2027-01-01'
