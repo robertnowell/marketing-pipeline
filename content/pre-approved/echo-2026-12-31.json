@@ -1,0 +1,41 @@
+{
+  "id": "echo-2026-12-31",
+  "date": "2026-12-31",
+  "project": "echo",
+  "angle": "echo:2026-12-31:ai-agents",
+  "requires": [
+    "quote",
+    "thread",
+    "pace"
+  ],
+  "per_run": 3,
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "As a certified pedant, I have to point out that this is much more of a tarpit than a honeypot, but yeah.",
+      "quote": {
+        "uri": "at://did:plc:pnx2fjuannbdpy3337ggthpp/app.bsky.feed.post/3n5ykppwnvs25",
+        "cid": "bafyreig4etseqoyeznhavwx4ydpixcjda5s2vol6i7ljh36dxytnrojism"
+      }
+    },
+    {
+      "channel": "bluesky",
+      "reply_to": "previous",
+      "text": "credit to cursed.monster"
+    }
+  ],
+  "echo": {
+    "credit": "reply",
+    "topic": "AI agents",
+    "topic_growth": 0.79,
+    "trend_score": 20.65,
+    "source_uri": "at://did:plc:pnx2fjuannbdpy3337ggthpp/app.bsky.feed.post/3n5ykppwnvs25",
+    "source_url": "https://bsky.app/profile/peark.es/post/3n5ykppwnvs25",
+    "source_author": "peark.es",
+    "source_engagement": 1053,
+    "reply_url": "https://bsky.app/profile/cursed.monster/post/3n5yo7d2tsc2y",
+    "reply_author": "cursed.monster",
+    "reply_likes": 77,
+    "judge_reason": "The tarpit-versus-honeypot correction reads clearly against a source about trapping scanning agents and burning their tokens."
+  }
+}
