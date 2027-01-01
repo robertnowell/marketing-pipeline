@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-31-2",
+  "date": "2026-12-31",
+  "project": "research",
+  "angle": "2026-12-31-turning-on-zero-data-retention-for-grok",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Zero data retention on the API for Grok, SpaceXSI's AI model, switches off Batch, Files, Collections and the stateful Responses API for your whole team, its security FAQ says. Check your calls before promising it to customers.\nhttps://docs.grok.com/developers/faq/security"
+    }
+  ]
+}

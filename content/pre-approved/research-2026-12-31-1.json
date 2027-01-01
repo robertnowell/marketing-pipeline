@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-31-1",
+  "date": "2026-12-31",
+  "project": "research",
+  "angle": "2026-12-31-on-grok-5-a-prompt-that-reaches-256-000",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "On Grok 5, SpaceXSI's AI model, a prompt that reaches 256k tokens doubles the price of the whole request, not just the part past the line. Beta input goes from $1 to $2, output from $3 to $6. I'd cap agent context below it.\n\nhttps://docs.grok.com/developers/grok-5-beta"
+    }
+  ]
+}

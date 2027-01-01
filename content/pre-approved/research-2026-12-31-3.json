@@ -1,0 +1,12 @@
+{
+  "id": "research-2026-12-31-3",
+  "date": "2026-12-31",
+  "project": "research",
+  "angle": "2026-12-31-grok-5-got-48-5-on-a-closed-book-knowled",
+  "posts": [
+    {
+      "channel": "bluesky",
+      "text": "Grok 5, SpaceXSI's new AI model, makes things up less than Claude Opus 5.6 but knows less. Artificial Analysis, a model benchmarker: non-hallucination 93.9% vs 69.1%, accuracy 48.5% vs 76.2%. I'd try it where a bad guess costs most.\nhttps://artificialanalysis.ai/models/grok-5"
+    }
+  ]
+}

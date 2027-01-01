@@ -373,7 +373,7 @@ research:
       summary: "On Grok 5, a prompt that reaches 256,000 tokens doubles the price
         of the whole request, not the part over the line · thread: A new AI model's
         cheap price tag doesn't mean cheaper work"
-      last_used:
+      last_used: '2026-12-31'
       facts:
         - Whole-request long-context repricing. "Long-context rates apply to all
           tokens in a request once its prompt reaches 256k tokens." Beta rates 
@@ -404,7 +404,7 @@ research:
       summary: "Turning on zero data retention for Grok's API also turns off Batch,
         Files and the stateful Responses API, for the whole team · thread: A new AI
         model's cheap price tag doesn't mean cheaper work"
-      last_used:
+      last_used: '2026-12-31'
       facts:
         - API data is not trained on without explicit permission and is deleted 
           after 30 days by default. Zero data retention is team-wide and 
@@ -438,7 +438,7 @@ research:
       summary: "Grok 5 got 48.5% on a closed-book knowledge test to Opus 5.6's 76.2%,
         and was far less likely to make things up · thread: A new AI model's cheap
         price tag doesn't mean cheaper work"
-      last_used:
+      last_used: '2026-12-31'
       facts:
         - "It guesses less and also knows less on AA's Omniscience test. Non-hallucination
           rate 93.9% (Opus 5.6: 69.1%; Astra: 36.0%), but accuracy 48.5% (Opus 5.6:
@@ -467,7 +467,7 @@ research:
       summary: "Grok 4.7 defaulted to high reasoning effort. Grok 5 defaults to medium,
         so an unchanged API call drops a level · thread: A new AI model's cheap price
         tag doesn't mean cheaper work"
-      last_used:
+      last_used: '2026-12-31'
       facts:
         - Per-task cost does not follow the price list. On Artificial Analysis 
           (AA), Grok 5 at high effort scores 60 at $2.98 per task.
@@ -496,7 +496,7 @@ research:
       summary: "SpaceXSI's enterprise terms, updated 27 October 2026, leave beta models
         outside the IP indemnity, and Grok 5 is a beta · thread: A new AI model's
         cheap price tag doesn't mean cheaper work"
-      last_used:
+      last_used: '2026-12-31'
       facts:
         - 'I could not open the original. [The Next Web](https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation)
           [Tier 2] says SpaceX and Tesla had not replied before publication and Anthropic
